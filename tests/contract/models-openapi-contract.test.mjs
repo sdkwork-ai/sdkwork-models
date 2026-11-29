@@ -292,6 +292,84 @@ assert.equal(
 const adminModelPage = backendOpenApi.components?.schemas?.AdminAiModelPage;
 assert.equal(adminModelPage?.properties?.items?.items?.$ref, '#/components/schemas/AdminAiModelItem');
 
+// Canonical admin model-type wire enum. The server derives its accepted set
+// from `sdkwork_models_contract_service::AdminModelType`, so the OpenAPI
+// authority, the generated SDK union and the Rust list must never drift.
+const ADMIN_MODEL_TYPE_WIRE_VALUES = [
+  'chat',
+  'image',
+  'embedding',
+  'audio',
+  'video',
+  'rerank',
+  'moderation',
+];
+for (const schemaName of ['AdminAiModelCreateRequest', 'AdminAiModelUpdateRequest']) {
+  const schema = backendOpenApi.components?.schemas?.[schemaName];
+  const typeProperty = schema?.properties?.type;
+  assert.ok(typeProperty, `${schemaName}.type must exist`);
+  const nonNullValues = (typeProperty.enum ?? []).filter((value) => value !== null);
+  assert.deepEqual(
+    nonNullValues,
+    ADMIN_MODEL_TYPE_WIRE_VALUES,
+    `${schemaName}.type must declare the canonical creatable model-type wire enum`,
+  );
+  assert.ok(
+    String(typeProperty.description ?? '').includes('moderation'),
+    `${schemaName}.type must document every supported creatable type`,
+  );
+}
+// The published admin READ enum stays unchanged: rerank reads as Embedding and
+// moderation reads as Chat (capability->model-type alignment), so the write
+// contract may not leak its wire values into the read schema.
+assert.deepEqual(
+  backendOpenApi.components?.schemas?.AdminAiModelItem?.properties?.type?.enum,
+  ['Chat', 'Image', 'Audio', 'Embedding', 'Music', 'SoundEffect', 'Video'],
+  'AdminAiModelItem.type is the published read enum and must not change',
+);
+
+const generatedCreateRequestSource = readFileSync(
+  join(
+    root,
+    'sdks/sdkwork-models-backend-sdk/sdkwork-models-backend-sdk-typescript/generated/server-openapi/src/types/admin-ai-model-create-request.ts',
+  ),
+  'utf8',
+);
+assert.match(
+  generatedCreateRequestSource,
+  /type: 'chat' \| 'image' \| 'embedding' \| 'audio' \| 'video' \| 'rerank' \| 'moderation';/,
+  'generated backend SDK must declare every creatable model type',
+);
+const generatedUpdateRequestSource = readFileSync(
+  join(
+    root,
+    'sdks/sdkwork-models-backend-sdk/sdkwork-models-backend-sdk-typescript/generated/server-openapi/src/types/admin-ai-model-update-request.ts',
+  ),
+  'utf8',
+);
+assert.match(
+  generatedUpdateRequestSource,
+  /type\?: 'chat' \| 'image' \| 'embedding' \| 'audio' \| 'video' \| 'rerank' \| 'moderation' \| null;/,
+  'generated backend SDK update request must accept every creatable model type',
+);
+
+const canonicalModelTypeSource = readFileSync(
+  join(root, 'crates/sdkwork-models-contract-service/src/model_type.rs'),
+  'utf8',
+);
+const canonicalWireCodesBlock = canonicalModelTypeSource.match(
+  /pub const WIRE_CODES: \[&'static str; 7\] = \[([\s\S]*?)\];/,
+)?.[1];
+assert.ok(canonicalWireCodesBlock, 'the canonical AdminModelType wire list must be declared');
+const canonicalWireCodes = [...canonicalWireCodesBlock.matchAll(/"([a-z_]+)"/gu)].map(
+  (match) => match[1],
+);
+assert.deepEqual(
+  canonicalWireCodes,
+  ADMIN_MODEL_TYPE_WIRE_VALUES,
+  'the Rust AdminModelType wire enum and the generated OpenAPI enum must match exactly',
+);
+
 for (const [operationId, path, expectedPageRef, expectedItemRef] of aiResourceListOperations) {
   const operation = backendOpenApi.paths?.[path]?.get;
   assert.ok(operation, `${operationId} operation must exist`);

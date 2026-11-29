@@ -3723,7 +3723,8 @@
               "video",
               "rerank",
               "moderation"
-            ]
+            ],
+            "description": "Model capability type. The admin catalog accepts chat, image, embedding, audio, video, rerank, and moderation."
           },
           "regionPrices": {
             "type": "array",
@@ -4324,7 +4325,8 @@
               "rerank",
               "moderation",
               null
-            ]
+            ],
+            "description": "Model capability type. The admin catalog accepts chat, image, embedding, audio, video, rerank, and moderation."
           },
           "regionPrices": {
             "type": "array",

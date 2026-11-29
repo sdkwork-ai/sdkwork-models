@@ -13,19 +13,19 @@ use crate::model_catalog_import::{
     load_catalog_root_with_pin, model_catalog_key as build_model_base_catalog_key,
     pricing_catalog_key as build_model_pricing_catalog_key, stable_uuid, CatalogScopeCounts,
 };
-use crate::model_modality;
 use crate::runtime_id::next_cloud_runtime_id;
 use crate::ENV_MODELS_CATALOG_ROOT;
 use sdkwork_models_contract_service::{
-    AdminAiModelItem, AdminAiModelListPage, AdminAiModelRegionPriceCommand,
-    AdminModelCatalogSyncItem, AdminModelCommandFuture, AdminModelMappingListPage,
-    AdminModelMappingRuleBindingDraft, AdminModelMappingRuleBindingItem, AdminModelMappingRuleItem,
-    AdminModelMappingRuleItemDraft, AdminModelMappingRuleMappingItem, AdminModelSubject,
-    AdminModelVendorItem, CreateAdminAiModelCommand, CreateAdminModelMappingCommand,
-    CreateAdminModelVendorCommand, DeleteAdminAiModelCommand, DeleteAdminModelMappingCommand,
-    ListAdminAiModelsQuery, ListAdminModelMappingsQuery, ListAdminModelVendorsQuery,
-    ModelCatalogAdminStore, ResolveAdminModelMappingQuery, ResolveAdminModelMappingResult,
-    SyncAdminModelCatalogCommand, UpdateAdminAiModelCommand, UpdateAdminModelMappingCommand,
+    read_label_for_capability, AdminAiModelItem, AdminAiModelListPage,
+    AdminAiModelRegionPriceCommand, AdminModelCatalogSyncItem, AdminModelCommandFuture,
+    AdminModelMappingListPage, AdminModelMappingRuleBindingDraft, AdminModelMappingRuleBindingItem,
+    AdminModelMappingRuleItem, AdminModelMappingRuleItemDraft,
+    AdminModelMappingRuleMappingItem, AdminModelSubject, AdminModelType, AdminModelVendorItem,
+    CreateAdminAiModelCommand, CreateAdminModelMappingCommand, CreateAdminModelVendorCommand,
+    DeleteAdminAiModelCommand, DeleteAdminModelMappingCommand, ListAdminAiModelsQuery,
+    ListAdminModelMappingsQuery, ListAdminModelVendorsQuery, ModelCatalogAdminStore,
+    ResolveAdminModelMappingQuery, ResolveAdminModelMappingResult, SyncAdminModelCatalogCommand,
+    UpdateAdminAiModelCommand, UpdateAdminModelMappingCommand,
 };
 use sdkwork_models_contract_service::{DomainError, DomainResult};
 
@@ -3945,46 +3945,27 @@ fn status_label(value: i64) -> DomainResult<String> {
     .map(str::to_owned)
 }
 
+fn admin_model_type(model_type: &str) -> AdminModelType {
+    // The admin command builders persist canonical labels; wire values and the
+    // legacy aliases are accepted as a defensive fallback so a caller can never
+    // silently collapse a supported type into chat.
+    AdminModelType::from_wire(model_type).unwrap_or(AdminModelType::Chat)
+}
+
 fn capability_code(model_type: &str) -> i32 {
-    model_modality::model_type_capability_code(model_type)
+    admin_model_type(model_type).capability_code() as i32
 }
 
 fn modality_code(model_type: &str) -> i32 {
-    model_modality::model_type_capability_code(model_type)
+    admin_model_type(model_type).capability_code() as i32
 }
 
 fn model_capability_code(model_type: &str) -> &'static str {
-    match model_type {
-        "Image" => "image",
-        "Audio" => "audio",
-        "Embedding" => "embedding",
-        "Music" => "music",
-        "SoundEffect" => "sfx",
-        "Video" => "video",
-        _ => "chat",
-    }
+    admin_model_type(model_type).capability_name()
 }
 
 fn model_type_label(capability: Option<i64>, modalities: &[String]) -> DomainResult<String> {
-    if modalities
-        .iter()
-        .any(|modality| modality == "embedding" || modality == "embeddings")
-    {
-        return Ok("Embedding".to_owned());
-    }
-    if modalities.iter().any(|modality| {
-        modality == "sfx" || modality == "sound_effect" || modality == "sound_effects"
-    }) {
-        return Ok("SoundEffect".to_owned());
-    }
-    Ok(match capability {
-        Some(2) => "Image",
-        Some(3) => "Audio",
-        Some(4) => "Music",
-        Some(5) => "Video",
-        _ => "Chat",
-    }
-    .to_owned())
+    Ok(read_label_for_capability(capability, modalities).to_owned())
 }
 
 fn parse_string_array(value: &str, field_name: &str) -> DomainResult<Vec<String>> {
@@ -4010,27 +3991,11 @@ fn model_pricing_catalog_key(vendor_code: &str, model: &str) -> String {
 }
 
 fn input_billing_meter(model_type: &str) -> &'static str {
-    match model_type {
-        "Image" => "image_input_token",
-        "Audio" => "audio_input_second",
-        "Embedding" => "embedding_input_token",
-        "Music" => "api_request",
-        "SoundEffect" => "api_request",
-        "Video" => "api_request",
-        _ => "llm_input_token",
-    }
+    admin_model_type(model_type).input_billing_meter()
 }
 
 fn output_billing_meter(model_type: &str) -> &'static str {
-    match model_type {
-        "Image" => "image_output_token",
-        "Audio" => "audio_output_second",
-        "Music" => "music_output_second",
-        "SoundEffect" => "sfx_result",
-        "Embedding" => "api_result",
-        "Video" => "video_output_second",
-        _ => "llm_output_token",
-    }
+    admin_model_type(model_type).output_billing_meter()
 }
 
 fn is_input_billing_meter(value: &str) -> bool {
@@ -4044,6 +4009,7 @@ fn is_input_billing_meter(value: &str) -> bool {
             | "audio_input_minute"
             | "stt_audio_minute"
             | "tts_input_character"
+            | "rerank_search"
             | "api_request"
     )
 }
@@ -4060,6 +4026,7 @@ fn is_output_billing_meter(value: &str) -> bool {
             | "sfx_result"
             | "video_output_second"
             | "video_result"
+            | "rerank_document"
             | "api_result"
     )
 }
@@ -4267,6 +4234,78 @@ mod tests {
             "Embedding",
             model_type_label(Some(1), &modalities).expect("valid model type label")
         );
+    }
+
+    #[test]
+    fn creation_mapping_round_trips_every_admin_model_type() {
+        for (label, capability, capability_name, read_label) in [
+            ("Chat", 1, "chat", "Chat"),
+            ("Image", 2, "image", "Image"),
+            ("Audio", 3, "audio", "Audio"),
+            ("Embedding", 6, "embedding", "Embedding"),
+            ("Music", 4, "music", "Music"),
+            ("SoundEffect", 4, "sfx", "SoundEffect"),
+            ("Video", 5, "video", "Video"),
+            ("Rerank", 7, "rerank", "Embedding"),
+            ("Moderation", 1, "chat", "Chat"),
+        ] {
+            assert_eq!(capability_code(label), capability, "{label} capability");
+            assert_eq!(modality_code(label), capability, "{label} modality");
+            assert_eq!(
+                model_capability_code(label),
+                capability_name,
+                "{label} capability code"
+            );
+            // Reconstruct the persisted row (capability plus the default
+            // modalities the admin command applies) and read it back.
+            let modalities = vec![capability_name.to_owned()];
+            assert_eq!(
+                model_type_label(Some(capability as i64), &modalities)
+                    .expect("valid model type label"),
+                read_label,
+                "{label} read label"
+            );
+        }
+    }
+
+    #[test]
+    fn model_type_label_maps_rerank_and_moderation_inside_the_published_enum() {
+        assert_eq!(
+            "Embedding",
+            model_type_label(Some(7), &["rerank".to_owned()]).expect("rerank read label")
+        );
+        assert_eq!(
+            "Chat",
+            model_type_label(Some(1), &["text".to_owned()]).expect("moderation read label")
+        );
+        assert_eq!(
+            "Embedding",
+            model_type_label(Some(6), &["text".to_owned()]).expect("embedding read label")
+        );
+        assert_eq!(
+            "SoundEffect",
+            model_type_label(Some(4), &["sfx".to_owned()]).expect("sfx read label")
+        );
+    }
+
+    #[test]
+    fn rerank_model_region_prices_use_canonical_billing_meters() {
+        assert_eq!(input_billing_meter("Rerank"), "rerank_search");
+        assert_eq!(output_billing_meter("Rerank"), "rerank_document");
+        assert!(is_input_billing_meter("rerank_search"));
+        assert!(is_output_billing_meter("rerank_document"));
+        assert!(!is_output_billing_meter("rerank_search"));
+        assert!(!is_input_billing_meter("rerank_document"));
+        // Moderation normalizes into chat billing.
+        assert_eq!(input_billing_meter("Moderation"), "llm_input_token");
+        assert_eq!(output_billing_meter("Moderation"), "llm_output_token");
+    }
+
+    #[test]
+    fn unknown_admin_model_labels_fall_back_to_chat_in_the_store() {
+        assert_eq!(capability_code("not-a-model-type"), 1);
+        assert_eq!(model_capability_code("not-a-model-type"), "chat");
+        assert_eq!(input_billing_meter("not-a-model-type"), "llm_input_token");
     }
 
     #[test]

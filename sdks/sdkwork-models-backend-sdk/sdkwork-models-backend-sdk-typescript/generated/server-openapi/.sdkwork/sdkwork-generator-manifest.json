@@ -12,7 +12,7 @@
   "generatedFiles": [
     {
       "path": "bin/publish-core.mjs",
-      "sha256": "a47e95119bf3eafcbcb2102f7024c147f967924e4e3f343d1a29effb4b6765df"
+      "sha256": "6c2553df857f332f1a19e552f24b3320632d898eea5bd7a75fa5dc13a84b141b"
     },
     {
       "path": "bin/publish.ps1",
@@ -88,7 +88,7 @@
     },
     {
       "path": "src/types/admin-ai-model-create-request.ts",
-      "sha256": "1ac7ac8ad01004327ee3ab764eee55c99a3054a876181a680477f758ba0cc3e3"
+      "sha256": "7002642d50ccf1b2bb17a365679cf2205216beeb0cc6791fd00e295d0d606f70"
     },
     {
       "path": "src/types/admin-ai-model-item.ts",
@@ -108,7 +108,7 @@
     },
     {
       "path": "src/types/admin-ai-model-update-request.ts",
-      "sha256": "02725933dbcafb6ce28903d32e0f4614b4791eff128ed5e8b970833fa87171ea"
+      "sha256": "2e9cb23b819ad8285f35c22013cb485901ecdce33d7e9728e4cc5494bd4d5e9a"
     },
     {
       "path": "src/types/admin-ai-resource-create-request.ts",

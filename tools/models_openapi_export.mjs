@@ -1110,13 +1110,32 @@ function adminAiModelRegionPriceRequestSchema() {
   );
 }
 
+// Canonical admin model-type wire enum. The server derives its accepted set
+// from `sdkwork_models_contract_service::AdminModelType` (see
+// `crates/sdkwork-models-contract-service/src/model_type.rs`); this list must
+// stay identical to `AdminModelType::WIRE_CODES`. Legacy server-side aliases
+// (`llm`, `text`, `speech`, `sfx`, `sound effect`, `music`, ...) keep working
+// but are deliberately not part of the generated wire contract.
+const ADMIN_MODEL_TYPE_WIRE_VALUES = [
+  "chat",
+  "image",
+  "embedding",
+  "audio",
+  "video",
+  "rerank",
+  "moderation",
+];
+
+const ADMIN_MODEL_TYPE_DESCRIPTION =
+  "Model capability type. The admin catalog accepts chat, image, embedding, audio, video, rerank, and moderation.";
+
 function adminAiModelCreateRequestSchema() {
   return objectSchema(
     {
       vendorId: int64StringSchema(false, 1),
       model: visibleAsciiStringSchema(128, false),
       displayName: nullableStringSchema(128),
-      type: enumStringSchema(["chat", "image", "embedding", "audio", "video", "rerank", "moderation"], false),
+      type: enumStringSchema(ADMIN_MODEL_TYPE_WIRE_VALUES, false, ADMIN_MODEL_TYPE_DESCRIPTION),
       regionPrices: arraySchema(schemaRef("AdminAiModelRegionPriceRequest"), 200),
       contextTokens: int64StringSchema(false, 1),
       description: nullableStringSchema(2048),
@@ -1155,7 +1174,7 @@ function adminAiModelUpdateRequestSchema() {
       vendorId: int64StringSchema(true, 1),
       model: visibleAsciiStringSchema(128, true),
       displayName: nullableStringSchema(128),
-      type: enumStringSchema(["chat", "image", "embedding", "audio", "video", "rerank", "moderation"], true),
+      type: enumStringSchema(ADMIN_MODEL_TYPE_WIRE_VALUES, true, ADMIN_MODEL_TYPE_DESCRIPTION),
       regionPrices: arraySchema(schemaRef("AdminAiModelRegionPriceRequest"), 200),
       status: enumStringSchema(["active", "disabled", "inactive"], true),
       contextTokens: int64StringSchema(true, 1),

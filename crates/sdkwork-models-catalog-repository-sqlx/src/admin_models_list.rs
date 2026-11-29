@@ -1,4 +1,4 @@
-use sdkwork_models_contract_service::ListAdminAiModelsQuery;
+use sdkwork_models_contract_service::{AdminModelType, ListAdminAiModelsQuery};
 
 pub const LIST_MODELS_BASE_WHERE_POSTGRES: &str = r#"
         WHERE (m.tenant_id = 0 OR m.tenant_id = $1)
@@ -193,6 +193,11 @@ pub fn capability_codes_from_model_types(value: Option<&str>) -> Vec<i32> {
                     let trimmed = segment.trim();
                     if trimmed.is_empty() {
                         None
+                    } else if let Some(model_type) = AdminModelType::from_wire(trimmed) {
+                        // The admin model-type vocabulary is the canonical
+                        // source: rerank and moderation resolve here instead of
+                        // silently collapsing into the text capability.
+                        Some(model_type.capability_code() as i32)
                     } else {
                         Some(
                             crate::model_modality::code_from_text(Some(trimmed))
@@ -218,6 +223,24 @@ mod tests {
         assert_eq!(codes, vec![1, 2, 6]);
         let lowercase_codes = capability_codes_from_model_types(Some("chat,image,embedding"));
         assert_eq!(lowercase_codes, vec![1, 2, 6]);
+    }
+
+    #[test]
+    fn capability_codes_from_model_types_accepts_rerank_and_moderation() {
+        // Rerank keeps its distinct capability code; moderation normalizes into
+        // the chat capability the same way the write path persists it.
+        let codes = capability_codes_from_model_types(Some("Rerank,Moderation"));
+        assert_eq!(codes, vec![7, 1]);
+        let labels = capability_codes_from_model_types(Some("Chat,Image,Embedding,Rerank,Moderation"));
+        assert_eq!(labels, vec![1, 2, 6, 7, 1]);
+    }
+
+    #[test]
+    fn capability_codes_from_model_types_keeps_legacy_aliases() {
+        let codes = capability_codes_from_model_types(Some("Chat,Music,SoundEffect,Video"));
+        assert_eq!(codes, vec![1, 4, 4, 5]);
+        let aliases = capability_codes_from_model_types(Some("sfx,text,audio,decision"));
+        assert_eq!(aliases, vec![4, 1, 3, 9]);
     }
 
     #[test]

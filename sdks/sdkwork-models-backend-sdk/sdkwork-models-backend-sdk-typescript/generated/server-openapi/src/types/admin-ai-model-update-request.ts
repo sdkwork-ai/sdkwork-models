@@ -5,6 +5,7 @@ export interface AdminAiModelUpdateRequest {
   vendorId?: string | null;
   model?: string | null;
   displayName?: string | null;
+  /** Model capability type. The admin catalog accepts chat, image, embedding, audio, video, rerank, and moderation. */
   type?: 'chat' | 'image' | 'embedding' | 'audio' | 'video' | 'rerank' | 'moderation' | null;
   regionPrices?: AdminAiModelRegionPriceRequest[];
   status?: 'active' | 'disabled' | 'inactive' | null;

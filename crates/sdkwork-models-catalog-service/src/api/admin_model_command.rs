@@ -31,7 +31,7 @@ use crate::ports::{
     ListAdminModelVendorsQuery, ResolveAdminModelMappingQuery, ResolveAdminModelMappingResult,
     SyncAdminModelCatalogCommand, UpdateAdminAiModelCommand, UpdateAdminModelMappingCommand,
 };
-use sdkwork_models_contract_service::DEFAULT_CATALOG_REFRESH_SOURCE;
+use sdkwork_models_contract_service::{AdminModelType, DEFAULT_CATALOG_REFRESH_SOURCE};
 use sdkwork_web_core::WebRequestContext;
 
 const MAX_VENDOR_CODE_LEN: usize = 64;
@@ -1999,19 +1999,17 @@ fn normalize_region_price_requests(
 }
 
 fn normalize_model_type(value: Option<&str>) -> Result<String, AdminModelCommandBuildError> {
-    let value = value.unwrap_or("Chat").trim().to_ascii_lowercase();
-    match value.as_str() {
-        "chat" | "llm" | "text" => Ok("Chat".to_owned()),
-        "image" => Ok("Image".to_owned()),
-        "audio" | "speech" => Ok("Audio".to_owned()),
-        "embedding" | "embeddings" => Ok("Embedding".to_owned()),
-        "music" => Ok("Music".to_owned()),
-        "sfx" | "soundeffect" | "sound_effect" | "sound_effects" | "sound effect"
-        | "sound effects" => Ok("SoundEffect".to_owned()),
-        "video" => Ok("Video".to_owned()),
-        _ => Err(AdminModelCommandBuildError::BadRequest(
-            "type must be Chat, Image, Audio, Embedding, Music, SoundEffect, or Video".to_owned(),
-        )),
+    // The allowed set is derived from the canonical admin model-type
+    // vocabulary, which also declares the generated SDK wire enum. The legacy
+    // aliases (`llm`, `text`, `speech`, `embeddings`, `sfx`, `sound effect`, …)
+    // keep normalizing into their canonical type for backward compatibility.
+    let raw = value.unwrap_or("chat");
+    match AdminModelType::from_wire(raw) {
+        Some(model_type) => Ok(model_type.label().to_owned()),
+        None => Err(AdminModelCommandBuildError::BadRequest(format!(
+            "type must be one of: {}",
+            AdminModelType::WIRE_CODES.join(", ")
+        ))),
     }
 }
 
@@ -2860,8 +2858,9 @@ struct ModelDefaults {
 }
 
 fn model_defaults(model_type: &str) -> ModelDefaults {
+    let model_type = AdminModelType::from_wire(model_type).unwrap_or(AdminModelType::Chat);
     match model_type {
-        "Image" => ModelDefaults {
+        AdminModelType::Image => ModelDefaults {
             modalities: vec!["image".to_owned()],
             input_modalities: vec!["text".to_owned(), "image".to_owned()],
             output_modalities: vec!["image".to_owned()],
@@ -2871,7 +2870,7 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        "Audio" => ModelDefaults {
+        AdminModelType::Audio => ModelDefaults {
             modalities: vec!["audio".to_owned()],
             input_modalities: vec!["audio".to_owned(), "text".to_owned()],
             output_modalities: vec!["audio".to_owned(), "text".to_owned()],
@@ -2881,7 +2880,7 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        "Embedding" => ModelDefaults {
+        AdminModelType::Embedding => ModelDefaults {
             modalities: vec!["embedding".to_owned()],
             input_modalities: vec!["text".to_owned()],
             output_modalities: vec!["embedding".to_owned()],
@@ -2891,7 +2890,7 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        "Music" => ModelDefaults {
+        AdminModelType::Music => ModelDefaults {
             modalities: vec!["music".to_owned()],
             input_modalities: vec!["text".to_owned(), "audio".to_owned()],
             output_modalities: vec!["audio".to_owned()],
@@ -2901,7 +2900,7 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        "SoundEffect" => ModelDefaults {
+        AdminModelType::SoundEffect => ModelDefaults {
             modalities: vec!["sfx".to_owned()],
             input_modalities: vec!["text".to_owned(), "audio".to_owned()],
             output_modalities: vec!["audio".to_owned()],
@@ -2911,7 +2910,7 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        "Video" => ModelDefaults {
+        AdminModelType::Video => ModelDefaults {
             modalities: vec!["video".to_owned()],
             input_modalities: vec!["text".to_owned(), "image".to_owned(), "video".to_owned()],
             output_modalities: vec!["video".to_owned()],
@@ -2921,7 +2920,29 @@ fn model_defaults(model_type: &str) -> ModelDefaults {
             supports_json_schema: false,
             coding_visible: false,
         },
-        _ => ModelDefaults {
+        AdminModelType::Rerank => ModelDefaults {
+            modalities: vec!["rerank".to_owned()],
+            input_modalities: vec!["text".to_owned()],
+            output_modalities: vec!["rerank".to_owned()],
+            api_format: "openai_compatible",
+            supports_streaming: false,
+            supports_tools: false,
+            supports_json_schema: false,
+            coding_visible: false,
+        },
+        AdminModelType::Moderation => ModelDefaults {
+            // Moderation normalizes into the chat capability, so it starts from
+            // the chat text modalities without tool/streaming support.
+            modalities: vec!["text".to_owned()],
+            input_modalities: vec!["text".to_owned()],
+            output_modalities: vec!["text".to_owned()],
+            api_format: "openai_compatible",
+            supports_streaming: false,
+            supports_tools: false,
+            supports_json_schema: false,
+            coding_visible: false,
+        },
+        AdminModelType::Chat => ModelDefaults {
             modalities: vec!["text".to_owned()],
             input_modalities: vec!["text".to_owned(), "image".to_owned()],
             output_modalities: vec!["text".to_owned()],
@@ -3116,5 +3137,308 @@ mod tests {
         assert_eq!(query.q.as_deref(), Some("gpt"));
         assert_eq!(query.normalized_limit(), 10);
         assert_eq!(query.normalized_offset(), 10);
+    }
+
+    fn region_price() -> AdminAiModelRegionPriceRequest {
+        AdminAiModelRegionPriceRequest {
+            region_code: Some("global".to_owned()),
+            currency: Some("USD".to_owned()),
+            price_in: Some(Value::String("0.1".to_owned())),
+            price_out: Some(Value::String("0.2".to_owned())),
+            cache_read_price: None,
+            cache_write_price: None,
+        }
+    }
+
+    fn create_request(
+        model_type: Option<&str>,
+        context_tokens: Option<Value>,
+    ) -> AdminAiModelCreateRequest {
+        AdminAiModelCreateRequest {
+            vendor_id: Some(Value::String("1".to_owned())),
+            model: Some("catalog-model".to_owned()),
+            display_name: None,
+            model_type: model_type.map(str::to_owned),
+            region_prices: Some(vec![region_price()]),
+            context_tokens,
+            description: None,
+            modalities: None,
+            input_modalities: None,
+            output_modalities: None,
+            api_format: None,
+            capability_intro: None,
+            limitations: None,
+            supported_languages: None,
+            use_cases: None,
+            training_data_cutoff: None,
+            max_output_tokens: None,
+            supports_streaming: None,
+            supports_tools: None,
+            supports_json_schema: None,
+            usage_scopes: None,
+            coding_visible: None,
+            release_stage: None,
+            shelf_state: None,
+            routing_state: None,
+            replacement_model: None,
+        }
+    }
+
+    fn update_request(model_type: Option<&str>) -> AdminAiModelUpdateRequest {
+        AdminAiModelUpdateRequest {
+            vendor_id: None,
+            model: None,
+            display_name: None,
+            model_type: model_type.map(str::to_owned),
+            region_prices: None,
+            status: None,
+            context_tokens: None,
+            description: None,
+            modalities: None,
+            input_modalities: None,
+            output_modalities: None,
+            api_format: None,
+            capability_intro: None,
+            limitations: None,
+            supported_languages: None,
+            use_cases: None,
+            training_data_cutoff: None,
+            max_output_tokens: None,
+            supports_streaming: None,
+            supports_tools: None,
+            supports_json_schema: None,
+            usage_scopes: None,
+            coding_visible: None,
+            release_stage: None,
+            shelf_state: None,
+            routing_state: None,
+            replacement_model: None,
+        }
+    }
+
+    fn token_value(value: &str) -> Option<Value> {
+        Some(Value::String(value.to_owned()))
+    }
+
+    #[test]
+    fn normalize_model_type_accepts_every_generated_wire_value() {
+        for (value, expected) in [
+            ("chat", "Chat"),
+            ("image", "Image"),
+            ("embedding", "Embedding"),
+            ("audio", "Audio"),
+            ("video", "Video"),
+            ("rerank", "Rerank"),
+            ("moderation", "Moderation"),
+        ] {
+            assert_eq!(
+                normalize_model_type(Some(value)).expect("supported wire value"),
+                expected,
+                "{value}"
+            );
+        }
+        // A missing type keeps defaulting to chat.
+        assert_eq!(
+            normalize_model_type(None).expect("default model type"),
+            "Chat"
+        );
+    }
+
+    #[test]
+    fn normalize_model_type_keeps_backward_compatible_aliases() {
+        for (value, expected) in [
+            ("Chat", "Chat"),
+            ("LLM", "Chat"),
+            ("text", "Chat"),
+            ("Speech", "Audio"),
+            ("embeddings", "Embedding"),
+            ("MUSIC", "Music"),
+            ("sfx", "SoundEffect"),
+            ("sound_effect", "SoundEffect"),
+            ("Sound Effect", "SoundEffect"),
+            ("sound_effects", "SoundEffect"),
+            ("Reranker", "Rerank"),
+            ("ranking", "Rerank"),
+            ("Moderation", "Moderation"),
+        ] {
+            assert_eq!(
+                normalize_model_type(Some(value)).expect("legacy alias"),
+                expected,
+                "{value}"
+            );
+        }
+    }
+
+    #[test]
+    fn normalize_model_type_rejects_every_missing_capability_type() {
+        for value in ["", "decision", "tool", "network", "storage", "audio_model", "unknown"] {
+            let error =
+                normalize_model_type(Some(value)).expect_err("unsupported model type must fail");
+            match error {
+                AdminModelCommandBuildError::BadRequest(message) => {
+                    // The rejection advertises the full supported set so the
+                    // error is actionable, still inside a standard
+                    // BadRequest -> ProblemDetail(ValidationError) response.
+                    assert!(message.contains("chat"), "{message}");
+                    assert!(message.contains("rerank"), "{message}");
+                    assert!(message.contains("moderation"), "{message}");
+                }
+                AdminModelCommandBuildError::System(_) => {
+                    panic!("unsupported model type must be a bad request");
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn normalize_model_create_request_accepts_every_supported_type() {
+        for model_type in AdminModelType::WIRE_TYPES {
+            let request = create_request(Some(model_type.label()), token_value("128000"));
+            let normalized =
+                normalize_model_create_request(request).expect("create request is valid");
+            assert_eq!(normalized.model_type, model_type.label());
+            let defaults = model_defaults(&normalized.model_type);
+            assert!(
+                !defaults.modalities.is_empty(),
+                "{} must default modalities",
+                model_type.label()
+            );
+            assert!(
+                !defaults.input_modalities.is_empty(),
+                "{} must default input modalities",
+                model_type.label()
+            );
+            assert!(
+                !defaults.output_modalities.is_empty(),
+                "{} must default output modalities",
+                model_type.label()
+            );
+            assert!(
+                !defaults.api_format.is_empty(),
+                "{} must default an api format",
+                model_type.label()
+            );
+        }
+    }
+
+    #[test]
+    fn normalize_model_create_request_applies_rerank_and_moderation_defaults() {
+        let rerank = normalize_model_create_request(create_request(
+            Some("rerank"),
+            token_value("8192"),
+        ))
+        .expect("rerank create request is valid");
+        assert_eq!(rerank.model_type, "Rerank");
+        assert_eq!(rerank.modalities, vec!["rerank".to_owned()]);
+        assert_eq!(rerank.input_modalities, vec!["text".to_owned()]);
+        assert_eq!(rerank.api_format, "openai_compatible");
+        assert!(!rerank.supports_streaming);
+        assert!(!rerank.supports_tools);
+        assert!(!rerank.coding_visible);
+
+        let moderation = normalize_model_create_request(create_request(
+            Some("moderation"),
+            token_value("8192"),
+        ))
+        .expect("moderation create request is valid");
+        assert_eq!(moderation.model_type, "Moderation");
+        assert_eq!(moderation.modalities, vec!["text".to_owned()]);
+        assert_eq!(moderation.api_format, "openai_compatible");
+        assert!(!moderation.supports_streaming);
+        assert!(!moderation.supports_tools);
+        assert!(!moderation.coding_visible);
+    }
+
+    #[test]
+    fn create_request_requires_a_positive_context_token_budget_for_every_type() {
+        for model_type in AdminModelType::WIRE_TYPES {
+            let missing = normalize_model_create_request(create_request(
+                Some(model_type.label()),
+                None,
+            ))
+            .expect_err("contextTokens is required for every supported type");
+            match missing {
+                AdminModelCommandBuildError::BadRequest(message) => {
+                    assert!(message.contains("contextTokens"), "{message}");
+                }
+                AdminModelCommandBuildError::System(_) => {
+                    panic!("missing contextTokens must be a bad request");
+                }
+            }
+
+            let invalid = normalize_model_create_request(create_request(
+                Some(model_type.label()),
+                token_value("0"),
+            ))
+            .expect_err("contextTokens must be positive for every supported type");
+            match invalid {
+                AdminModelCommandBuildError::BadRequest(message) => {
+                    assert!(message.contains("contextTokens"), "{message}");
+                }
+                AdminModelCommandBuildError::System(_) => {
+                    panic!("invalid contextTokens must be a bad request");
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn create_request_rejects_an_unsupported_type() {
+        let error = normalize_model_create_request(create_request(
+            Some("decision"),
+            token_value("8192"),
+        ))
+        .expect_err("decision is a capability, not a creatable model type");
+        assert!(matches!(error, AdminModelCommandBuildError::BadRequest(_)));
+    }
+
+    #[test]
+    fn normalize_model_update_request_accepts_every_supported_type() {
+        for model_type in AdminModelType::WIRE_TYPES {
+            let normalized = normalize_model_update_request(update_request(Some(
+                model_type.label(),
+            )))
+            .expect("update request is valid");
+            assert_eq!(normalized.model_type.as_deref(), Some(model_type.label()));
+        }
+        // A patch that omits the type keeps leaving it untouched.
+        let untouched = normalize_model_update_request(update_request(None))
+            .expect("type-less update request is valid");
+        assert_eq!(untouched.model_type, None);
+    }
+
+    #[test]
+    fn create_and_update_type_validation_sets_are_identical() {
+        for model_type in AdminModelType::WIRE_TYPES {
+            assert!(
+                normalize_model_type(Some(model_type.label())).is_ok(),
+                "{} must be accepted by create",
+                model_type.label()
+            );
+            assert!(
+                normalize_model_update_request(update_request(Some(model_type.label()))).is_ok(),
+                "{} must be accepted by update",
+                model_type.label()
+            );
+        }
+        for unsupported in ["decision", "tool", "network", "unknown"] {
+            assert!(normalize_model_type(Some(unsupported)).is_err());
+            assert!(
+                normalize_model_update_request(update_request(Some(unsupported))).is_err(),
+                "{unsupported} must be rejected by update as well"
+            );
+        }
+    }
+
+    #[test]
+    fn model_defaults_cover_every_supported_type() {
+        for model_type in AdminModelType::WIRE_TYPES {
+            let defaults = model_defaults(model_type.label());
+            assert!(
+                !defaults.modalities.is_empty(),
+                "{} must have modality defaults",
+                model_type.label()
+            );
+        }
     }
 }
