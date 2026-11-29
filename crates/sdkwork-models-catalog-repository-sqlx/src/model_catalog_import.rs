@@ -3218,6 +3218,7 @@ mod tests {
             ("deepseek.anthropic_messages", "/v1/messages"),
             ("elevenlabs.music_generation", "/v1/music"),
             ("elevenlabs.sound_generation", "/v1/sound-generation"),
+            ("elevenlabs.voices_add", "/v1/voices/add"),
             ("elevenlabs.text_to_speech", "/v1/text-to-speech/{voice_id}"),
             (
                 "gemini.embed_content",
