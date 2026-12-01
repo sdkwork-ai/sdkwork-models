@@ -203,7 +203,6 @@ pub struct UpstreamAccountGroup {
     pub routing_strategy: UpstreamAccountRoutingStrategy,
     pub fallback_mode: UpstreamAccountFallbackMode,
     pub priority: i32,
-    pub cost_multiplier: DecimalValue,
     pub sale_multiplier: DecimalValue,
 }
 
@@ -409,7 +408,6 @@ impl UpstreamAccountGroup {
         id: i64,
         code: &str,
         pricing_plan_code: &str,
-        cost_multiplier: DecimalValue,
         sale_multiplier: DecimalValue,
     ) -> Self {
         Self::new_scoped(
@@ -418,7 +416,6 @@ impl UpstreamAccountGroup {
             0,
             code,
             pricing_plan_code,
-            cost_multiplier,
             sale_multiplier,
         )
     }
@@ -429,7 +426,6 @@ impl UpstreamAccountGroup {
         organization_id: i64,
         code: &str,
         pricing_plan_code: &str,
-        cost_multiplier: DecimalValue,
         sale_multiplier: DecimalValue,
     ) -> Self {
         Self {
@@ -446,7 +442,6 @@ impl UpstreamAccountGroup {
             routing_strategy: UpstreamAccountRoutingStrategy::Weighted,
             fallback_mode: UpstreamAccountFallbackMode::Sequential,
             priority: 100,
-            cost_multiplier,
             sale_multiplier,
         }
     }

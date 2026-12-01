@@ -1267,9 +1267,9 @@ mod tests {
     };
     use std::collections::BTreeMap;
 
-    fn group(id: i64, code: &str) -> UpstreamAccountGroup {
-        UpstreamAccountGroup::new(id, code, "standard", DecimalValue::ONE, DecimalValue::ONE)
-    }
+fn group(id: i64, code: &str) -> UpstreamAccountGroup {
+    UpstreamAccountGroup::new(id, code, "standard", DecimalValue::ONE)
+}
 
     fn groups_by_id(groups: &[UpstreamAccountGroup]) -> BTreeMap<i64, String> {
         groups

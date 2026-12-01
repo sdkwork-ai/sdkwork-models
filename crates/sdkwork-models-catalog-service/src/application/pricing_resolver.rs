@@ -111,7 +111,6 @@ pub struct ResolvedModelPrice {
     pub raw_customer_charge: Option<ModelPrice>,
     pub procurement_cost: Option<Money>,
     pub account_contract_cost_multiplier: Option<DecimalValue>,
-    pub account_group_cost_multiplier: Option<DecimalValue>,
     pub procurement_cost_multiplier: Option<DecimalValue>,
     pub customer_charge_before_sale_multiplier: Money,
     pub sale_multiplier: DecimalValue,
@@ -299,32 +298,25 @@ impl<'a, C: PricingCatalog> PricingResolver<'a, C> {
                 "upstream cost price is missing for a routed account; procurement cost is not reported, customer billing continues on the official reference",
             );
         }
-        let procurement_multipliers = if raw_upstream_cost.is_some() {
-            self.resolve_procurement_multipliers(
-                &query,
-                group.id,
-                group.cost_multiplier,
-                &region_code,
-                default_region_code.as_deref(),
-            )?
-        } else {
-            None
-        };
+        // Procurement is the account's buying price: it depends on the routed
+        // account only, never on the account group. Missing pieces therefore
+        // leave gross margin unreported — they must never fail the customer
+        // charge, which is settled from the group's sale side alone.
+        let procurement_multipliers = self.resolve_procurement_multipliers(
+            &query,
+            group.id,
+            &region_code,
+            default_region_code.as_deref(),
+        )?;
         let procurement_cost = match (&raw_upstream_cost, procurement_multipliers.as_ref()) {
             (Some(price), Some(multipliers)) => Some(
                 price
                     .unit_price
                     .checked_multiply(multipliers.combined_multiplier)?,
             ),
-            // Missing procurement context (no cost price, or no multiplier
-            // bindings) only leaves gross margin unreported; it never blocks
-            // the customer charge.
-            (None, _) => None,
-            _ => {
-                return Err(DomainError::new(
-                    "upstream price and procurement multiplier context must be resolved together",
-                ));
-            }
+            // No routed account, no cost price, or no binding: margin is simply
+            // not reported for this row.
+            _ => None,
         };
 
         let explicit_customer_candidates = self
@@ -478,9 +470,6 @@ impl<'a, C: PricingCatalog> PricingResolver<'a, C> {
             account_contract_cost_multiplier: procurement_multipliers
                 .as_ref()
                 .map(|multipliers| multipliers.account_contract_multiplier),
-            account_group_cost_multiplier: procurement_multipliers
-                .as_ref()
-                .map(|multipliers| multipliers.account_group_multiplier),
             procurement_cost_multiplier: procurement_multipliers
                 .as_ref()
                 .map(|multipliers| multipliers.combined_multiplier),
@@ -823,7 +812,6 @@ impl<'a, C: PricingCatalog> PricingResolver<'a, C> {
         &self,
         query: &ResolveModelPriceQuery,
         account_group_id: i64,
-        default_group_multiplier: DecimalValue,
         region_code: &str,
         default_region_code: Option<&str>,
     ) -> DomainResult<Option<ProcurementMultipliers>> {
@@ -867,31 +855,44 @@ impl<'a, C: PricingCatalog> PricingResolver<'a, C> {
                 else {
                     continue;
                 };
-                let account_group_multiplier = binding
-                    .cost_multiplier_override
-                    .unwrap_or(default_group_multiplier);
+                // The binding only authorizes the account for the group; it
+                // carries no price. Procurement cost is the account's contract
+                // price, so one account has exactly one buying price no matter
+                // how many groups it serves.
+                let _ = binding;
                 require_positive_multiplier(
                     "upstream account contract cost multiplier",
                     route.contract_cost_multiplier,
                 )?;
-                require_positive_multiplier(
-                    "upstream account group cost multiplier",
-                    account_group_multiplier,
-                )?;
                 let multipliers = ProcurementMultipliers {
                     account_contract_multiplier: route.contract_cost_multiplier,
-                    account_group_multiplier,
-                    combined_multiplier: route
-                        .contract_cost_multiplier
-                        .checked_multiply(account_group_multiplier)?,
+                    combined_multiplier: route.contract_cost_multiplier,
                 };
                 if resolved
                     .as_ref()
                     .is_some_and(|current| current != &multipliers)
                 {
-                    return Err(DomainError::new(format!(
-                        "inconsistent procurement multipliers for supplier {supplier_code}, account {account_id}, and account group {account_group_id}"
-                    )));
+                    // The same account carries two different contract prices
+                    // across regions/bindings. Take the lowest one so the
+                    // margin is never overstated, and say so loudly instead of
+                    // failing an otherwise billable call.
+                    tracing::warn!(
+                        supplier_code = %supplier_code,
+                        account_id = %account_id,
+                        account_group_id = %account_group_id,
+                        resolved = ?resolved.as_ref().map(|current| current.combined_multiplier),
+                        candidate = ?multipliers.combined_multiplier,
+                        "upstream account carries inconsistent contract cost multipliers; using the lowest"
+                    );
+                    if multipliers.combined_multiplier
+                        < resolved
+                            .as_ref()
+                            .map(|current| current.combined_multiplier)
+                            .unwrap_or(multipliers.combined_multiplier)
+                    {
+                        resolved = Some(multipliers);
+                    }
+                    continue;
                 }
                 resolved = Some(multipliers);
             }
@@ -908,11 +909,20 @@ impl<'a, C: PricingCatalog> PricingResolver<'a, C> {
             }
         }
 
-        resolved.map(Some).ok_or_else(|| {
-            DomainError::new(format!(
-                "upstream account {account_id} is not bound to account group {account_group_id} for supplier {supplier_code} and region {region_code}"
-            ))
-        })
+        // An unresolvable procurement context only means the margin cannot be
+        // reported for this row. Failing here would let a purchasing-side gap
+        // reject a request whose customer price is already fully determined by
+        // the account group's sale side.
+        if resolved.is_none() {
+            tracing::warn!(
+                supplier_code = %supplier_code,
+                account_id = %account_id,
+                account_group_id = %account_group_id,
+                region_code = %region_code,
+                "upstream account is not bound to the account group in any probed region; procurement cost is not reported for this row"
+            );
+        }
+        Ok(resolved)
     }
 
     /// Resolves the upstream route backing a priced resource.
@@ -1138,7 +1148,6 @@ fn official_operation_code(metadata: Option<&PricingRateMetadata>) -> &str {
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 struct ProcurementMultipliers {
     account_contract_multiplier: DecimalValue,
-    account_group_multiplier: DecimalValue,
     combined_multiplier: DecimalValue,
 }
 
