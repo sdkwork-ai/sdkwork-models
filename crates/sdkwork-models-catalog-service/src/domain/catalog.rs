@@ -1284,7 +1284,6 @@ pub struct UpstreamAccountGroupBinding {
     pub account_group_id: i64,
     pub priority: i32,
     pub weight: i32,
-    pub cost_multiplier_override: Option<DecimalValue>,
     pub api_scope: Vec<String>,
     pub capabilities: Vec<String>,
     /// `None` means the binding is intentionally unscoped. `Some([])` is fail-closed and
@@ -1307,7 +1306,6 @@ impl UpstreamAccountGroupBinding {
             account_group_id,
             priority,
             weight,
-            cost_multiplier_override: None,
             api_scope: Vec::new(),
             capabilities: Vec::new(),
             resource_entitlements: None,
@@ -1332,7 +1330,6 @@ impl UpstreamAccountGroupBinding {
             account_group_id,
             priority,
             weight,
-            cost_multiplier_override: None,
             api_scope: api_scope.into_iter().map(Into::into).collect(),
             capabilities: capabilities.into_iter().map(Into::into).collect(),
             resource_entitlements: None,
@@ -1353,14 +1350,6 @@ impl UpstreamAccountGroupBinding {
         effective_resource_entitlements: Vec<UpstreamResourceEntitlement>,
     ) -> Self {
         self.effective_resource_entitlements = Some(effective_resource_entitlements);
-        self
-    }
-
-    pub fn with_cost_multiplier_override(
-        mut self,
-        cost_multiplier_override: Option<DecimalValue>,
-    ) -> Self {
-        self.cost_multiplier_override = cost_multiplier_override;
         self
     }
 }
