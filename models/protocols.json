@@ -24,6 +24,7 @@
         "/anthropic",
         "/api/anthropic",
         "/apps/anthropic",
+        "/api/compatible",
         "/step_plan"
       ]
     },

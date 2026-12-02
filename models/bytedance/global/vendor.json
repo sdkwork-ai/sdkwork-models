@@ -68,6 +68,10 @@
     "GLOBAL"
   ],
   "protocolBaseUrls": {
+    "anthropic_messages": {
+      "host": "ark.ap-southeast.bytepluses.com",
+      "pathPrefix": "/api/compatible"
+    },
     "openai_compatible": {
       "host": "ark.ap-southeast.bytepluses.com",
       "pathPrefix": "/api/v3"
@@ -85,6 +89,7 @@
     "sourceUrl": "https://seed.bytedance.com/en/seed2"
   },
   "supportedProtocols": [
+    "anthropic_messages",
     "openai_compatible",
     "openai_responses",
     "vendor_native"

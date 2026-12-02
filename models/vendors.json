@@ -1821,6 +1821,7 @@
           "regionCode": "cn",
           "sortOrder": 90,
           "supportedProtocols": [
+            "anthropic_messages",
             "openai_compatible",
             "vendor_native"
           ]
@@ -1828,6 +1829,7 @@
       ],
       "sortOrder": 90,
       "supportedProtocols": [
+        "anthropic_messages",
         "openai_compatible",
         "vendor_native"
       ],
@@ -2583,6 +2585,7 @@
           "regionCode": "cn",
           "sortOrder": 110,
           "supportedProtocols": [
+            "anthropic_messages",
             "openai_compatible",
             "openai_responses",
             "vendor_native"
@@ -2651,6 +2654,7 @@
           "regionCode": "global",
           "sortOrder": 111,
           "supportedProtocols": [
+            "anthropic_messages",
             "openai_compatible",
             "openai_responses",
             "vendor_native"
@@ -2659,6 +2663,7 @@
       ],
       "sortOrder": 110,
       "supportedProtocols": [
+        "anthropic_messages",
         "openai_compatible",
         "openai_responses",
         "vendor_native"
@@ -2788,6 +2793,7 @@
           "regionCode": "cn",
           "sortOrder": 121,
           "supportedProtocols": [
+            "anthropic_messages",
             "openai_compatible",
             "vendor_native"
           ]
@@ -2859,6 +2865,7 @@
           "regionCode": "global",
           "sortOrder": 120,
           "supportedProtocols": [
+            "anthropic_messages",
             "openai_compatible",
             "vendor_native"
           ]
@@ -2866,6 +2873,7 @@
       ],
       "sortOrder": 120,
       "supportedProtocols": [
+        "anthropic_messages",
         "openai_compatible",
         "vendor_native"
       ],

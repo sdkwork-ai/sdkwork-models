@@ -75,6 +75,10 @@
     "GLOBAL"
   ],
   "protocolBaseUrls": {
+    "anthropic_messages": {
+      "host": "api.minimax.io",
+      "pathPrefix": "/anthropic"
+    },
     "openai_compatible": {
       "host": "api.minimax.io",
       "pathPrefix": "/v1"
@@ -88,6 +92,7 @@
     "sourceUrl": "https://platform.minimax.io/docs/guides/models-intro"
   },
   "supportedProtocols": [
+    "anthropic_messages",
     "openai_compatible",
     "vendor_native"
   ],

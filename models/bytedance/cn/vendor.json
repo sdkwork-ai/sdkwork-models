@@ -74,6 +74,10 @@
     "CN"
   ],
   "protocolBaseUrls": {
+    "anthropic_messages": {
+      "host": "ark.cn-beijing.volces.com",
+      "pathPrefix": "/api/compatible"
+    },
     "openai_compatible": {
       "host": "ark.cn-beijing.volces.com",
       "pathPrefix": "/api/v3"
@@ -91,6 +95,7 @@
     "sourceUrl": "https://www.volcengine.com/docs/82379"
   },
   "supportedProtocols": [
+    "anthropic_messages",
     "openai_compatible",
     "openai_responses",
     "vendor_native"

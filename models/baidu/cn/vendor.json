@@ -66,6 +66,10 @@
     "CN"
   ],
   "protocolBaseUrls": {
+    "anthropic_messages": {
+      "host": "qianfan.baidubce.com",
+      "pathPrefix": "/anthropic"
+    },
     "openai_compatible": {
       "host": "qianfan.baidubce.com",
       "pathPrefix": "/v2"
@@ -79,6 +83,7 @@
     "sourceUrl": "https://cloud.baidu.com/doc/WENXINWORKSHOP/index.html"
   },
   "supportedProtocols": [
+    "anthropic_messages",
     "openai_compatible",
     "vendor_native"
   ],

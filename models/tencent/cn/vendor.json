@@ -75,7 +75,7 @@
   "protocolBaseUrls": {
     "anthropic_messages": {
       "host": "tokenhub.tencentmaas.com",
-      "pathPrefix": ""
+      "pathPrefix": "/anthropic"
     },
     "openai_compatible": {
       "host": "tokenhub.tencentmaas.com",
