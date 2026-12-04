@@ -504,9 +504,14 @@ impl ConfiguredModelGroupIndex {
             let Some(key) = configured_group_code(&group) else {
                 continue;
             };
+            // The operator reads `label`, so an array-shaped name is unwrapped
+            // there too instead of only normalizing the key. A name that is an
+            // empty array carries nothing readable, so the key stands in for it.
+            let display_name = group.display_name();
+            let label = group_token(&display_name).unwrap_or_else(|| key.clone());
             definitions.push(ConfiguredModelGroupDefinition {
                 key: key.clone(),
-                label: group.display_name(),
+                label,
             });
             groups_by_id.insert(group.id, key);
         }
@@ -832,14 +837,59 @@ fn group_has_models_sort_key(group: &ModelCatalogGroup) -> usize {
 fn configured_group_code(group: &UpstreamAccountGroup) -> Option<String> {
     let code = group.code.trim();
     if !code.is_empty() {
-        return Some(code.to_owned());
+        // An array-shaped code still names the scalar it wraps. An array that
+        // wraps nothing (`[]`) is not an identity at all, so fall through to
+        // the name rather than publishing a key the contract forbids
+        // (`minLength: 1`).
+        return group_token(code);
     }
     let name = group.name.trim();
     if name.is_empty() {
         None
     } else {
-        Some(name.to_owned())
+        group_token(name)
     }
+}
+
+/// The scalar identity a single group token carries.
+///
+/// A token wrapped in a JSON array (`["deepseek"]`) yields the scalar it
+/// wraps; every other token is returned trimmed and unchanged.
+fn group_token(value: &str) -> Option<String> {
+    match normalize_group_display_token(value) {
+        Some(scalar) => Some(scalar),
+        None if value.trim().starts_with('[') => None,
+        None => Some(value.trim().to_owned()),
+    }
+}
+
+/// Unwraps a JSON-array-shaped group token (`["deepseek"]`) onto the scalar it
+/// carries (`deepseek`).
+///
+/// Account-group codes occasionally arrive wrapped in a JSON array — a writer
+/// that serialized the vendor set into `group_code`/`group_name` instead of the
+/// scalar identity the column is defined for. Rendering that verbatim puts
+/// `["deepseek"]` in front of the operator, so the catalog surfaces the scalar
+/// the array wraps and falls back to the untouched text only when the array
+/// carries no usable scalar.
+fn normalize_group_display_token(value: &str) -> Option<String> {
+    let trimmed = value.trim();
+    if !(trimmed.starts_with('[') && trimmed.ends_with(']')) {
+        return None;
+    }
+    let inner = &trimmed[1..trimmed.len() - 1];
+    let scalars = inner
+        .split(',')
+        .map(|scalar| scalar.trim().trim_matches('"').trim())
+        .filter(|scalar| !scalar.is_empty())
+        .map(|scalar| scalar.to_owned())
+        .collect::<Vec<_>>();
+    // An empty array (`[]`) names nothing: the caller keeps its existing
+    // fallbacks instead of surfacing a group keyed by an empty token.
+    if scalars.is_empty() {
+        return None;
+    }
+    Some(scalars.join(","))
 }
 
 fn binding_matches_model_capability(
@@ -1572,5 +1622,44 @@ fn group(id: i64, code: &str) -> UpstreamAccountGroup {
         // catalog must not fall back to "every group serves the whole catalog",
         // which would report the catalog total as each group's model count.
         assert!(model_group_keys(&model, &[], &[], &by_id, false).is_empty());
+    }
+
+    #[test]
+    fn array_shaped_group_code_is_unwrapped_to_the_scalar_it_carries() {
+        // A writer serialized the vendor set into the scalar `group_code`
+        // column; the catalog surfaces `deepseek` instead of `["deepseek"]`.
+        assert_eq!(
+            Some("deepseek".to_owned()),
+            super::configured_group_code(&group(10, "[\"deepseek\"]"))
+        );
+    }
+
+    #[test]
+    fn array_shaped_group_name_falls_back_to_the_unwrapped_scalar() {
+        let mut group = group(10, "");
+        group.name = "[\"black_forest_labs\"]".to_owned();
+        // The code is blank, so the name decides the key.
+        assert_eq!(
+            Some("black_forest_labs".to_owned()),
+            super::configured_group_code(&group)
+        );
+    }
+
+    #[test]
+    fn empty_array_group_token_keeps_no_usable_identity() {
+        // `[]` names nothing; it must not become a group keyed by `[]`.
+        assert_eq!(None, super::configured_group_code(&group(10, "[]")));
+    }
+
+    #[test]
+    fn scalar_group_codes_are_untouched() {
+        assert_eq!(
+            Some("deepseek.text".to_owned()),
+            super::configured_group_code(&group(10, "deepseek.text"))
+        );
+        assert_eq!(
+            Some("default".to_owned()),
+            super::configured_group_code(&group(10, "default"))
+        );
     }
 }
