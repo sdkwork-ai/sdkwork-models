@@ -26,6 +26,7 @@
   "rankScore": "1110.000000",
   "regionCode": "cn",
   "releaseStage": "deprecated",
+  "replacementModel": "mimo-v2.6-pro-ultraspeed",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

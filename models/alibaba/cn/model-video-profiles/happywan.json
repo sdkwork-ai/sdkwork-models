@@ -1,0 +1,481 @@
+{
+  "catalogKey": "alibaba/happywan",
+  "modelId": "happywan",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/t2v_range_480p",
+      "displayName": "Text to Video · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "t2v_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/t2v_range_720p",
+      "displayName": "Text to Video · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "t2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 20,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/t2v_range_1080p",
+      "displayName": "Text to Video · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "t2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 30,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/i2v_range_480p",
+      "displayName": "Image to Video · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "i2v_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 40,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/i2v_range_720p",
+      "displayName": "Image to Video · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "i2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 50,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/i2v_range_1080p",
+      "displayName": "Image to Video · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "i2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 60,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/sefv_range_480p",
+      "displayName": "First & Last Frame to Video · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "sefv_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 70,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/sefv_range_720p",
+      "displayName": "First & Last Frame to Video · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "sefv_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 80,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/sefv_range_1080p",
+      "displayName": "First & Last Frame to Video · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "sefv_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 90,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/r2v_range_480p",
+      "displayName": "Reference to Video · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "r2v_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 100,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/r2v_range_720p",
+      "displayName": "Reference to Video · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "r2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 110,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "alibaba/happywan/r2v_range_1080p",
+      "displayName": "Reference to Video · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "r2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 120,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/ext_range_480p",
+      "displayName": "Video Extension · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_extension",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "ext_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 130,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/ext_range_720p",
+      "displayName": "Video Extension · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_extension",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "ext_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 140,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/ext_range_1080p",
+      "displayName": "Video Extension · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_extension",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "ext_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 150,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/edit_range_480p",
+      "displayName": "Video Edit · 2–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "edit_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 160,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/edit_range_720p",
+      "displayName": "Video Edit · 2–45s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "edit_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 170,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "alibaba/happywan/edit_range_1080p",
+      "displayName": "Video Edit · 2–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "profileCode": "edit_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 180,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "1080p"
+      }
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan"
+  },
+  "vendorCode": "alibaba"
+}

@@ -23,6 +23,7 @@
   "rankScore": "720.000000",
   "regionCode": "cn",
   "releaseStage": "deprecated",
+  "replacementModel": "text-embedding-v4",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

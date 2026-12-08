@@ -155,7 +155,9 @@ for (const vendorCode of directories(join(root, "models"))) {
         price.operationCode = operationCode(model.primaryCapability, price.meterCode);
         price.billability = Number(price.unitPrice) > 0 ? "chargeable" : "unknown";
         price.chargeTiming = chargeTiming(price.meterCode);
-        price.calculationMode = "per_unit";
+        if (!["graduated", "volume", "formula"].includes(price.calculationMode)) {
+          price.calculationMode = "per_unit";
+        }
         price.quantityAggregation = price.meterCode === "api_request" ? "distinct_invocation" : "sum";
         price.conditions = conditions(price);
         price.priority = Number.isInteger(price.priority) && price.priority >= 0 ? price.priority : 100;

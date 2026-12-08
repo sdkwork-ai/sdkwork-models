@@ -23,6 +23,7 @@
   "rankScore": "770.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "eleven_multilingual_v2",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

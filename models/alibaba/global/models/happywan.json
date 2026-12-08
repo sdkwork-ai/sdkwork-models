@@ -1,0 +1,50 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "alibaba/happywan",
+  "codingVisible": false,
+  "colorToken": "#ff6a00",
+  "description": "Alibaba ATH HappyWan all-in-one video model: up to 70 multimodal references, single-pass 45-second output, first/last-frame control, video extension and timestamp-targeted editing, with native multilingual audio.",
+  "displayName": "HappyWan",
+  "familyCode": "wanx-video",
+  "inputModalities": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "latencyP50Ms": 120000,
+  "latencyP95Ms": 360000,
+  "lifecycle": "active",
+  "modelId": "happywan",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "900.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://www.qwencloud.com/models/happywan"
+  },
+  "strengths": [
+    "45-second single pass",
+    "70 multimodal references",
+    "Native multilingual audio"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.970000",
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "winRate": "0.920000"
+}

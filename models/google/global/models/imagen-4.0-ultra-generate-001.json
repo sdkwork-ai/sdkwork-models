@@ -23,6 +23,7 @@
   "rankScore": "780.000000",
   "regionCode": "global",
   "releaseStage": "retired",
+  "replacementModel": "gemini-3.1-flash-image",
   "routingState": "disabled",
   "schemaVersion": "1.0.0",
   "shelfState": "archived",

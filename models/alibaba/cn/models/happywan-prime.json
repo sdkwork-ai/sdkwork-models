@@ -1,0 +1,50 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "alibaba/happywan-prime",
+  "codingVisible": false,
+  "colorToken": "#ff6a00",
+  "description": "HappyWan Prime fast tier of Alibaba ATH HappyWan. Same 45-second multimodal video capability with dedicated per-second video input pricing that is lower than generation output pricing.",
+  "displayName": "HappyWan Prime",
+  "familyCode": "wanx-video",
+  "inputModalities": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "latencyP50Ms": 60000,
+  "latencyP95Ms": 180000,
+  "lifecycle": "active",
+  "modelId": "happywan-prime",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "920.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
+  },
+  "strengths": [
+    "Faster generation tier",
+    "45-second single pass",
+    "Lower-priced video input"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.975000",
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "winRate": "0.930000"
+}

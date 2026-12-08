@@ -193,37 +193,37 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "alibaba/qwen3.7-plus",
         "model": "qwen3.7-plus",
         "displayName": "Qwen3.7 Plus",
-        "sortOrder": 6
+        "sortOrder": 8
       },
       {
         "catalogKey": "alibaba/qwen3.8-2.4t-a95b",
         "model": "qwen3.8-2.4t-a95b",
         "displayName": "Qwen3.8 2.4T A95B",
-        "sortOrder": 7
+        "sortOrder": 9
       },
       {
         "catalogKey": "alibaba/qwen3.8-flash",
         "model": "qwen3.8-flash",
         "displayName": "Qwen3.8 Flash",
-        "sortOrder": 8
+        "sortOrder": 10
       },
       {
         "catalogKey": "alibaba/qwen3.8-max",
         "model": "qwen3.8-max",
         "displayName": "Qwen3.8 Max",
-        "sortOrder": 9
+        "sortOrder": 11
       },
       {
         "catalogKey": "alibaba/qwen3.8-omni-flash",
         "model": "qwen3.8-omni-flash",
         "displayName": "Qwen3.8 Omni Flash",
-        "sortOrder": 10
+        "sortOrder": 12
       },
       {
         "catalogKey": "alibaba/qwen4-max",
         "model": "qwen4-max",
         "displayName": "Qwen4 Max",
-        "sortOrder": 11
+        "sortOrder": 13
       }
     ],
     "sortOrder": 3,

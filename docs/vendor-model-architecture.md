@@ -13,16 +13,16 @@ Generated: 2026-11-26
 |---|-------------|--------------|-------------|-----------|---------|-------------|
 | 1 | alibaba | Alibaba Cloud | No | anthropic_messages, openai_compatible, openai_responses, vendor_native | cn, global | CC:partial / CX:convert / GC:convert |
 | 2 | anthropic | Anthropic | No | anthropic_messages | global | CC:supported / CX:unsupported / GC:unsupported |
-| 3 | baidu | Baidu AI Cloud | No | openai_compatible, vendor_native | cn | CC:unsupported / CX:unsupported / GC:unsupported |
+| 3 | baidu | Baidu AI Cloud | No | anthropic_messages, openai_compatible, vendor_native | cn | CC:unsupported / CX:unsupported / GC:unsupported |
 | 4 | black_forest_labs | Black Forest Labs | No | vendor_native | global | CC:unsupported / CX:unsupported / GC:unsupported |
-| 5 | bytedance | ByteDance | No | openai_compatible, openai_responses, vendor_native | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
+| 5 | bytedance | ByteDance | No | anthropic_messages, openai_compatible, openai_responses, vendor_native | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 6 | deepseek | DeepSeek | No | anthropic_messages, openai_compatible, openai_responses | cn, global | CC:convert / CX:convert / GC:convert |
 | 7 | elevenlabs | ElevenLabs | No | vendor_native | global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 8 | google | Google | No | google_gemini, openai_compatible, vendor_native | global | CC:unsupported / CX:unsupported / GC:supported |
 | 9 | kuaishou | Kuaishou | No | vendor_native | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 10 | luma_ai | Luma AI | No | vendor_native | global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 11 | meituan | Meituan | Yes | anthropic_messages, openai_compatible | cn | CC:unsupported / CX:unsupported / GC:unsupported |
-| 12 | minimax | MiniMax | No | openai_compatible, vendor_native | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
+| 12 | minimax | MiniMax | No | anthropic_messages, openai_compatible, vendor_native | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 13 | moonshot | Moonshot Kimi | No | anthropic_messages, openai_compatible | cn, global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 14 | mureka | Mureka | No | vendor_native | global | CC:unsupported / CX:unsupported / GC:unsupported |
 | 15 | openai | OpenAI | No | openai_compatible, openai_responses | global | CC:unsupported / CX:supported / GC:unsupported |
@@ -53,6 +53,8 @@ Generated: 2026-11-26
 | cosyvoice-v3.5-flash | N/A | audio | N/A |
 | cosyvoice-v3.5-plus | N/A | audio | N/A |
 | fun-asr | N/A | audio | N/A |
+| happywan | N/A | video | N/A |
+| happywan-prime | N/A | video | N/A |
 | paraformer-realtime-v2 | N/A | audio | N/A |
 | paraformer-v2 | N/A | audio | N/A |
 | qwen-audio-3.0-asr-flash | N/A | audio | N/A |
@@ -90,6 +92,8 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| happywan | N/A | video | N/A |
+| happywan-prime | N/A | video | N/A |
 | qwen-audio-3.1-asr-flash-filetrans | N/A | audio | N/A |
 | qwen-audio-3.1-tts-flash | N/A | audio | N/A |
 | qwen-image-3.0 | N/A | image | N/A |
@@ -723,8 +727,8 @@ Generated: 2026-11-26
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 249 | 236 |
-| GLOBAL | 22 | 401 | 385 |
+| CN | 15 | 251 | 238 |
+| GLOBAL | 22 | 403 | 387 |
 
 ### Client API Support
 
@@ -740,7 +744,7 @@ Generated: 2026-11-26
 |----------|---------|
 | vendor_native | 21 |
 | openai_compatible | 14 |
-| anthropic_messages | 9 |
+| anthropic_messages | 12 |
 | openai_responses | 6 |
 | google_gemini | 1 |
 

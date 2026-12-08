@@ -27,6 +27,7 @@
   "rankScore": "935.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "gemini-3.1-pro-preview",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

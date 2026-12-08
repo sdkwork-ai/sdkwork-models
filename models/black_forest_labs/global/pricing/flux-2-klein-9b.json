@@ -5,7 +5,7 @@
   "prices": [
     {
       "billability": "chargeable",
-      "calculationMode": "per_unit",
+      "calculationMode": "graduated",
       "chargeTiming": "successful_result",
       "conditions": [],
       "currency": "USD",
@@ -22,7 +22,7 @@
       "productCode": "models.black_forest_labs.image",
       "quantityAggregation": "sum",
       "quantityStep": "0.001",
-      "rateHash": "6b6cd338091884e3c1fd0a0919dfe8164c2f39da581f3b1889149785702703ed",
+      "rateHash": "26b605afd9452ff52bb8150fe23984dfad366fedc9581182b599689f6d2d5af0",
       "rateVariant": "standard",
       "schedule": null,
       "source": {

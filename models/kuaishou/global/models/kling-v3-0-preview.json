@@ -25,6 +25,7 @@
   "rankScore": "790.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "kling-v3",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

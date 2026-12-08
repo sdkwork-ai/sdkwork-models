@@ -28,6 +28,7 @@
   "rankScore": "890.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "kimi-k2.7-code",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

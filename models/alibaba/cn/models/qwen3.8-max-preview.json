@@ -29,6 +29,7 @@
   "rankScore": "1090.000000",
   "regionCode": "cn",
   "releaseStage": "deprecated",
+  "replacementModel": "qwen3.8-max",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

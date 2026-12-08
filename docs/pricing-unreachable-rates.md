@@ -7,7 +7,7 @@ or merging tiers - a product decision, so nothing here is auto-applied.
 
 | reason | count |
 |---|---|
-| dimension_never_populated | 490 |
+| dimension_never_populated | 482 |
 
 `dimension_never_populated`: the runtime has no producer for the dimension at all.
 `time_window_tier_redundant`: a `time_window` rate conditioned on `tier_code`; the
@@ -136,14 +136,6 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | baidu/cn/pricing/ernie-5.0.json | baidu-cn-ernie-5.0-input-32k | llm_input_token | 6.000000 | CNY | 1000000 | tier_code | dimension_never_populated | tier_32k | - |
 | baidu/cn/pricing/ernie-5.0.json | baidu-cn-ernie-5.0-output-128k | llm_output_token | 40.000000 | CNY | 1000000 | tier_code | dimension_never_populated | tier_128k | - |
 | baidu/cn/pricing/ernie-5.0.json | baidu-cn-ernie-5.0-output-32k | llm_output_token | 24.000000 | CNY | 1000000 | tier_code | dimension_never_populated | tier_32k | - |
-| black_forest_labs/global/pricing/flux-2-klein-4b.json | bfl-flux-2-klein-4b-additional-megapixel | image_megapixel | 0.001000 | USD | 1 | tier_code | dimension_never_populated | additional_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-klein-4b.json | bfl-flux-2-klein-4b-first-megapixel | image_megapixel | 0.014000 | USD | 1 | tier_code | dimension_never_populated | first_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-klein-9b.json | bfl-flux-2-klein-9b-additional-megapixel | image_megapixel | 0.002000 | USD | 1 | tier_code | dimension_never_populated | additional_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-klein-9b.json | bfl-flux-2-klein-9b-first-megapixel | image_megapixel | 0.015000 | USD | 1 | tier_code | dimension_never_populated | first_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-max.json | bfl-flux-2-max-mp-additional_megapixel | image_megapixel | 0.030000 | USD | 1 | tier_code | dimension_never_populated | additional_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-max.json | bfl-flux-2-max-mp-first_megapixel | image_megapixel | 0.070000 | USD | 1 | tier_code | dimension_never_populated | first_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-pro.json | bfl-flux-2-pro-mp-additional_megapixel | image_megapixel | 0.015000 | USD | 1 | tier_code | dimension_never_populated | additional_megapixel | - |
-| black_forest_labs/global/pricing/flux-2-pro.json | bfl-flux-2-pro-mp-first_megapixel | image_megapixel | 0.030000 | USD | 1 | tier_code | dimension_never_populated | first_megapixel | - |
 | black_forest_labs/global/pricing/flux-3-image-klein.json | bfl-flux-3-image-klein-image-res_1.5k | image_result | 0.011000 | USD | 1 | tier_code | dimension_never_populated | res_1.5k | - |
 | black_forest_labs/global/pricing/flux-3-image-klein.json | bfl-flux-3-image-klein-image-res_1k | image_result | 0.009000 | USD | 1 | tier_code | dimension_never_populated | res_1k | - |
 | black_forest_labs/global/pricing/flux-3-image-klein.json | bfl-flux-3-image-klein-image-res_2k | image_result | 0.014000 | USD | 1 | tier_code | dimension_never_populated | res_2k | - |

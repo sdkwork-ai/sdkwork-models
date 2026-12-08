@@ -21,6 +21,7 @@
   "primaryCapability": "video",
   "regionCode": "cn",
   "releaseStage": "deprecated",
+  "replacementModel": "pixverse-v6-t2v",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

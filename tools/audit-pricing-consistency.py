@@ -86,7 +86,8 @@ def normalized_price(pricing, price, capability):
         p["operationCode"] = op_code(capability, p["meterCode"])
     p["billability"] = "chargeable" if float(p["unitPrice"]) > 0 else "unknown"
     p["chargeTiming"] = charge_timing(p["meterCode"])
-    p["calculationMode"] = "per_unit"
+    if p.get("calculationMode") not in ("graduated", "volume", "formula"):
+        p["calculationMode"] = "per_unit"
     p["quantityAggregation"] = "distinct_invocation" if p["meterCode"] == "api_request" else "sum"
     p["conditions"] = conditions_of(price)
     p["priority"] = p["priority"] if isinstance(p["priority"], int) and p["priority"] >= 0 else 100

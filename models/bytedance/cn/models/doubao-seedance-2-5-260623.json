@@ -29,6 +29,7 @@
   "rankScore": "880.000000",
   "regionCode": "cn",
   "releaseStage": "deprecated",
+  "replacementModel": "doubao-seedance-2-5-260628",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",

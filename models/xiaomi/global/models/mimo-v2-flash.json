@@ -26,6 +26,7 @@
   "rankScore": "980.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "mimo-v2.5",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
