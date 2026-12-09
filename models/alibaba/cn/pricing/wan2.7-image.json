@@ -1,0 +1,38 @@
+{
+  "catalogKey": "alibaba/wan2.7-image",
+  "currency": "CNY",
+  "modelId": "wan2.7-image",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-02T00:00:00Z",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-wan2-7-image-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "4d44637fd8c1a80c23a887a90908b1cbfefb739cd0e90394f8dfa86a2a54d1e2",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-09T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/wan2-7-image"
+      },
+      "unitPrice": "0.200000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

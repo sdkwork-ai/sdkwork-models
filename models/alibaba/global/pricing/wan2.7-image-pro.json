@@ -1,0 +1,38 @@
+{
+  "catalogKey": "alibaba/wan2.7-image-pro",
+  "currency": "USD",
+  "modelId": "wan2.7-image-pro",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-02T00:00:00Z",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-wan2-7-image-pro-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f7e34d2256475f0bcd52ca8360d51cdc9f199916d216b3326ef1c7444dc15508",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-09T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/wan2.7-image-pro"
+      },
+      "unitPrice": "0.075000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

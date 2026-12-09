@@ -8,7 +8,7 @@
     "warnings": []
   },
   "generatedAt": "2026-11-26T00:00:00Z",
-  "indexSha256": "9eafc55c51dd9f0b55a8cb192c109e01691e139f6fdf3a9a6ce22d2ae3f0b6f3",
+  "indexSha256": "4dbd64a556f1f4c1c6d29cf027f591cd8147d280ecca75867bf9b27105990d46",
   "schemaVersion": "1.1.0",
   "sourceAudit": {
     "errorCount": 0,
@@ -57,17 +57,17 @@
   },
   "vendorChanges": [
     {
-      "modelCount": 45,
-      "pricingFileCount": 45,
+      "modelCount": 47,
+      "pricingFileCount": 47,
       "regionCode": "cn",
-      "sha256": "6fb3e6e9e4fa4d7c5668f1764d7d83433dae99c5afeff75aec1c62fcf0ee1b5e",
+      "sha256": "0dcc466ba88a9a082b0533b434167a07463d0989089068963e6af2e029ddd116",
       "vendorCode": "alibaba"
     },
     {
-      "modelCount": 19,
-      "pricingFileCount": 19,
+      "modelCount": 21,
+      "pricingFileCount": 21,
       "regionCode": "global",
-      "sha256": "ff8a1fef721c67abd51c48d887d6dd2e820b764171222b3e5c049566d617d84a",
+      "sha256": "2154722b0039c9eaeef498f5591bef7cca25bf39b18d9972e84c615d8b8aa8b3",
       "vendorCode": "alibaba"
     },
     {

@@ -1,0 +1,47 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "alibaba/wan2.7-image",
+  "codingVisible": false,
+  "colorToken": "#ff6a00",
+  "description": "Tongyi Wanxiang 2.7 image generation and editing model with text-to-image, sequential image sets, image editing, multi-image reference, and interactive editing.",
+  "displayName": "Wan 2.7 Image",
+  "familyCode": "wanx",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 5000,
+  "latencyP95Ms": 18000,
+  "lifecycle": "active",
+  "modelId": "wan2.7-image",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "rankScore": "820.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://www.qwencloud.com/models/wan2.7-image"
+  },
+  "strengths": [
+    "Text rendering",
+    "Image editing",
+    "Multi-image reference"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.930000",
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "winRate": "0.890000"
+}

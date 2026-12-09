@@ -1,0 +1,38 @@
+{
+  "catalogKey": "alibaba/wan2.7-image-pro",
+  "currency": "CNY",
+  "modelId": "wan2.7-image-pro",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-02T00:00:00Z",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-wan2-7-image-pro-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b7607cf65f7d7c4f9bd348343e7163c09f6430c3fa995b245306a4a68789159b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-09T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/wan2-7-image-pro"
+      },
+      "unitPrice": "0.500000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

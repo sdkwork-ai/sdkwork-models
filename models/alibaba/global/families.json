@@ -25,6 +25,14 @@
       "sortOrder": 30
     },
     {
+      "defaultModel": "wan2.7-image-pro",
+      "displayName": "Wanxiang Image",
+      "familyCode": "wanx",
+      "familyType": "image",
+      "primaryModality": "image",
+      "sortOrder": 35
+    },
+    {
       "defaultModel": "wan3.0-video",
       "displayName": "Wanxiang Video",
       "familyCode": "wanx-video",
