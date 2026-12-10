@@ -8,7 +8,7 @@
   "codingVisible": true,
   "colorToken": "#6366f1",
   "contextTokens": 128000,
-  "description": "OpenAI reasoning model for realtime voice and multimodal interactions.",
+  "description": "OpenAI reasoning model for realtime voice and multimodal interactions. Officially deprecated; announced shutdown: 2027-06-01. Replacement: gpt-realtime-2.1.",
   "displayName": "GPT Realtime 2",
   "familyCode": "gpt-realtime",
   "inputModalities": [
@@ -18,7 +18,7 @@
   ],
   "latencyP50Ms": 160,
   "latencyP95Ms": 650,
-  "lifecycle": "active",
+  "lifecycle": "deprecated",
   "maxInputTokens": 128000,
   "maxOutputTokens": 32000,
   "modelId": "gpt-realtime-2",
@@ -29,13 +29,13 @@
   "primaryCapability": "audio",
   "rankScore": "875.000000",
   "regionCode": "global",
-  "releaseStage": "active",
-  "routingState": "enabled",
+  "releaseStage": "deprecated",
+  "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
-  "shelfState": "listed",
+  "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Realtime",
@@ -53,5 +53,7 @@
   ],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.940000"
+  "winRate": "0.940000",
+  "replacementModel": "gpt-realtime-2.1",
+  "officialRetirementDate": "2027-06-01"
 }

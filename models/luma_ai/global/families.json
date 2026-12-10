@@ -7,6 +7,14 @@
       "familyType": "video",
       "primaryModality": "video",
       "sortOrder": 10
+    },
+    {
+      "defaultModel": "uni-1-max",
+      "displayName": "Luma Image",
+      "familyCode": "luma-image",
+      "familyType": "image",
+      "primaryModality": "image",
+      "sortOrder": 10
     }
   ],
   "regionCode": "global",

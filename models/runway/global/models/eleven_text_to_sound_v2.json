@@ -1,0 +1,35 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "sfx"
+  ],
+  "catalogKey": "runway/eleven_text_to_sound_v2",
+  "codingVisible": false,
+  "description": "ElevenLabs Text to Sound v2 offered through Runway. Runway prices provided-duration audio per second and requests without duration per generation; the upstream ElevenLabs deprecation date does not establish a Runway retirement date.",
+  "displayName": "ElevenLabs Sound Effects",
+  "familyCode": "runway-sfx",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "modelId": "eleven_text_to_sound_v2",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "sfx",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway"
+}

@@ -12,7 +12,7 @@
   "inputModalities": [
     "text"
   ],
-  "lifecycle": "deprecated",
+  "lifecycle": "active",
   "modelId": "speech-02-hd",
   "outputModalities": [
     "audio"
@@ -20,14 +20,13 @@
   "primaryCapability": "audio",
   "rankScore": "760.000000",
   "regionCode": "global",
-  "releaseStage": "deprecated",
-  "replacementModel": "speech-2.8-hd",
-  "routingState": "catalog_only",
+  "releaseStage": "active",
+  "routingState": "enabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.minimax.io/docs/faq/models"
   },
   "strengths": [
     "Text to speech",

@@ -1,0 +1,115 @@
+{
+  "catalogKey": "alibaba/happyhorse-1.1-t2v",
+  "currency": "CNY",
+  "modelId": "happyhorse-1.1-t2v",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_480p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happyhorse-1-1-t2v-output-480p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "ceb2d73b7ea730682b1ed12c9e31d089a955d510adf20e2ecdd1b9a98e43b358",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v"
+      },
+      "tierCode": "res_480p",
+      "unitPrice": "0.450000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_720p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happyhorse-1-1-t2v-output-720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a106e894b102edc38f3de45f0a56fe82c397887674c2afa5e9c9129012f8dd60",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v"
+      },
+      "tierCode": "res_720p",
+      "unitPrice": "0.900000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happyhorse-1-1-t2v-output-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "41d8db1e600e9b8786e862a12cebf4eb2682b53a186852c06d6a5af1e6ab7106",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v"
+      },
+      "tierCode": "res_1080p",
+      "unitPrice": "1.200000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

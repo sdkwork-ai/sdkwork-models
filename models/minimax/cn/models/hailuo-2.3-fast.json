@@ -13,7 +13,7 @@
     "text",
     "image"
   ],
-  "lifecycle": "deprecated",
+  "lifecycle": "active",
   "modelId": "hailuo-2.3-fast",
   "outputModalities": [
     "video"
@@ -21,14 +21,13 @@
   "primaryCapability": "video",
   "rankScore": "810.000000",
   "regionCode": "cn",
-  "releaseStage": "deprecated",
-  "replacementModel": "MiniMax-H3-Highspeed",
-  "routingState": "catalog_only",
+  "releaseStage": "active",
+  "routingState": "enabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.minimaxi.com/docs/faq/models"
   },
   "strengths": [
     "图生视频",

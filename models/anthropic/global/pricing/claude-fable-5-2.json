@@ -254,6 +254,80 @@
       "unitPrice": "20.000000",
       "unitSize": "1000000",
       "evidence": "Batch: Claude Fable 5.2 | 50% discount on output"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "fast_mode"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.anthropic.global.official",
+      "priceId": "anthropic-claude-fable-5-2-fast-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.anthropic.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "264ad3bfaf7b2b4b961868e7f992883f25e27a2d47c95b01be17864dbb67ad6e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      "unitPrice": "16.000000",
+      "unitSize": "1000000",
+      "tierCode": "fast_mode",
+      "effectiveTo": null,
+      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "fast_mode"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.anthropic.global.official",
+      "priceId": "anthropic-claude-fable-5-2-fast-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.anthropic.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "12349b3579b692665b1193dff2e372a3d037e5926eeec484474d26687415f250",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      "unitPrice": "80.000000",
+      "unitSize": "1000000",
+      "tierCode": "fast_mode",
+      "effectiveTo": null,
+      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output."
     }
   ],
   "regionCode": "global",

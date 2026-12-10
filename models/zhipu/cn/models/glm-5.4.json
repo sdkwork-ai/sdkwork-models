@@ -7,14 +7,15 @@
   "codingVisible": true,
   "colorToken": "#7c2d12",
   "contextTokens": 1000000,
-  "description": "GLM-5.4 flagship Loop Transformer model with 1M context, 128K max output and visual understanding. Official overview states it is open to GLM Coding Plan users while the public model API awaits safety evaluation.",
+  "description": "GLM-5.4 flagship Loop Transformer model with 1M context, 128K max output and visual/video understanding; official model API and Chat Completion access are published.",
   "displayName": "GLM-5.4",
   "familyCode": "glm",
   "inputModalities": [
     "text",
-    "image"
+    "image",
+    "video"
   ],
-  "lifecycle": "preview",
+  "lifecycle": "active",
   "maxInputTokens": 1000000,
   "maxOutputTokens": 131072,
   "modelId": "glm-5.4",
@@ -23,13 +24,13 @@
   ],
   "primaryCapability": "chat",
   "regionCode": "cn",
-  "releaseStage": "preview",
-  "routingState": "catalog_only",
+  "releaseStage": "active",
+  "routingState": "enabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/model-overview"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4"
   },
   "strengths": [
     "Flagship",

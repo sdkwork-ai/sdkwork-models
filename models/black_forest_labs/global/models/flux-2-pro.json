@@ -6,7 +6,7 @@
   "catalogKey": "black_forest_labs/flux-2-pro",
   "codingVisible": false,
   "colorToken": "#18181b",
-  "description": "FLUX image generation model.",
+  "description": "FLUX image generation model. Official pricing (checked 2026-12-10): text-to-image starts at $0.03 per output megapixel and image editing starts at $0.045 per output megapixel. The existing generate rate is not overwritten; no separate image.edit price row is materialized because a distinct supported operationCode was not verified.",
   "displayName": "FLUX.2 Pro",
   "familyCode": "flux",
   "inputModalities": [
@@ -28,7 +28,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
   },
   "strengths": [

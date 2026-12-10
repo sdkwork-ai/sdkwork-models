@@ -7,7 +7,7 @@
   "codingVisible": true,
   "colorToken": "#475569",
   "contextTokens": 400000,
-  "description": "GPT-5.4 Nano kept for historical pricing and migration reference. Officially deprecated on 2026-10-01 and scheduled for removal from the API on April 1, 2027; official replacement: gpt-6-luna.",
+  "description": "GPT-5.4 Nano kept for historical pricing and migration reference. Officially deprecated on 2026-10-01 and scheduled for removal from the API on April 1, 2027; official replacement: gpt-6-luna. Official deprecation date: 2027-04-01; recommended replacement: gpt-6-luna.",
   "displayName": "GPT-5.4 Nano",
   "familyCode": "gpt-5",
   "inputModalities": [
@@ -17,7 +17,7 @@
   "latencyP50Ms": 320,
   "latencyP95Ms": 1200,
   "lifecycle": "deprecated",
-  "maxInputTokens": 400000,
+  "maxInputTokens": 272000,
   "maxOutputTokens": 128000,
   "modelId": "gpt-5.4-nano",
   "outputModalities": [
@@ -32,8 +32,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Low latency",
@@ -50,5 +50,6 @@
   ],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.850000"
+  "winRate": "0.850000",
+  "officialRetirementDate": "2027-04-01"
 }

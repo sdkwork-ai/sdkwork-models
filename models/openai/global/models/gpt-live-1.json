@@ -7,14 +7,14 @@
   "catalogKey": "openai/gpt-live-1",
   "codingVisible": false,
   "colorToken": "#6366f1",
-  "description": "Our premier model for natural, expressive voice conversations with smooth interruption handling. GPT-Live sessions are billed per second ($0.05 per minute active, $0.02 per minute standby) without rounding up to a whole minute; backend model and tool usage is charged separately.",
+  "description": "Our premier model for natural, expressive voice conversations with smooth interruption handling. GPT-Live sessions are billed per second ($0.05 per minute active, $0.02 per minute standby) without rounding up to a whole minute; backend model and tool usage is charged separately. Officially deprecated; announced shutdown: 2027-06-01. Replacement: gpt-live-1.1.",
   "displayName": "GPT-Live 1",
   "familyCode": "gpt-realtime",
   "inputModalities": [
     "text",
     "audio"
   ],
-  "lifecycle": "active",
+  "lifecycle": "deprecated",
   "modelId": "gpt-live-1",
   "outputModalities": [
     "text",
@@ -22,13 +22,13 @@
   ],
   "primaryCapability": "audio",
   "regionCode": "global",
-  "releaseStage": "active",
-  "routingState": "enabled",
+  "releaseStage": "deprecated",
+  "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
-  "shelfState": "listed",
+  "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "supportsJsonSchema": false,
   "supportsStreaming": true,
@@ -37,5 +37,7 @@
     "chat"
   ],
   "vendorCode": "openai",
-  "vendorName": "OpenAI"
+  "vendorName": "OpenAI",
+  "replacementModel": "gpt-live-1.1",
+  "officialRetirementDate": "2027-06-01"
 }

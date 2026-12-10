@@ -6,15 +6,14 @@
   "catalogKey": "openai/gpt-4o-mini-transcribe",
   "codingVisible": false,
   "colorToken": "#10a37f",
-  "contextTokens": 128000,
-  "description": "Speech-to-text model powered by GPT-4o Mini. Officially deprecated on 2026-08-26, removal from the API on February 26, 2027; official replacement: gpt-live-transcribe or gpt-transcribe.",
+  "contextTokens": 16000,
+  "description": "Speech-to-text model powered by GPT-4o Mini. Officially deprecated on 2026-08-26, removal from the API on February 26, 2027; official replacement: gpt-live-transcribe or gpt-transcribe. Official deprecation date: 2027-02-26; replacements: gpt-live-transcribe or gpt-transcribe.",
   "displayName": "GPT-4o mini Transcribe",
   "familyCode": "audio",
   "inputModalities": [
     "audio"
   ],
   "lifecycle": "deprecated",
-  "maxInputTokens": 128000,
   "modelId": "gpt-4o-mini-transcribe",
   "outputModalities": [
     "text"
@@ -27,8 +26,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Transcription",
@@ -39,5 +38,7 @@
   "supportsTools": false,
   "usageScopes": [],
   "vendorCode": "openai",
-  "vendorName": "OpenAI"
+  "vendorName": "OpenAI",
+  "officialRetirementDate": "2027-02-26",
+  "maxOutputTokens": 2000
 }

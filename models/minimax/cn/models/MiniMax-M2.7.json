@@ -15,7 +15,7 @@
   ],
   "latencyP50Ms": 740,
   "latencyP95Ms": 2400,
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "maxInputTokens": 204800,
   "maxOutputTokens": 32768,
   "modelId": "MiniMax-M2.7",
@@ -25,13 +25,13 @@
   "primaryCapability": "chat",
   "rankScore": "805.000000",
   "regionCode": "cn",
-  "releaseStage": "deprecated",
+  "releaseStage": "retired",
   "replacementModel": "MiniMax-M3.1-Flash",
-  "routingState": "catalog_only",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://platform.minimaxi.com/docs/faq/models"
   },
   "strengths": [

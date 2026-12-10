@@ -13,7 +13,7 @@
   "inputModalities": [
     "text"
   ],
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "maxInputTokens": 960000,
   "maxOutputTokens": 65536,
   "modelId": "hy4-preview",
@@ -23,13 +23,13 @@
   "primaryCapability": "chat",
   "rankScore": "905.000000",
   "regionCode": "cn",
-  "releaseStage": "deprecated",
+  "releaseStage": "retired",
   "replacementModel": "hy4",
-  "routingState": "catalog_only",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://cloud.tencent.com/document/product/1823/130051"
   },
   "strengths": [

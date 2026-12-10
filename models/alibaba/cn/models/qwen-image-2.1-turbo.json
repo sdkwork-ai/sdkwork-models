@@ -1,0 +1,29 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": ["image"],
+  "catalogKey": "alibaba/qwen-image-2.1-turbo",
+  "codingVisible": false,
+  "description": "Qwen-Image 2.1 Turbo open-weight unified text-to-image generation and image editing with native RGBA transparency, local control and up to 10 reference images. size uses width*height with total pixels from 512*512 to 2048*2048 and aspect ratios from 1:8 to 8:1; when omitted the model recommends a suitable size. Billed per generated image regardless of supported size.",
+  "displayName": "Qwen-Image 2.1 Turbo",
+  "familyCode": "qwen-image",
+  "inputModalities": ["text", "image"],
+  "lifecycle": "active",
+  "modelId": "qwen-image-2.1-turbo",
+  "outputModalities": ["image"],
+  "primaryCapability": "image",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-2-1-turbo"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

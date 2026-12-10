@@ -6,7 +6,7 @@
   "catalogKey": "stability_ai/stable-audio-2.5-sfx",
   "codingVisible": false,
   "colorToken": "#0f766e",
-  "description": "Stable Audio 2.5 sound-effect prompting mode exposed through the official TrackType: SFX tag; not a separately billed SKU. The official pricing page lists only Stable Audio 3.0 and 2.5 at 8 credits per generation, so no standalone price row is recorded and this entry stays catalog-only.",
+  "description": "Stable Audio 2.5 sound-effect prompting mode exposed through the official TrackType: SFX tag; not a separately billed SKU. The official pricing page lists only Stable Audio 3.0 and 2.5 at 8 credits per generation, so no standalone price row is recorded and this entry stays catalog-only. Current official pricing has no standalone SFX SKU; the historical $0.20 row was end-dated 2026-12-10.",
   "displayName": "Stable Audio 2.5 SFX",
   "familyCode": "stable-audio-sfx",
   "inputModalities": [
@@ -27,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://stability.ai/api-pricing-update-25"
   },
   "strengths": [

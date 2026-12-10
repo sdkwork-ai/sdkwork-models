@@ -6,7 +6,7 @@
   "catalogKey": "mureka/mureka-v8",
   "codingVisible": false,
   "colorToken": "#9333ea",
-  "description": "Mureka V8 music generation model with improved melody structure, vocal expression, and emotional depth.",
+  "description": "Mureka V8 music generation model with improved melody structure, vocal expression, and emotional depth. Official changelog uses request model value \"mureka-8\"; catalog modelId remains \"mureka-v8\". No vendorModel/apiModel mapping field exists in the inspected model JSON or schema, so this is recorded only in description; adapter mapping must be verified separately.",
   "displayName": "Mureka V8",
   "familyCode": "mureka",
   "inputModalities": [
@@ -27,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://platform.mureka.ai/pricing"
   },
   "strengths": [

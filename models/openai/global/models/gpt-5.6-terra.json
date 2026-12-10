@@ -17,7 +17,7 @@
   "latencyP50Ms": 900,
   "latencyP95Ms": 3200,
   "lifecycle": "deprecated",
-  "maxInputTokens": 1050000,
+  "maxInputTokens": 922000,
   "maxOutputTokens": 128000,
   "modelId": "gpt-5.6-terra",
   "outputModalities": [
@@ -32,8 +32,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://openai.com/index/previewing-gpt-5-6-sol/"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
   },
   "strengths": [
     "Reasoning",

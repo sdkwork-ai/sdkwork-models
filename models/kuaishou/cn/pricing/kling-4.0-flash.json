@@ -1,0 +1,82 @@
+{
+  "catalogKey": "kuaishou/kling-4.0-flash",
+  "currency": "CNY",
+  "modelId": "kling-4.0-flash",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "noinput_res_720p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方价格原文为 0.6 积分/秒；本行沿用现有 kling-4.0 的 CNY 字段结构，但 unitPrice 数值是官方积分，不是已核实的人民币金额，积分兑人民币换算待确认。无输入视频；总时长=输出时长。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.cn.official",
+      "priceId": "kuaishou-cn-kling-4-0-flash-second-noinput-res-720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c9b8de9fdba1d9fded945b76b6936f0573631649ec12ad79b61d61d3e8831d39",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video?lang=zh-CN"
+      },
+      "tierCode": "noinput_res_720p",
+      "unitPrice": "0.600000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "input_res_720p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方价格原文为 0.4 积分/秒；本行沿用现有 kling-4.0 的 CNY 字段结构，但 unitPrice 数值是官方积分，不是已核实的人民币金额，积分兑人民币换算待确认。有输入视频；输入时长不超过输出时长时总时长=输出时长×2，输入时长大于输出时长时总时长=输入时长+输出时长。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.cn.official",
+      "priceId": "kuaishou-cn-kling-4-0-flash-second-input-res-720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "70b8bfe6b82a814fbc7bb4c8b81898fb227841dc12e87d9ab7fcc3b600760802",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video?lang=zh-CN"
+      },
+      "tierCode": "input_res_720p",
+      "unitPrice": "0.400000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "kuaishou"
+}

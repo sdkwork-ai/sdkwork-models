@@ -7,7 +7,7 @@
   "codingVisible": false,
   "colorToken": "#7c3aed",
   "contextTokens": 32768,
-  "description": "Legacy TTS preview model. 官方 models 页：\"Legacy TTS preview model. We recommend updating to Gemini 3.8 Flash TTS or Gemini 3.8 Flash-Lite TTS.\" 高吞吐生产继任为 gemini-3.8-flash-lite-tts；本模型为 gemini-tts 家族 defaultModel，按家族不变式保持 listed/enabled，家族继任切换待主流程决策。",
+  "description": "Legacy TTS preview model. 官方 models 页：\"Legacy TTS preview model. We recommend updating to Gemini 3.8 Flash TTS or Gemini 3.8 Flash-Lite TTS.\" 高吞吐生产继任为 gemini-3.8-flash-lite-tts；本模型为 gemini-tts 家族 defaultModel，按家族不变式保持 listed/enabled，家族继任切换待主流程决策。 Official shutdown date: 2026-12-18; replacements: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts.",
   "displayName": "Gemini 3.1 Flash TTS Preview",
   "familyCode": "gemini-tts",
   "inputModalities": [
@@ -26,13 +26,13 @@
   "rankScore": "840.000000",
   "regionCode": "global",
   "releaseStage": "preview",
-  "replacementModel": "gemini-3.8-flash-lite-tts",
+  "replacementModel": "gemini-3.8-flash-tts",
   "routingState": "enabled",
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
     "Text to speech",
@@ -45,5 +45,6 @@
   "usageScopes": [],
   "vendorCode": "google",
   "vendorName": "Google",
-  "winRate": "0.850000"
+  "winRate": "0.850000",
+  "officialRetirementDate": "2026-12-18"
 }

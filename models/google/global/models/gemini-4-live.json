@@ -1,0 +1,45 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "chat",
+    "audio"
+  ],
+  "catalogKey": "google/gemini-4-live",
+  "codingVisible": false,
+  "description": "Gemini 4 Live realtime audio/video model released 2026-12-02; official context 128K and maximum output 64K.",
+  "displayName": "Gemini 4 Live",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-4-live",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-4-live"
+  },
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "google",
+  "vendorName": "Google",
+  "contextTokens": 131072,
+  "maxOutputTokens": 65536,
+  "maxInputTokens": 131072
+}

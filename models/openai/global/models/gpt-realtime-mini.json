@@ -6,8 +6,8 @@
   "catalogKey": "openai/gpt-realtime-mini",
   "codingVisible": false,
   "colorToken": "#10a37f",
-  "contextTokens": 128000,
-  "description": "Cost-efficient version of GPT-Realtime. Officially deprecated on 2026-07-20, removal from the API on January 20, 2027; official replacement: gpt-realtime-2.1-mini. Kept listed/enabled until the shutdown date.",
+  "contextTokens": 32000,
+  "description": "Cost-efficient version of GPT-Realtime. Officially deprecated on 2026-07-20, removal from the API on January 20, 2027; official replacement: gpt-realtime-2.1-mini. Kept listed/enabled until the shutdown date. Official deprecation date: 2027-01-20; replacement: gpt-realtime-2.1-mini.",
   "displayName": "GPT-Realtime mini",
   "familyCode": "gpt-realtime",
   "inputModalities": [
@@ -15,7 +15,6 @@
     "text"
   ],
   "lifecycle": "deprecated",
-  "maxInputTokens": 128000,
   "modelId": "gpt-realtime-mini",
   "outputModalities": [
     "audio",
@@ -29,8 +28,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Cost efficiency",
@@ -44,5 +43,7 @@
     "agent"
   ],
   "vendorCode": "openai",
-  "vendorName": "OpenAI"
+  "vendorName": "OpenAI",
+  "officialRetirementDate": "2027-01-20",
+  "maxOutputTokens": 4096
 }

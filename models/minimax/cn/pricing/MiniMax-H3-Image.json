@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "minimax",
+  "regionCode": "cn",
+  "catalogKey": "minimax/MiniMax-H3-Image",
+  "modelId": "MiniMax-H3-Image",
+  "currency": "CNY",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "input_type",
+          "operator": "eq",
+          "value": "text"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-text-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "7c2d8530695ed5e3bf8d4ef98648d4f22d227558ab2bfbc58f1463c38b316538",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "15.000000",
+      "unitSize": "1000000",
+      "inputType": "text"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "input_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-image-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0e023e7b63f15901949e860a7a43e11a68825984ed8e8c87909d34543ba1e43a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "10.000000",
+      "unitSize": "1000000",
+      "inputType": "image"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "output_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "ff2eaee4be6ecf6a81ef4b5d393c8ab56292b2220f581ab38144894cb3adeffa",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "25.000000",
+      "unitSize": "1000000",
+      "outputType": "image"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "minimax",
+  "regionCode": "cn",
+  "catalogKey": "minimax/MiniMax-H3-Image-Highspeed",
+  "modelId": "MiniMax-H3-Image-Highspeed",
+  "currency": "CNY",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "input_type",
+          "operator": "eq",
+          "value": "text"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-highspeed-text-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5ee27a7193f6b2ad92964525ce8d2b91a5f942b403d313dd28ec9fe17dbfba0a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "15.000000",
+      "unitSize": "1000000",
+      "inputType": "text"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "input_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-highspeed-image-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "421e26427b790671cd0c70b37c5f6111a5db2210afdeacbc22e43d569bcb016f",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "20.000000",
+      "unitSize": "1000000",
+      "inputType": "image"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "output_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-h3-image-highspeed-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "047a3ff40e72546f3cd1802e3d8f9ca0935812bd7f6d6c4982491101cc0d1570",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+      },
+      "unitPrice": "50.000000",
+      "unitSize": "1000000",
+      "outputType": "image"
+    }
+  ]
+}

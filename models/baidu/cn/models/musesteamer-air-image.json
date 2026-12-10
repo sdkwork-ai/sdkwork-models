@@ -1,0 +1,39 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "baidu/musesteamer-air-image",
+  "codingVisible": false,
+  "colorToken": "#1e40af",
+  "description": "Baidu Qianfan MuseSteamer Air image generation model. Official price list: CNY 0.05 per image at 1024x1024.",
+  "displayName": "MuseSteamer Air Image",
+  "familyCode": "musesteamer",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "modelId": "musesteamer-air-image",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a"
+  },
+  "strengths": [
+    "Image generation"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "baidu",
+  "vendorName": "Baidu AI Cloud"
+}

@@ -1,0 +1,374 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "black_forest_labs",
+  "regionCode": "global",
+  "catalogKey": "black_forest_labs/flux-3.1-video",
+  "modelId": "flux-3.1-video",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_hd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-fast-hd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c7f379b21d41862d34b21c0c6244346c365b2c29b59e0c8488e74c82d4497487",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.10",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video fast, hd: official list $0.10 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_hd",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_fhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-fast-fhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f49140b452ba9e8140309fa831de0ca8224953f6cb28f8ba8216ec17c10ec733",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.20",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video fast, fhd: official list $0.20 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_fhd",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_qhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-fast-qhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e5d3d4cf8fc14c7b67cfbdeb41ca8200b7ad52cae00374f57d383e79f39afb62",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.26",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video fast, qhd: official list $0.26 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_qhd",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_uhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-fast-uhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c44a9fef79076132d769bf1be44726327388c2efccdb1725ce6ed4e91fa593a6",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.39",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video fast, uhd: official list $0.39 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_uhd",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_hd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-quality-hd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0e3cd53ce4bbceba0047426c0e873ed2802930798a72e185fb718648ed24024e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.12",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video quality, hd: official list $0.12 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_hd",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_fhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-quality-fhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0e41544f17a1eb9d157203a85df9e230bd36a068816e9b51194eb8ce8d7fe8b7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.22",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video quality, fhd: official list $0.22 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_fhd",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_qhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-quality-qhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "929d1b72925332c8809187e51f40a9af0470ea81fc3fe6f0d93d3b96b9c88f92",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.28",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video quality, qhd: official list $0.28 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_qhd",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_uhd"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-video-second-quality-uhd",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f4a4d1edc7f403ac78fbb9570e4bc7f29107b5665859160932e2e4a5bcae4912",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+      },
+      "unitPrice": "0.41",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Video quality, uhd: official list $0.41 per output second for text-to-video and image-to-video. Excludes launch promotion.",
+      "tierCode": "res_uhd",
+      "quality": "quality"
+    }
+  ],
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "referenceToVideoUsdPerSecond": {
+      "fast": {
+        "hd": "0.11",
+        "fhd": "0.21",
+        "qhd": "0.28",
+        "uhd": "0.42"
+      },
+      "quality": {
+        "hd": "0.13",
+        "fhd": "0.23",
+        "qhd": "0.30",
+        "uhd": "0.44"
+      }
+    },
+    "promotion": "50% off 2026-12-09 to 2026-12-23; 25% off 2026-12-23 to 2027-01-06; not standard price.",
+    "skipped": "reference/edit rows need a verified distinct operationCode; video profiles must be synchronized separately.",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+  }
+}

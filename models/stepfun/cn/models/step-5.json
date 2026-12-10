@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "stepfun/step-5",
+  "codingVisible": true,
+  "colorToken": "#0369a1",
+  "contextTokens": 1000000,
+  "description": "StepFun Step 5 flagship multimodal reasoning model with 1M context; official stable pricing is CNY 7/M input tokens, CNY 20/M output tokens and CNY 0.70/M cache-read tokens.",
+  "displayName": "Step 5",
+  "familyCode": "step-flash",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1000000,
+  "maxOutputTokens": 65536,
+  "modelId": "step-5",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+  },
+  "strengths": [
+    "Multimodal",
+    "Reasoning",
+    "Long context",
+    "Agents"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "stepfun",
+  "vendorName": "StepFun"
+}

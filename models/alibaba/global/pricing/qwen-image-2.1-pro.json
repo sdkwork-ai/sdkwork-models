@@ -1,0 +1,38 @@
+{
+  "catalogKey": "alibaba/qwen-image-2.1-pro",
+  "currency": "USD",
+  "modelId": "qwen-image-2.1-pro",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "alibaba-global-qwen-image-2-1-pro-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "818494fed4287c7506836063a2ab7f417502f6b654bc76d038aea9ecd0bed52c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-2-1-pro"
+      },
+      "unitPrice": "0.040000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

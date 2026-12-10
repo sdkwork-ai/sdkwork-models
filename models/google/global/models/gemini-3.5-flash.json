@@ -7,7 +7,7 @@
   "codingVisible": true,
   "colorToken": "#1d4ed8",
   "contextTokens": 1048576,
-  "description": "官方 2026-10-08 弃用公告（changelog）：\"gemini-3.5-flash is deprecated and has been replaced by gemini-3.6-flash. It is no longer available to select in Google AI Studio, and API requests to gemini-3.5-flash are automatically routed to gemini-3.6-flash.\" 旧 id 仅作迁移参考。",
+  "description": "官方 2026-10-08 弃用公告（changelog）：\"gemini-3.5-flash is deprecated and has been replaced by gemini-3.6-flash. It is no longer available to select in Google AI Studio, and API requests to gemini-3.5-flash are automatically routed to gemini-3.6-flash.\" 旧 id 仅作迁移参考。 Official deprecations table lists shutdown N/A: AI Studio selection is unavailable, but endpoints automatically route and do not shut down. Not retired.",
   "displayName": "Gemini 3.5 Flash",
   "familyCode": "gemini",
   "inputModalities": [
@@ -34,8 +34,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
     "Agents",

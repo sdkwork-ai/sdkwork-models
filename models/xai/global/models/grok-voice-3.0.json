@@ -1,0 +1,49 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "streaming"
+  ],
+  "catalogKey": "xai/grok-voice-3.0",
+  "codingVisible": false,
+  "colorToken": "#111827",
+  "contextTokens": null,
+  "description": "Realtime speech-to-speech voice model. Official price is $0.08 per minute ($4.80 per hour) plus a separately listed $0.004 text-input component whose token unit is not explicit; that component is not materialized.",
+  "displayName": "Grok Voice 3.0",
+  "familyCode": "grok",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": null,
+  "modelId": "grok-voice-3.0",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.grok.com/developers/models/grok-voice-3.0"
+  },
+  "strengths": [
+    "Reasoning",
+    "Realtime knowledge",
+    "Vision"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [
+    "agent"
+  ],
+  "vendorCode": "xai",
+  "vendorName": "xAI",
+  "maxOutputTokens": null
+}

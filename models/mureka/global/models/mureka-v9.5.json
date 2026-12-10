@@ -6,7 +6,7 @@
   "catalogKey": "mureka/mureka-v9.5",
   "codingVisible": false,
   "colorToken": "#9333ea",
-  "description": "Mureka V9.5 flagship music generation base model released July 19, 2026 at WAIC 2026. Branded as the least AI-flavored music model: improved vocal-arrangement-emotion balance, breathable arrangement instead of vocal stacking, and tightened prompt adherence. 100-song blind evaluation raised instruction precision from 6.92 to 7.62 with across-the-board gains in melody, vocal, audio quality, and arrangement.",
+  "description": "Mureka V9.5 flagship music generation base model released July 19, 2026 at WAIC 2026. Branded as the least AI-flavored music model: improved vocal-arrangement-emotion balance, breathable arrangement instead of vocal stacking, and tightened prompt adherence. 100-song blind evaluation raised instruction precision from 6.92 to 7.62 with across-the-board gains in melody, vocal, audio quality, and arrangement. Official changelog uses request model value \"mureka-9.5\"; catalog modelId remains \"mureka-v9.5\". No vendorModel/apiModel mapping field exists in the inspected model JSON or schema, so this is recorded only in description; adapter mapping must be verified separately.",
   "displayName": "Mureka V9.5",
   "familyCode": "mureka",
   "inputModalities": [
@@ -28,7 +28,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://platform.mureka.ai/pricing"
   },
   "strengths": [

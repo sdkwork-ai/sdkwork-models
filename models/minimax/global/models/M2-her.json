@@ -15,7 +15,7 @@
   ],
   "latencyP50Ms": 640,
   "latencyP95Ms": 2100,
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "maxInputTokens": 65536,
   "maxOutputTokens": 2048,
   "modelId": "M2-her",
@@ -25,13 +25,13 @@
   "primaryCapability": "chat",
   "rankScore": "735.000000",
   "regionCode": "global",
-  "releaseStage": "deprecated",
+  "releaseStage": "retired",
   "replacementModel": "MiniMax-M3.1-Flash",
-  "routingState": "catalog_only",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://platform.minimax.io/docs/faq/models"
   },
   "strengths": [

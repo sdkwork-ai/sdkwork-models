@@ -12,7 +12,7 @@
       "effectiveFrom": "2026-09-17T00:00:00Z",
       "meterCode": "image_megapixel",
       "minimumQuantity": "0",
-      "notes": "Official FLUX.2 [flex] rate is \"from $0.05\" per output megapixel for both text-to-image and image editing.",
+      "notes": "Official text-to-image from $0.05 per output megapixel; image editing from $0.10 per output megapixel. This row covers image.generate only. No image.edit row was created because a distinct operationCode was not verified; do not use the generate rate as the editing starting price.",
       "operationCode": "image.generate",
       "priceBookCode": "models.black_forest_labs.global.official",
       "priceId": "bfl-flux-2-flex-megapixel",
@@ -26,7 +26,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
       },
       "unitPrice": "0.050000",
@@ -35,5 +35,12 @@
   ],
   "regionCode": "global",
   "schemaVersion": "2.0.0",
-  "vendorCode": "black_forest_labs"
+  "vendorCode": "black_forest_labs",
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "textToImageFromUsdPerMegapixel": "0.05",
+    "imageEditFromUsdPerMegapixel": "0.10",
+    "materialization": "Only image.generate is materialized; image.edit operationCode is unverified.",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing#flux2-models"
+  }
 }

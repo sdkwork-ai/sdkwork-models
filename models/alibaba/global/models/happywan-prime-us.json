@@ -1,0 +1,29 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": ["video"],
+  "catalogKey": "alibaba/happywan-prime-us",
+  "codingVisible": false,
+  "description": "HappyWan Prime US Virginia deployment only; not a Singapore or mainland China regional model. Fast all-in-one video generation with text/image/video/audio input, first-last frame and omni-reference generation, and video extension. Supports 480P/720P/1080P; default 1080P; aspect ratios 16:9, 9:16, 1:1, 4:3, 3:4, 4:5, 5:4, 9:21 and 21:9; standard generation duration is model/API governed and video edit uses duration=-1.",
+  "displayName": "HappyWan Prime US",
+  "familyCode": "wanx-video",
+  "inputModalities": ["text", "image", "video", "audio"],
+  "lifecycle": "active",
+  "modelId": "happywan-prime-us",
+  "outputModalities": ["video"],
+  "primaryCapability": "video",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime-us"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

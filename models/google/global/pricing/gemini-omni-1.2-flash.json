@@ -86,6 +86,43 @@
       },
       "unitPrice": "0.070000",
       "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "output_type",
+          "operator": "eq",
+          "value": "video"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "video_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-omni-1.2-flash-video-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "db3799cc76d838742c791d9791ab294109b5f5de4606de6b5959233aef3bf08e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "12.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "outputType": "video",
+      "evidence": "Official Omni 1.2 Flash video output price: $12 per 1M tokens; text output remains $9."
     }
   ],
   "regionCode": "global",

@@ -1,0 +1,29 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": ["video"],
+  "catalogKey": "alibaba/happyhorse-1.1-i2v",
+  "codingVisible": false,
+  "description": "HappyHorse 1.1 image-to-video from a first-frame image and text prompt. Supports 480P/720P/1080P, default 1080P; duration 3-15 integer seconds, default 5; aspect ratios 16:9, 9:16, 1:1, 4:3, 3:4, 4:5, 5:4, 9:21 and 21:9, default 16:9; first-frame input can determine the output ratio.",
+  "displayName": "HappyHorse 1.1 Image to Video",
+  "familyCode": "wanx-video",
+  "inputModalities": ["text", "image"],
+  "lifecycle": "active",
+  "modelId": "happyhorse-1.1-i2v",
+  "outputModalities": ["video"],
+  "primaryCapability": "video",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/happyhorse-1-1-i2v"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

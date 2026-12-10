@@ -16,7 +16,7 @@
   "latencyP50Ms": 900,
   "latencyP95Ms": 3000,
   "lifecycle": "active",
-  "maxInputTokens": 400000,
+  "maxInputTokens": 272000,
   "maxOutputTokens": 128000,
   "modelId": "chat-latest",
   "outputModalities": [
@@ -30,8 +30,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/chat-latest"
   },
   "strengths": [
     "Conversation",
@@ -45,5 +45,6 @@
     "chat"
   ],
   "vendorCode": "openai",
-  "winRate": "0.993000"
+  "winRate": "0.993000",
+  "contextTokens": 400000
 }

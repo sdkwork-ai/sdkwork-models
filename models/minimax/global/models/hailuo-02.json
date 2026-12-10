@@ -15,7 +15,7 @@
   ],
   "latencyP50Ms": 60000,
   "latencyP95Ms": 180000,
-  "lifecycle": "deprecated",
+  "lifecycle": "active",
   "modelId": "hailuo-02",
   "outputModalities": [
     "video"
@@ -23,14 +23,13 @@
   "primaryCapability": "video",
   "rankScore": "830.000000",
   "regionCode": "global",
-  "releaseStage": "deprecated",
-  "replacementModel": "MiniMax-H3",
-  "routingState": "catalog_only",
+  "releaseStage": "active",
+  "routingState": "enabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-video"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.minimax.io/docs/faq/models"
   },
   "strengths": [
     "Text to video",

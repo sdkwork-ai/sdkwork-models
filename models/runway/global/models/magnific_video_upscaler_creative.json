@@ -5,7 +5,7 @@
   ],
   "catalogKey": "runway/magnific_video_upscaler_creative",
   "codingVisible": false,
-  "description": "Magnific video upscaling model available through the Runway Dev API. Official pricing is per output frame, which has no matching meterCode in this catalog.",
+  "description": "Magnific video upscaling model available through the Runway Dev API. Official pricing is per output frame, which has no matching meterCode in this catalog. Official 2026-12-10 price: 720p/1K $0.007 per output frame, 2K $0.009/frame, 4K $0.012/frame. No pricing row was added because models/meters.json has no video-frame meter; video_result or video_output_second would change the billing unit.",
   "displayName": "Magnific Video Upscaler Creative",
   "familyCode": "runway-video",
   "inputModalities": [
@@ -23,7 +23,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://docs.dev.runwayml.com/guides/models/"
   },
   "supportsJsonSchema": false,

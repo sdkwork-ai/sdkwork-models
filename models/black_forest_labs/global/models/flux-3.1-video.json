@@ -1,0 +1,39 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "black_forest_labs/flux-3.1-video",
+  "codingVisible": false,
+  "description": "FLUX 3.1 Video with synchronized audio through POST /v1/flux-3.1-video. The materialized rates cover text-to-video and start-frame image-to-video in fast/quality modes at hd/fhd/qhd/uhd. Reference-to-video and video-edit rates are documented separately but are not materialized because no distinct operationCode was verified. Launch discounts from 2026-12-09 through 2027-01-06 are promotional and are not stored as standard rates.",
+  "displayName": "FLUX 3.1 Video",
+  "familyCode": "flux",
+  "inputModalities": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "lifecycle": "active",
+  "modelId": "flux-3.1-video",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "black_forest_labs",
+  "vendorName": "Black Forest Labs"
+}

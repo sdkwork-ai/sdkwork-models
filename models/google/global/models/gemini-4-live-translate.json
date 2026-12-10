@@ -1,0 +1,38 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "google/gemini-4-live-translate",
+  "codingVisible": false,
+  "description": "Gemini 4 Live speech-to-speech translation model released 2026-12-02; official context 16K and maximum output 32K.",
+  "displayName": "Gemini 4 Live Translate",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "audio"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-4-live-translate",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate"
+  },
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google",
+  "contextTokens": 16384,
+  "maxOutputTokens": 32768,
+  "maxInputTokens": 16384
+}

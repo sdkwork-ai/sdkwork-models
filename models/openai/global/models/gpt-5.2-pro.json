@@ -1,0 +1,50 @@
+{
+  "apiFormat": "openai_responses",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "openai/gpt-5.2-pro",
+  "codingVisible": true,
+  "colorToken": "#111827",
+  "contextTokens": 400000,
+  "description": "More capable GPT-5.2 reasoning model. Responses API only; Batch API is not supported. Official context 400,000 and maximum output 128,000.",
+  "displayName": "GPT-5.2 Pro",
+  "familyCode": "gpt-5",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "maxOutputTokens": 128000,
+  "modelId": "gpt-5.2-pro",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro"
+  },
+  "strengths": [
+    "Reasoning",
+    "Coding",
+    "Agents",
+    "Vision"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "openai",
+  "vendorName": "OpenAI"
+}

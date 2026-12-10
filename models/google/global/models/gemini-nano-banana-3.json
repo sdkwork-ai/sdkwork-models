@@ -1,0 +1,43 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "google/gemini-nano-banana-3",
+  "codingVisible": false,
+  "description": "Nano Banana 3 image generation and conversational editing model released 2026-12-08; supports 1K, 2K, 4K and 8K output.",
+  "displayName": "Gemini Nano Banana 3",
+  "familyCode": "gemini-image",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-nano-banana-3",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3"
+  },
+  "strengths": [
+    "Image generation",
+    "Conversational editing",
+    "Multi-turn consistency"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "contextTokens": 131072,
+  "maxInputTokens": 131072,
+  "maxOutputTokens": 65536
+}

@@ -1,0 +1,47 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio",
+    "sfx",
+    "music"
+  ],
+  "catalogKey": "bytedance/doubao-seed-audio-1-5-261128",
+  "codingVisible": false,
+  "colorToken": "#dc2626",
+  "description": "Doubao Seed-Audio 1.5 (doubao-seed-audio-1-5-261128) supports text-to-audio, multimodal reference audio, video dubbing and track separation. The materialized CNY/minute rate covers text-to-audio and reference generation without video input; video-input, dubbing and separation rates remain separate pending billing mappings.",
+  "displayName": "Doubao Seed-Audio 1.5",
+  "familyCode": "audio",
+  "inputModalities": [
+    "text",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "doubao-seed-audio-1-5-261128",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.volcengine.com/docs/zh/ark/seed-audio-1-5"
+  },
+  "strengths": [
+    "Universal audio creation",
+    "Voice and dialogue",
+    "Music",
+    "Foley and sound effects",
+    "Ambient sound"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "bytedance",
+  "vendorName": "ByteDance"
+}

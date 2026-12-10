@@ -6,7 +6,7 @@
   "catalogKey": "openai/gpt-4o-mini-tts",
   "codingVisible": false,
   "colorToken": "#6366f1",
-  "description": "Instructable text-to-speech model with steerable tone, pacing, and emotion. Officially deprecated on 2026-10-01 in the TTS group; scheduled for removal from the API on January 6, 2027; official replacement: gpt-realtime-2.1-mini. Kept listed/enabled because it is the default model of the \"gpt-tts\" family; family defaultModel migration needs a main-flow decision.",
+  "description": "Instructable text-to-speech model with steerable tone, pacing, and emotion. Officially deprecated on 2026-10-01 in the TTS group; scheduled for removal from the API on January 6, 2027; official replacement: gpt-realtime-2.1-mini. Kept listed/enabled because it is the default model of the \"gpt-tts\" family; family defaultModel migration needs a main-flow decision. Official deprecation date: 2027-01-06; replacement: gpt-realtime-2.1-mini.",
   "displayName": "GPT-4o mini TTS",
   "familyCode": "gpt-tts",
   "inputModalities": [
@@ -28,8 +28,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Text to speech",
@@ -43,5 +43,6 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.900000"
+  "winRate": "0.900000",
+  "officialRetirementDate": "2027-01-06"
 }

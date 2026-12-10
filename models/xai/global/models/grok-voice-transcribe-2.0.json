@@ -1,0 +1,44 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "xai/grok-voice-transcribe-2.0",
+  "codingVisible": false,
+  "colorToken": "#111827",
+  "contextTokens": null,
+  "description": "Speech-to-text model for REST file transcription and streaming. Official prices are $0.10/hour REST and $0.20/hour Streaming; rates are not materialized because the current catalog has no verified channel/operation discriminator, so routing is catalog-only pending explicit rate configuration.",
+  "displayName": "Grok Voice Transcribe 2.0",
+  "familyCode": "grok",
+  "inputModalities": [
+    "audio"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": null,
+  "modelId": "grok-voice-transcribe-2.0",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
+  },
+  "strengths": [
+    "Reasoning",
+    "Realtime knowledge",
+    "Vision"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "xai",
+  "vendorName": "xAI",
+  "maxOutputTokens": null
+}

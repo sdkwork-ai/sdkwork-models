@@ -59,12 +59,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://docs.x.ai/developers/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
       "thresholdTokens": 200000,
       "unitPrice": "2.500000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
     },
     {
       "billability": "chargeable",
@@ -122,12 +123,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://docs.x.ai/developers/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
       "thresholdTokens": 200000,
       "unitPrice": "0.400000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
     },
     {
       "billability": "chargeable",
@@ -185,12 +187,253 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://docs.x.ai/developers/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
       "thresholdTokens": 200000,
       "unitPrice": "5.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "7f6dc36af935c102126f3a63b7781b1ef3aa39d06060f49167975d54f7c15a25",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "unitPrice": "1.000000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "200000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-input-over-200k-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "7807a64f8d83d401901eb50906d97d15d55f4b2fc1b3a147279a947c549a68b4",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "thresholdTokens": 200000,
+      "unitPrice": "2.000000",
+      "unitSize": "1000000",
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
+      "tierCode": "batch",
+      "effectiveTo": null
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-cache-read-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "85943af1be14784e655248301a865f3c9f852b1cb64f9add1decc08c4cfeda42",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "unitPrice": "0.160000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "200000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-cache-read-over-200k-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "cb2613cc1c4489a53a5da4329f1ceaddd309869881a4606072c9146573137fdb",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "thresholdTokens": 200000,
+      "unitPrice": "0.320000",
+      "unitSize": "1000000",
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
+      "tierCode": "batch",
+      "effectiveTo": null
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-output-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bf8078f5d4278f7a98a94599ea665f46851657a3dd31d93d90344304932311c9",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "unitPrice": "2.000000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "200000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-4.3-output-over-200k-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "30ab407500823a9446f8ac623544fdb3fb148407ce97712303b437abac974cd9",
+      "rateVariant": "batch",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "thresholdTokens": 200000,
+      "unitPrice": "4.000000",
+      "unitSize": "1000000",
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
+      "tierCode": "batch",
+      "effectiveTo": null
     }
   ],
   "regionCode": "global",

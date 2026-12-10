@@ -7,14 +7,14 @@
   "codingVisible": true,
   "colorToken": "#c2410c",
   "contextTokens": 200000,
-  "description": "Deprecated 2026-09-30 and scheduled to retire on 2026-11-30 per the official model-deprecations page; migrate to Claude Sonnet 5.5. 200K context, 64K max output; final listed price $3 input / $15 output per MTok.",
+  "description": "Deprecated 2026-09-30 and scheduled to retire on 2026-11-30 per the official model-deprecations page; migrate to Claude Sonnet 5.5. 200K context, 64K max output; final listed price $3 input / $15 output per MTok. Official Anthropic-operated platform retirement: 2026-11-30; retained for historical pricing and migration reference.",
   "displayName": "Claude Sonnet 4.5",
   "familyCode": "claude",
   "inputModalities": [
     "text",
     "image"
   ],
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "maxInputTokens": 200000,
   "maxOutputTokens": 64000,
   "modelId": "claude-sonnet-4-5",
@@ -23,14 +23,14 @@
   ],
   "primaryCapability": "chat",
   "regionCode": "global",
-  "releaseStage": "deprecated",
+  "releaseStage": "retired",
   "replacementModel": "claude-sonnet-5-5",
-  "routingState": "catalog_only",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/models/overview"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
   },
   "supportsJsonSchema": false,
   "supportsStreaming": true,

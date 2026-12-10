@@ -21,15 +21,16 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "76fdc1e7958c2d181bd44a66683d0c6d92296ab77c964f0c31cc50a330471e8d",
+      "rateHash": "ada0478f9f1ca849be30ee2c1449128e65f7e7dba060a7668a63e5ff010f66e1",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "4.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -55,16 +56,17 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "160f3024c8096caa5a61b7d6a69bcc8a95386696d3a80e9eab3465fe04b06b41",
+      "rateHash": "0f542324dd9d4c51918155ac1d58769ce049fc1eaa6f6d6ab0531f98c77e7478",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "tierCode": "long_context",
       "unitPrice": "8.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -84,15 +86,16 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "819ceac9aad7fb8e20a0aaa2f2ca4f95234c3ef93b2741a641a34ef1aab37335",
+      "rateHash": "1c328da3e6970f278034e391ab6d2455f65eacbc5fa13b145f4e260293bde5cf",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "0.400000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -118,16 +121,17 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "8ae866197afe96f571eb421b46b67cb23f1a0de6f67186e93fc286c687209d10",
+      "rateHash": "a42eb721d871eb81d1f691dd5b8491be1ace3fdbef5c619306305d40e5aadacd",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "tierCode": "long_context",
       "unitPrice": "0.800000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -147,15 +151,16 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "3c6ccd616c2088e09290696804e68c63950bcd8ad113bc24f1240161c8f0fbc2",
+      "rateHash": "06d70a41694a565f5be8424647e74096c3dcba6f018870c1ece00922a6ad419c",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "5.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -181,16 +186,17 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "49a7ab82638944ffc8d73d915d8e2e610d9b66ae98cd40bef6ddd505bf08dd74",
+      "rateHash": "f6b90d2ab7f5f5d8a41dc87e131fc6c7bb62d169faaf00d64535882921c2e0c4",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "tierCode": "long_context",
       "unitPrice": "10.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -210,15 +216,16 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "aa899dc7bb8b0a58d8246f159d681213085e5a0f06ba446c9c0906e8c1260433",
+      "rateHash": "b70133fe3969bed6e70446dc13d00d079497dc8dcec15e4ad364cdc4de2fb8bf",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "20.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -244,16 +251,17 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "871fa59efea980c7256791e7e5e05a39f50eb34184e668a901b114966a7718e7",
+      "rateHash": "59d767c98cd8be024910111449e09052f5c9d9a2122359fdb62bba43f4b9af0b",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "tierCode": "long_context",
       "unitPrice": "30.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     },
     {
       "billability": "chargeable",
@@ -338,6 +346,274 @@
       },
       "unitPrice": "0.030000",
       "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-input-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "46cba810b1cfec5387962c1bd61f917f704e306d89aa52c3a40049882d327a81",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "unitPrice": "5.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "long_context"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-input-long-context-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "34af897b3b9d35e2bd852fd2cb66b2fcbcbcdab00331bd1d4f0ce2f2c226bbfc",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "tierCode": "long_context",
+      "unitPrice": "10.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-cache-read-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bfb7be800995a066159c510b8afa34d874d1c4729e39e2efd3bc9ed0ccd4ce6e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "unitPrice": "0.500000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "long_context"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-cache-read-long-context-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "9a73619beaad7ed4013cb79c327f0e6b82b256c35e135f6e6c1f1e8c6ba290c0",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "tierCode": "long_context",
+      "unitPrice": "1.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_write_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-cache-write-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f3c7432786c7cade97fcc09df47f4763bcf13469767279fb596107827b7f790e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "unitPrice": "6.250000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "long_context"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_cache_write_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-cache-write-long-context-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "8e76d2aca1ed79ecbe40d1c27a962f0b87c18526ef867747ecef8a353dac4f20",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "tierCode": "long_context",
+      "unitPrice": "12.500000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-output-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c96ba347ddbb2a57811ecf01b6b69e1afaa73b0f18271af449f85f0cb13308d7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "unitPrice": "30.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "long_context"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-6-sol-output-long-context-20261210",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "333789ada9fd0430ff8eb289eb083db6045571be5055baf6ac4c218211906c30",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
+      },
+      "tierCode": "long_context",
+      "unitPrice": "45.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.6 Sol rate; short/long context values verified 2026-12-10. Existing 30-minute cache-write meter retained; no 12-hour tier inferred."
     }
   ],
   "regionCode": "global",

@@ -1,0 +1,43 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "embedding"
+  ],
+  "catalogKey": "google/gemini-embedding-001",
+  "codingVisible": false,
+  "colorToken": "#4285f4",
+  "description": "Gemini Embedding 001 text embedding model; standard input price 0.15 USD per 1M tokens.",
+  "displayName": "Gemini Embedding 001",
+  "familyCode": "gemini-embedding",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-embedding-001",
+  "outputModalities": [
+    "embedding"
+  ],
+  "primaryCapability": "embedding",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-embedding-001"
+  },
+  "strengths": [
+    "Semantic search",
+    "Clustering",
+    "Retrieval"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google",
+  "contextTokens": 2048,
+  "maxInputTokens": 2048
+}

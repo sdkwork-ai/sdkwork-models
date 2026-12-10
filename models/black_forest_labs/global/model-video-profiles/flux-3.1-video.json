@@ -1,0 +1,253 @@
+{
+  "catalogKey": "black_forest_labs/flux-3.1-video",
+  "modelId": "flux-3.1-video",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/t2v_range_720p",
+      "displayName": "Text to Video · 5–10s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "t2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/t2v_range_fhd",
+      "displayName": "Text to Video · 5–10s · fhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "t2v_range_fhd",
+      "resolution": "fhd",
+      "resolutionTierCode": "res_fhd",
+      "sortOrder": 20,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "fhd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/t2v_range_hd",
+      "displayName": "Text to Video · 5–10s · hd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "t2v_range_hd",
+      "resolution": "hd",
+      "resolutionTierCode": "res_hd",
+      "sortOrder": 30,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "hd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/t2v_range_qhd",
+      "displayName": "Text to Video · 5–10s · qhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "t2v_range_qhd",
+      "resolution": "qhd",
+      "resolutionTierCode": "res_qhd",
+      "sortOrder": 40,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "qhd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/t2v_range_uhd",
+      "displayName": "Text to Video · 5–10s · uhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "t2v_range_uhd",
+      "resolution": "uhd",
+      "resolutionTierCode": "res_uhd",
+      "sortOrder": 50,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "uhd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/i2v_range_720p",
+      "displayName": "Image to Video · 5–10s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 60,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/i2v_range_fhd",
+      "displayName": "Image to Video · 5–10s · fhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_range_fhd",
+      "resolution": "fhd",
+      "resolutionTierCode": "res_fhd",
+      "sortOrder": 70,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "fhd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/i2v_range_hd",
+      "displayName": "Image to Video · 5–10s · hd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_range_hd",
+      "resolution": "hd",
+      "resolutionTierCode": "res_hd",
+      "sortOrder": 80,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "hd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/i2v_range_qhd",
+      "displayName": "Image to Video · 5–10s · qhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_range_qhd",
+      "resolution": "qhd",
+      "resolutionTierCode": "res_qhd",
+      "sortOrder": 90,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "qhd"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "black_forest_labs/flux-3.1-video/i2v_range_uhd",
+      "displayName": "Image to Video · 5–10s · uhd",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_range_uhd",
+      "resolution": "uhd",
+      "resolutionTierCode": "res_uhd",
+      "sortOrder": 100,
+      "wireParameters": {
+        "duration": "5-10",
+        "resolution": "uhd"
+      }
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
+  },
+  "vendorCode": "black_forest_labs"
+}

@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "elevenlabs/eleven_multilingual_ttv_v2",
+  "codingVisible": false,
+  "description": "Multilingual Text to Voice model and default of the voice-design API; listed in the current Models overview. No model-specific official API price was verified, so it is catalog-only with no pricing row.",
+  "displayName": "Eleven Multilingual TTV v2",
+  "familyCode": "elevenlabs-tts",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "lifecycle": "catalog_only",
+  "modelId": "eleven_multilingual_ttv_v2",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/docs/models"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "elevenlabs",
+  "vendorName": "ElevenLabs"
+}

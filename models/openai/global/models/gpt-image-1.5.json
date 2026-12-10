@@ -6,7 +6,7 @@
   "catalogKey": "openai/gpt-image-1.5",
   "codingVisible": false,
   "colorToken": "#0f766e",
-  "description": "Previous OpenAI image generation model. Officially deprecated on 2026-06-02; scheduled for removal from the API on December 1, 2026; official replacements: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
+  "description": "Previous OpenAI image generation model. Officially deprecated on 2026-06-02; scheduled for removal from the API on December 1, 2026; official replacements: gpt-image-2.6-sunburst or gpt-image-2.6-flare. Official model status is shut down/retired; retired in the catalog on 2026-12-10 after documentation verification. Historical pricing retained.",
   "displayName": "GPT Image 1.5",
   "familyCode": "gpt-image",
   "inputModalities": [
@@ -15,7 +15,7 @@
   ],
   "latencyP50Ms": 4200,
   "latencyP95Ms": 16000,
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "modelId": "gpt-image-1.5",
   "outputModalities": [
     "image"
@@ -23,14 +23,14 @@
   "primaryCapability": "image",
   "rankScore": "790.000000",
   "regionCode": "global",
-  "releaseStage": "deprecated",
+  "releaseStage": "retired",
   "replacementModel": "gpt-image-2.6-sunburst",
-  "routingState": "catalog_only",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Image generation",

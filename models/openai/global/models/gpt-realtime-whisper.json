@@ -6,7 +6,7 @@
   "catalogKey": "openai/gpt-realtime-whisper",
   "codingVisible": false,
   "colorToken": "#10a37f",
-  "contextTokens": 128000,
+  "contextTokens": 16000,
   "description": "Streaming speech-to-text model for realtime transcription using Whisper.",
   "displayName": "GPT-Realtime-Whisper",
   "familyCode": "audio",
@@ -14,7 +14,6 @@
     "audio"
   ],
   "lifecycle": "active",
-  "maxInputTokens": 128000,
   "modelId": "gpt-realtime-whisper",
   "outputModalities": [
     "text"
@@ -26,8 +25,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-whisper"
   },
   "strengths": [
     "Realtime transcription",
@@ -38,5 +37,6 @@
   "supportsTools": false,
   "usageScopes": [],
   "vendorCode": "openai",
-  "vendorName": "OpenAI"
+  "vendorName": "OpenAI",
+  "maxOutputTokens": 2000
 }

@@ -1,0 +1,77 @@
+{
+  "catalogKey": "kuaishou/kling-4.0-flash",
+  "modelId": "kling-4.0-flash",
+  "profiles": [
+    {
+      "catalogKey": "kuaishou/kling-4.0-flash/t2v_range_720p",
+      "displayName": "Text to Video · 3–20s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 20,
+      "minDurationSeconds": 3,
+      "pricingTierCodes": [
+        "noinput_res_720p"
+      ],
+      "profileCode": "t2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "duration": "3-20",
+        "resolution": "720p"
+      }
+    },
+    {
+      "catalogKey": "kuaishou/kling-4.0-flash/i2v_range_720p",
+      "displayName": "Single First Frame to Video · 3–20s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 20,
+      "minDurationSeconds": 3,
+      "pricingTierCodes": [
+        "noinput_res_720p"
+      ],
+      "profileCode": "i2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 20,
+      "wireParameters": {
+        "duration": "3-20",
+        "resolution": "720p"
+      }
+    },
+    {
+      "catalogKey": "kuaishou/kling-4.0-flash/r2v_range_720p",
+      "displayName": "Omni Reference to Video · 3–20s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 20,
+      "minDurationSeconds": 3,
+      "pricingTierCodes": [
+        "noinput_res_720p",
+        "input_res_720p"
+      ],
+      "profileCode": "r2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 30,
+      "wireParameters": {
+        "duration": "3-20",
+        "resolution": "720p"
+      }
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://klingai.com/document-api/apiReference/updateNotice"
+  },
+  "vendorCode": "kuaishou"
+}

@@ -6,7 +6,7 @@
   "catalogKey": "google/gemini-4-argon",
   "codingVisible": true,
   "contextTokens": 1048576,
-  "description": "Gemini 4 Argon flagship reasoning model, GA 2026-10-13; unified 1M context window, long decode up to 1M tokens, built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents. Implicit caching only; explicit caching not supported.",
+  "description": "Gemini 4 Argon flagship reasoning model, GA 2026-10-13; unified 1M context window, long decode up to 1M tokens, built for complex software engineering, deep mathematical and scientific problem solving, autonomous multi-step agents. Implicit caching only; explicit caching not supported. Officially deprecated; on 2026-12-15 API requests automatically route to gemini-4-carbon and are billed at Carbon rates. This is automatic routing, not an immediate request failure.",
   "displayName": "Gemini 4 Argon",
   "familyCode": "gemini",
   "inputModalities": [
@@ -15,7 +15,7 @@
     "audio",
     "video"
   ],
-  "lifecycle": "active",
+  "lifecycle": "deprecated",
   "maxInputTokens": 1048576,
   "maxOutputTokens": 65536,
   "modelId": "gemini-4-argon",
@@ -24,13 +24,13 @@
   ],
   "primaryCapability": "chat",
   "regionCode": "global",
-  "releaseStage": "active",
-  "routingState": "enabled",
+  "releaseStage": "deprecated",
+  "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
-  "shelfState": "listed",
+  "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
     "Reasoning",
@@ -46,5 +46,6 @@
     "chat",
     "agent"
   ],
-  "vendorCode": "google"
+  "vendorCode": "google",
+  "replacementModel": "gemini-4-carbon"
 }

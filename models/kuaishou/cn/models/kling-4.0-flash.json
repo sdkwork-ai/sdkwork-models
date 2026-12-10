@@ -1,0 +1,44 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "kuaishou/kling-4.0-flash",
+  "codingVisible": false,
+  "colorToken": "#7c3aed",
+  "description": "Kling 4.0 Flash 视频生成模型，支持 3~20 秒、720P，以及文生视频、单张首帧图生视频和全能参考生视频；不支持首尾帧组合或多关键帧。官方积分价格：无输入视频 0.6 积分/秒，有输入视频 0.4 积分/秒；积分兑人民币金额待确认。",
+  "displayName": "Kling 4.0 Flash",
+  "familyCode": "kling",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "kling-4.0-flash",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://klingai.com/document-api/pricing/base/video?lang=zh-CN"
+  },
+  "strengths": [
+    "3~20 秒视频",
+    "720P",
+    "单张首帧",
+    "全能参考"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "kuaishou",
+  "vendorName": "Kuaishou"
+}

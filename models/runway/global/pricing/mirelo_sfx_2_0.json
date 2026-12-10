@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway",
+  "regionCode": "global",
+  "catalogKey": "runway/mirelo_sfx_2_0",
+  "modelId": "mirelo_sfx_2_0",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "audio_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "sound.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-mirelo_sfx_2_0-second",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.sfx",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "aae5e4662c8d37e414434d23d274258c9a3c1953c46806f29c8979d2cb53f060",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.020000",
+      "unitSize": "1",
+      "notes": "2 credits per second per variant = $0.02/s/variant; rounded up per request, minimum 1 credit. Variant count multiplies the charge."
+    }
+  ]
+}

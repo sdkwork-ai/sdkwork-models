@@ -7,7 +7,7 @@ or merging tiers - a product decision, so nothing here is auto-applied.
 
 | reason | count |
 |---|---|
-| dimension_never_populated | 482 |
+| dimension_never_populated | 559 |
 
 `dimension_never_populated`: the runtime has no producer for the dimension at all.
 `time_window_tier_redundant`: a `time_window` rate conditioned on `tier_code`; the
@@ -33,6 +33,8 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | alibaba/cn/pricing/qwen3.8-2.4t-a95b.json | alibaba-cn-qwen3.8-2.4t-a95b-cache-read-explicit | llm_cache_read_token | 1.000000 | CNY | 1000000 | tier_code | dimension_never_populated | explicit_cache_read | - |
 | alibaba/cn/pricing/qwen3.8-2.4t-a95b.json | alibaba-cn-qwen3.8-2.4t-a95b-cache-read-implicit | llm_cache_read_token | 1.500000 | CNY | 1000000 | tier_code | dimension_never_populated | implicit_cache | - |
 | alibaba/cn/pricing/qwen3.8-2.4t-a95b.json | alibaba-cn-qwen3.8-2.4t-a95b-cache-write | llm_cache_write_token | 15.000000 | CNY | 1000000 | tier_code | dimension_never_populated | explicit_cache_write | - |
+| alibaba/cn/pricing/z-image-turbo.json | alibaba-cn-z-image-turbo-result-standard | image_result | 0.100000 | CNY | 1 | tier_code | dimension_never_populated | standard | - |
+| alibaba/cn/pricing/z-image-turbo.json | alibaba-cn-z-image-turbo-result-thinking | image_result | 0.200000 | CNY | 1 | tier_code | dimension_never_populated | thinking | - |
 | alibaba/global/pricing/qwen-image-3.0-pro.json | qwen-global-qwen-image-3.0-pro-result-1k | image_result | 0.040000 | USD | 1 | tier_code | dimension_never_populated | res_1k | - |
 | alibaba/global/pricing/qwen-image-3.0-pro.json | qwen-global-qwen-image-3.0-pro-result-2k | image_result | 0.075000 | USD | 1 | tier_code | dimension_never_populated | res_2k | - |
 | alibaba/global/pricing/qwen-image-3.0.json | qwen-global-qwen-image-3.0-result-1k | image_result | 0.030000 | USD | 1 | tier_code | dimension_never_populated | res_1k | - |
@@ -59,20 +61,30 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | alibaba/global/pricing/qwen4-max.json | qwen-global-qwen4-max-cache-read | llm_cache_read_token | 0.075000 | USD | 1000000 | tier_code | dimension_never_populated | explicit_cache_read | - |
 | alibaba/global/pricing/qwen4-max.json | qwen-global-qwen4-max-cache-read-implicit | llm_cache_read_token | 0.075000 | USD | 1000000 | tier_code | dimension_never_populated | implicit_cache | - |
 | alibaba/global/pricing/qwen4-max.json | qwen-global-qwen4-max-cache-write | llm_cache_write_token | 1.875000 | USD | 1000000 | tier_code | dimension_never_populated | explicit_cache_write | - |
+| alibaba/global/pricing/z-image-turbo.json | alibaba-global-z-image-turbo-result-standard | image_result | 0.015000 | USD | 1 | tier_code | dimension_never_populated | standard | - |
+| alibaba/global/pricing/z-image-turbo.json | alibaba-global-z-image-turbo-result-thinking | image_result | 0.030000 | USD | 1 | tier_code | dimension_never_populated | thinking | - |
 | anthropic/global/pricing/claude-fable-5-1.json | anthropic-claude-fable-5-1-cache-write | llm_cache_write_token | 12.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-fable-5-1.json | anthropic-claude-fable-5-1-cache-write-1h | llm_cache_write_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-fable-5-1.json | anthropic-claude-fable-5-1-input-batch | llm_input_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-fable-5-1.json | anthropic-claude-fable-5-1-output-batch | llm_output_token | 25.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-cache-write | llm_cache_write_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-cache-write-1h | llm_cache_write_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-fast-input | llm_input_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
+| anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-fast-output | llm_output_token | 80.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
 | anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-input-batch | llm_input_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-fable-5-2.json | anthropic-claude-fable-5-2-output-batch | llm_output_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-fable-5.json | anthropic-claude-fable-5-cache-write | llm_cache_write_token | 12.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-fable-5.json | anthropic-claude-fable-5-cache-write-1h | llm_cache_write_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-fable-5.json | anthropic-claude-fable-5-input-batch | llm_input_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-fable-5.json | anthropic-claude-fable-5-output-batch | llm_output_token | 25.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-batch-input | llm_input_token | 0.500000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-batch-output | llm_output_token | 2.500000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-cache-write | llm_cache_write_token | 1.250000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-cache-write-1h | llm_cache_write_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-input | llm_input_token | 0.050000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-input-over-100k | llm_input_token | 0.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch_prompts_over_100k | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-output | llm_output_token | 0.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-output-over-100k | llm_output_token | 1.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch_prompts_over_100k | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-read-over-100k | llm_cache_read_token | 0.050000 | USD | 1000000 | tier_code | dimension_never_populated | prompts_over_100k | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-write | llm_cache_write_token | 0.125000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-write-1h | llm_cache_write_token | 0.200000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
@@ -86,6 +98,8 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | anthropic/global/pricing/claude-mythos-5-1.json | anthropic-claude-mythos-5-1-output-batch | llm_output_token | 25.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-cache-write | llm_cache_write_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-cache-write-1h | llm_cache_write_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-fast-input | llm_input_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
+| anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-fast-output | llm_output_token | 80.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
 | anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-input-batch | llm_input_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-mythos-5-2.json | anthropic-claude-mythos-5-2-output-batch | llm_output_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-mythos-5.json | anthropic-claude-mythos-5-cache-write | llm_cache_write_token | 12.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
@@ -124,12 +138,16 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | anthropic/global/pricing/claude-opus-5.json | anthropic-claude-opus-5-output-batch | llm_output_token | 12.500000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-4-5.json | anthropic-claude-sonnet-4-5-cache-write | llm_cache_write_token | 3.750000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-sonnet-4-5.json | anthropic-claude-sonnet-4-5-cache-write-1h | llm_cache_write_token | 6.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-sonnet-4-6.json | anthropic-claude-sonnet-4-6-batch-input | llm_input_token | 1.500000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-sonnet-4-6.json | anthropic-claude-sonnet-4-6-batch-output | llm_output_token | 7.500000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-4-6.json | anthropic-claude-sonnet-4-6-cache-write | llm_cache_write_token | 3.750000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-sonnet-4-6.json | anthropic-claude-sonnet-4-6-cache-write-1h | llm_cache_write_token | 6.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-cache-write | llm_cache_write_token | 2.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-cache-write-1h | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-output-batch | llm_output_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-batch-input | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-batch-output | llm_output_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-cache-write | llm_cache_write_token | 2.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-cache-write-1h | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | baidu/cn/pricing/ernie-5.0.json | baidu-cn-ernie-5.0-input-128k | llm_input_token | 10.000000 | CNY | 1000000 | tier_code | dimension_never_populated | tier_128k | - |
@@ -146,6 +164,18 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | black_forest_labs/global/pricing/flux-3-image.json | bfl-flux-3-image-image-res_2k | image_result | 0.100000 | USD | 1 | tier_code | dimension_never_populated | res_2k | - |
 | black_forest_labs/global/pricing/flux-3-image.json | bfl-flux-3-image-image-res_4k | image_result | 0.607000 | USD | 1 | tier_code | dimension_never_populated | res_4k | - |
 | black_forest_labs/global/pricing/flux-3-image.json | bfl-flux-3-image-image-res_768sq | image_result | 0.041000 | USD | 1 | tier_code | dimension_never_populated | res_768sq | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-1_5k | image_result | 0.024 | USD | 1 | tier_code | dimension_never_populated | res_1_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-1k | image_result | 0.015 | USD | 1 | tier_code | dimension_never_populated | res_1k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-2_5k | image_result | 0.066 | USD | 1 | tier_code | dimension_never_populated | res_2_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-2k | image_result | 0.040 | USD | 1 | tier_code | dimension_never_populated | res_2k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-3_5k | image_result | 0.089 | USD | 1 | tier_code | dimension_never_populated | res_3_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-fast-4k | image_result | 0.110 | USD | 1 | tier_code | dimension_never_populated | res_4k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-1_5k | image_result | 0.042 | USD | 1 | tier_code | dimension_never_populated | res_1_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-1k | image_result | 0.030 | USD | 1 | tier_code | dimension_never_populated | res_1k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-2_5k | image_result | 0.130 | USD | 1 | tier_code | dimension_never_populated | res_2_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-2k | image_result | 0.060 | USD | 1 | tier_code | dimension_never_populated | res_2k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-3_5k | image_result | 0.203 | USD | 1 | tier_code | dimension_never_populated | res_3_5k | - |
+| black_forest_labs/global/pricing/flux-3.1-image.json | bfl-flux-3.1-image-image-quality-4k | image_result | 0.280 | USD | 1 | tier_code | dimension_never_populated | res_4k | - |
 | bytedance/cn/pricing/doubao-seed-2-0-code-preview-260215.json | bytedance-cn-doubao-seed-2-0-code-preview-260215-cache-read-input_128k_256k | llm_cache_read_token | 1.92 | CNY | 1000000 | tier_code | dimension_never_populated | input_128k_256k | - |
 | bytedance/cn/pricing/doubao-seed-2-0-code-preview-260215.json | bytedance-cn-doubao-seed-2-0-code-preview-260215-cache-read-input_32k_128k | llm_cache_read_token | 0.96 | CNY | 1000000 | tier_code | dimension_never_populated | input_32k_128k | - |
 | bytedance/cn/pricing/doubao-seed-2-0-code-preview-260215.json | bytedance-cn-doubao-seed-2-0-code-preview-260215-cache-read-input_le_32k | llm_cache_read_token | 0.64 | CNY | 1000000 | tier_code | dimension_never_populated | input_le_32k | - |
@@ -289,9 +319,13 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | openai/global/pricing/gpt-5.6-luna.json | openai-gpt-5-6-luna-input-long-context | llm_input_token | 0.400000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-luna.json | openai-gpt-5-6-luna-output-long-context | llm_output_token | 1.800000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-cache-read-long-context | llm_cache_read_token | 0.800000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-cache-read-long-context-20261210 | llm_cache_read_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-cache-write-long-context | llm_cache_write_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-cache-write-long-context-20261210 | llm_cache_write_token | 12.500000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-input-long-context | llm_input_token | 8.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-input-long-context-20261210 | llm_input_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-output-long-context | llm_output_token | 30.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-5.6-sol.json | openai-gpt-5-6-sol-output-long-context-20261210 | llm_output_token | 45.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-terra.json | openai-gpt-5-6-terra-cache-read-long-context | llm_cache_read_token | 0.400000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-terra.json | openai-gpt-5-6-terra-cache-write-long-context | llm_cache_write_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-5.6-terra.json | openai-gpt-5-6-terra-input-long-context | llm_input_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
@@ -480,6 +514,48 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | vidu/global/pricing/viduq2.json | vidu-global-viduq2-image-t2i-1080p | image_result | 0.030000 | USD | 1 | tier_code | dimension_never_populated | t2i_1080p | - |
 | vidu/global/pricing/viduq2.json | vidu-global-viduq2-image-t2i-2k | image_result | 0.040000 | USD | 1 | tier_code | dimension_never_populated | t2i_2k | - |
 | vidu/global/pricing/viduq2.json | vidu-global-viduq2-image-t2i-4k | image_result | 0.050000 | USD | 1 | tier_code | dimension_never_populated | t2i_4k | - |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-cache-read-batch | llm_cache_read_token | 0.160000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-cache-read-over-200k-batch | llm_cache_read_token | 0.320000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-input-over-200k-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-output-batch | llm_output_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-non-reasoning.json | xai-grok-4.20-0309-non-reasoning-output-over-200k-batch | llm_output_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-cache-read-batch | llm_cache_read_token | 0.160000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-cache-read-over-200k-batch | llm_cache_read_token | 0.320000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-input-over-200k-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-output-batch | llm_output_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-0309-reasoning.json | xai-grok-4.20-0309-reasoning-output-over-200k-batch | llm_output_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-cache-read-batch | llm_cache_read_token | 0.160000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-cache-read-over-200k-batch | llm_cache_read_token | 0.320000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-input-over-200k-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-output-batch | llm_output_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.20-multi-agent-0309.json | xai-grok-4.20-multi-agent-0309-output-over-200k-batch | llm_output_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-cache-read-batch | llm_cache_read_token | 0.160000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-cache-read-over-200k-batch | llm_cache_read_token | 0.320000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-input-over-200k-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-output-batch | llm_output_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.3.json | xai-grok-4.3-output-over-200k-batch | llm_output_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-cache-read-batch | llm_cache_read_token | 0.240000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-cache-read-over-200k-batch | llm_cache_read_token | 0.480000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-input-batch | llm_input_token | 1.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-input-over-200k-batch | llm_input_token | 3.200000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-output-batch | llm_output_token | 4.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.5.json | xai-grok-4.5-output-over-200k-batch | llm_output_token | 9.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-cache-read-batch | llm_cache_read_token | 0.400000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-cache-read-over-200k-batch | llm_cache_read_token | 0.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-input-batch | llm_input_token | 1.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-input-over-200k-batch | llm_input_token | 3.200000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-output-batch | llm_output_token | 4.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.6.json | xai-grok-4.6-output-over-200k-batch | llm_output_token | 9.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-cache-read-batch | llm_cache_read_token | 0.400000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-cache-read-over-200k-batch | llm_cache_read_token | 0.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-input-batch | llm_input_token | 1.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-input-over-200k-batch | llm_input_token | 3.200000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-output-batch | llm_output_token | 4.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| xai/global/pricing/grok-4.7.json | xai-grok-4-7-output-over-200k-batch | llm_output_token | 9.600000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 200000 |
 | xai/global/pricing/grok-imagine-image-2.0.json | xai-grok-imagine-image-2.0-low-1-5k | image_result | 0.050000 | USD | 1 | tier_code | dimension_never_populated | low_1_5k | - |
 | xai/global/pricing/grok-imagine-image-2.0.json | xai-grok-imagine-image-2.0-low-1k | image_result | 0.040000 | USD | 1 | tier_code | dimension_never_populated | low_1k | - |
 | xai/global/pricing/grok-imagine-image-2.0.json | xai-grok-imagine-image-2.0-low-2k | image_result | 0.060000 | USD | 1 | tier_code | dimension_never_populated | low_2k | - |
@@ -498,3 +574,4 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | xiaomi/global/pricing/mimo-v2.6-pro.json | xiaomi-global-mimo-v2-6-pro-cache-read-batch | llm_cache_read_token | 0.001800 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | xiaomi/global/pricing/mimo-v2.6-pro.json | xiaomi-global-mimo-v2-6-pro-input-batch | llm_input_token | 0.217500 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | xiaomi/global/pricing/mimo-v2.6-pro.json | xiaomi-global-mimo-v2-6-pro-output-batch | llm_output_token | 0.435000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| zhipu/cn/pricing/cogview-4-250304.json | zhipu-cn-cogview-4-250304-result-batch | image_result | 0.030000 | CNY | 1 | tier_code | dimension_never_populated | batch | - |

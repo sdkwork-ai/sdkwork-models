@@ -1,0 +1,48 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "code"
+  ],
+  "catalogKey": "minimax/MiniMax-M4",
+  "codingVisible": true,
+  "colorToken": "#6366f1",
+  "contextTokens": 1000000,
+  "description": "MiniMax-M4 official language model with a 1M context window for agents, tool use, coding and long-context tasks; flat input, output and cache-read token rates.",
+  "displayName": "MiniMax-M4",
+  "familyCode": "minimax",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1000000,
+  "modelId": "MiniMax-M4",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "code",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.minimax.io/docs/guides/text-generation"
+  },
+  "strengths": [
+    "Coding",
+    "Multimodal",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "minimax",
+  "vendorName": "MiniMax"
+}

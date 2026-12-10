@@ -66,30 +66,6 @@
     {
       "models": [
         {
-          "modelId": "MiniMax-H3"
-        },
-        {
-          "modelId": "MiniMax-H3-Context-IR"
-        },
-        {
-          "modelId": "MiniMax-H3-Highspeed"
-        },
-        {
-          "modelId": "MiniMax-H3-Lite"
-        },
-        {
-          "modelId": "MiniMax-H3-Max"
-        },
-        {
-          "modelId": "MiniMax-H3-Regeneration"
-        },
-        {
-          "modelId": "MiniMax-M3"
-        },
-        {
-          "modelId": "MiniMax-M3.1-Flash"
-        },
-        {
           "modelId": "asr-1.0"
         },
         {
@@ -107,40 +83,6 @@
         {
           "modelId": "image-01-live"
         },
-        {
-          "modelId": "speech-02-hd"
-        },
-        {
-          "modelId": "speech-02-turbo"
-        },
-        {
-          "modelId": "speech-2.6-hd"
-        },
-        {
-          "modelId": "speech-2.6-turbo"
-        },
-        {
-          "modelId": "speech-2.8-hd"
-        },
-        {
-          "modelId": "speech-2.8-turbo"
-        }
-      ],
-      "observedAt": "2026-11-26T00:00:00Z",
-      "officialUrls": [
-        "https://platform.minimaxi.com/docs/guides/models-intro",
-        "https://platform.minimaxi.com/docs/guides/music-generation",
-        "https://platform.minimaxi.com/docs/guides/pricing-paygo",
-        "https://platform.minimaxi.com/docs/guides/speech-to-text",
-        "https://platform.minimaxi.com/docs/guides/text-chat",
-        "https://platform.minimaxi.com/docs/guides/text-generation"
-      ],
-      "regionCode": "cn",
-      "sourceSnapshotHash": "ce06a2e46ccd19d19b5403bcbe540acef104e817725ebfd94e46ee40a93e32b6",
-      "vendorCode": "minimax"
-    },
-    {
-      "models": [
         {
           "modelId": "MiniMax-H3"
         },
@@ -172,22 +114,7 @@
           "modelId": "MiniMax-M3.1-Flash"
         },
         {
-          "modelId": "asr-1.0"
-        },
-        {
-          "modelId": "hailuo-02"
-        },
-        {
-          "modelId": "hailuo-2.3"
-        },
-        {
-          "modelId": "hailuo-2.3-fast"
-        },
-        {
-          "modelId": "image-01"
-        },
-        {
-          "modelId": "image-01-live"
+          "modelId": "MiniMax-M4"
         },
         {
           "modelId": "speech-02-hd"
@@ -208,7 +135,92 @@
           "modelId": "speech-2.8-turbo"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-10T00:00:00Z",
+      "officialUrls": [
+        "https://platform.minimaxi.com/docs/guides/models-intro",
+        "https://platform.minimaxi.com/docs/guides/music-generation",
+        "https://platform.minimaxi.com/docs/guides/pricing-paygo",
+        "https://platform.minimaxi.com/docs/guides/speech-to-text",
+        "https://platform.minimaxi.com/docs/guides/text-chat",
+        "https://platform.minimaxi.com/docs/guides/text-generation"
+      ],
+      "regionCode": "cn",
+      "sourceSnapshotHash": "8f6e5c881be1bc95d7fe3c38418b96b5a347765e65ab9b6ad8fbe5ad3640091a",
+      "vendorCode": "minimax"
+    },
+    {
+      "models": [
+        {
+          "modelId": "asr-1.0"
+        },
+        {
+          "modelId": "hailuo-02"
+        },
+        {
+          "modelId": "hailuo-2.3"
+        },
+        {
+          "modelId": "hailuo-2.3-fast"
+        },
+        {
+          "modelId": "image-01"
+        },
+        {
+          "modelId": "image-01-live"
+        },
+        {
+          "modelId": "MiniMax-H3"
+        },
+        {
+          "modelId": "MiniMax-H3-Context-IR"
+        },
+        {
+          "modelId": "MiniMax-H3-Highspeed"
+        },
+        {
+          "modelId": "MiniMax-H3-Image"
+        },
+        {
+          "modelId": "MiniMax-H3-Image-Highspeed"
+        },
+        {
+          "modelId": "MiniMax-H3-Lite"
+        },
+        {
+          "modelId": "MiniMax-H3-Max"
+        },
+        {
+          "modelId": "MiniMax-H3-Regeneration"
+        },
+        {
+          "modelId": "MiniMax-M3"
+        },
+        {
+          "modelId": "MiniMax-M3.1-Flash"
+        },
+        {
+          "modelId": "MiniMax-M4"
+        },
+        {
+          "modelId": "speech-02-hd"
+        },
+        {
+          "modelId": "speech-02-turbo"
+        },
+        {
+          "modelId": "speech-2.6-hd"
+        },
+        {
+          "modelId": "speech-2.6-turbo"
+        },
+        {
+          "modelId": "speech-2.8-hd"
+        },
+        {
+          "modelId": "speech-2.8-turbo"
+        }
+      ],
+      "observedAt": "2026-12-10T00:00:00Z",
       "officialUrls": [
         "https://platform.minimax.io/docs/api-reference/music-generation",
         "https://platform.minimax.io/docs/guides/image-generation",
@@ -222,7 +234,7 @@
         "https://www.minimax.io/blog/minimax-m3"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "6d3e05dd6957f6795b4ef5f1e91ebec0ae30d3e7ad7caafb4c0b1ebad2cb9e96",
+      "sourceSnapshotHash": "2e7fa78dcaad3bf85b6e6c7106426b5f9878a478e7a4b09a3ebd50d1595facb7",
       "vendorCode": "minimax"
     },
     {

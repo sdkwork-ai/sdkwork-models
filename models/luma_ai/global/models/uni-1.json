@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "luma_ai/uni-1",
+  "codingVisible": false,
+  "description": "Uni 1 image generation and editing model through the Luma Agents API. Official Pay-as-you-go: 14 credits per text-to-image; 15 credits for image edit with one reference; 1-9 reference-image prices rise from 15 to 23 credits per image (each extra reference adds 1 credit over the one-reference price). Only the text-to-image starting rate is materialized because a runtime-produced reference-count condition was not verified. The stored USD value is a reference conversion at 1 credit=$0.003, not an official fixed USD price; account overage_rate may differ.",
+  "displayName": "Uni 1",
+  "familyCode": "luma-image",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "uni-1",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "luma_ai",
+  "vendorName": "Luma AI"
+}

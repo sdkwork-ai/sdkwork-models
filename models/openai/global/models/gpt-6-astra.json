@@ -17,7 +17,7 @@
   "latencyP50Ms": 1000,
   "latencyP95Ms": 3500,
   "lifecycle": "active",
-  "maxInputTokens": 1050000,
+  "maxInputTokens": 922000,
   "maxOutputTokens": 128000,
   "modelId": "gpt-6-astra",
   "outputModalities": [
@@ -31,8 +31,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra"
   },
   "strengths": [
     "Reasoning",

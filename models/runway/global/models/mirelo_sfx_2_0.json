@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "sfx"
+  ],
+  "catalogKey": "runway/mirelo_sfx_2_0",
+  "codingVisible": false,
+  "description": "Mirelo SFX 2.0 through Runway: text or video synchronized sound effects up to 10 minutes, audio output only. Official rate is per second per variant, rounded up to the next credit with a one-credit minimum.",
+  "displayName": "Mirelo SFX 2.0",
+  "familyCode": "runway-sfx",
+  "inputModalities": [
+    "text",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "mirelo_sfx_2_0",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "sfx",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway"
+}

@@ -15,6 +15,30 @@
       "familyType": "image",
       "primaryModality": "image",
       "sortOrder": 20
+    },
+    {
+      "defaultModel": "eleven_v4",
+      "displayName": "Runway Audio",
+      "familyCode": "runway-audio",
+      "familyType": "audio",
+      "primaryModality": "audio",
+      "sortOrder": 30
+    },
+    {
+      "defaultModel": "eleven_music_v2_5",
+      "displayName": "Runway Music",
+      "familyCode": "runway-music",
+      "familyType": "music",
+      "primaryModality": "music",
+      "sortOrder": 40
+    },
+    {
+      "defaultModel": "eleven_text_to_sound_v2",
+      "displayName": "Runway Sound Effects",
+      "familyCode": "runway-sfx",
+      "familyType": "sfx",
+      "primaryModality": "sfx",
+      "sortOrder": 50
     }
   ],
   "regionCode": "global",

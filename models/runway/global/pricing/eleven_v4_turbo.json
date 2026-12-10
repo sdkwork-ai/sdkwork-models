@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway",
+  "regionCode": "global",
+  "catalogKey": "runway/eleven_v4_turbo",
+  "modelId": "eleven_v4_turbo",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "tts_input_character",
+      "minimumQuantity": "0",
+      "operationCode": "speech.synthesize",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_v4_turbo-character",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a2c224d25044e1cd8b41c576686f50ed7f516b5b3e4a88ab2ca2d7bad3e9a170",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.030000",
+      "unitSize": "1000",
+      "notes": "3 credits per 1,000 characters; minimum 1 credit/request."
+    }
+  ]
+}

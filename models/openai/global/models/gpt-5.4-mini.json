@@ -17,7 +17,7 @@
   "latencyP50Ms": 520,
   "latencyP95Ms": 1900,
   "lifecycle": "deprecated",
-  "maxInputTokens": 400000,
+  "maxInputTokens": 272000,
   "maxOutputTokens": 128000,
   "modelId": "gpt-5.4-mini",
   "outputModalities": [
@@ -32,8 +32,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://platform.openai.com/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
   },
   "strengths": [
     "Cost efficient",

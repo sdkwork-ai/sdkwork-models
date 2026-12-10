@@ -6,7 +6,7 @@
   ],
   "catalogKey": "runway/gwm1_avatars",
   "codingVisible": false,
-  "description": "Real-time conversational avatar model exposed by the Runway Dev API: 2 credits upfront, then 2 credits per 6 seconds.",
+  "description": "Real-time conversational avatar model exposed by the Runway Dev API: 2 credits upfront, then 2 credits per 6 seconds. Avatar videos via POST /v1/avatar_videos are separately priced at 1 credit per 3 seconds of video, plus 1 credit per 50 characters for text scripts (rounded up), with a 2-credit minimum per video. These avatar-video rows were not materialized because a distinct operation/tier dimension produced by runtime was not verified; existing real-time session prices remain unchanged.",
   "displayName": "GWM1 Avatars",
   "familyCode": "runway-video",
   "inputModalities": [
@@ -25,7 +25,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://docs.dev.runwayml.com/guides/models/"
   },
   "supportsJsonSchema": false,

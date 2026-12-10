@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "google",
+  "regionCode": "global",
+  "modelId": "gemini-4-live-translate",
+  "catalogKey": "google/gemini-4-live-translate",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "audio_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-4-live-translate-audio-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5dcf48539c6e302f430300900828394223181e277d7001404c5bd1397163c616",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "3.500000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official token price per 1M tokens. Per-minute equivalents are not materialized alongside token charges because the schema has no alternative-charge condition."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "audio_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-4-live-translate-audio-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "3cb8bae321cb532cfab51beccfcb90a5e23c7ddd3d3acf31f8fa835f7bf537c1",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "21.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official token price per 1M tokens. Per-minute equivalents are not materialized alongside token charges because the schema has no alternative-charge condition."
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "catalogKey": "openai/whisper-1",
   "codingVisible": false,
   "colorToken": "#6366f1",
-  "description": "General-purpose speech recognition model. Officially deprecated on 2026-08-26 and scheduled for removal from the API on February 26, 2027; official replacement: gpt-live-transcribe or gpt-transcribe.",
+  "description": "General-purpose speech recognition model. Officially deprecated on 2026-08-26 and scheduled for removal from the API on February 26, 2027; official replacement: gpt-live-transcribe or gpt-transcribe. Official deprecation date: 2027-02-26; replacements: gpt-live-transcribe or gpt-transcribe.",
   "displayName": "Whisper 1",
   "familyCode": "audio",
   "inputModalities": [
@@ -28,8 +28,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "STT",
@@ -43,5 +43,6 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.800000"
+  "winRate": "0.800000",
+  "officialRetirementDate": "2027-02-26"
 }

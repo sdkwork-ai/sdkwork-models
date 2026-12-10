@@ -10,64 +10,70 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
     "providerDisplayName": "OpenAI direct",
     "models": [
       {
+        "catalogKey": "openai/gpt-5.2-pro",
+        "model": "gpt-5.2-pro",
+        "displayName": "GPT-5.2 Pro",
+        "sortOrder": 5
+      },
+      {
         "catalogKey": "openai/gpt-5.6-cyber",
         "model": "gpt-5.6-cyber",
         "displayName": "GPT-5.6 Cyber",
-        "sortOrder": 14
+        "sortOrder": 15
       },
       {
         "catalogKey": "openai/gpt-6-astra-law",
         "model": "gpt-6-astra-law",
         "displayName": "GPT-6 Astra for Law",
-        "sortOrder": 18
+        "sortOrder": 19
       },
       {
         "catalogKey": "openai/gpt-6-astra",
         "model": "gpt-6-astra",
         "displayName": "GPT-6 Astra",
-        "sortOrder": 19
+        "sortOrder": 20
       },
       {
         "catalogKey": "openai/gpt-6-cyber",
         "model": "gpt-6-cyber",
         "displayName": "GPT-6 Cyber",
-        "sortOrder": 20
+        "sortOrder": 21
       },
       {
         "catalogKey": "openai/gpt-6-luna",
         "model": "gpt-6-luna",
         "displayName": "GPT-6 Luna",
-        "sortOrder": 21
+        "sortOrder": 22
       },
       {
         "catalogKey": "openai/gpt-6.1-sol",
         "model": "gpt-6.1-sol",
         "displayName": "GPT-6.1 Sol",
-        "sortOrder": 24
+        "sortOrder": 25
       },
       {
         "catalogKey": "openai/gpt-6.1-terra",
         "model": "gpt-6.1-terra",
         "displayName": "GPT-6.1 Terra",
-        "sortOrder": 25
+        "sortOrder": 26
       },
       {
         "catalogKey": "openai/gpt-6.2-astra-law",
         "model": "gpt-6.2-astra-law",
         "displayName": "GPT-6.2 Astra for Law",
-        "sortOrder": 26
+        "sortOrder": 27
       },
       {
         "catalogKey": "openai/gpt-6.2-astra",
         "model": "gpt-6.2-astra",
         "displayName": "GPT-6.2 Astra",
-        "sortOrder": 27
+        "sortOrder": 28
       },
       {
         "catalogKey": "openai/gpt-6.2-sol",
         "model": "gpt-6.2-sol",
         "displayName": "GPT-6.2 Sol",
-        "sortOrder": 28
+        "sortOrder": 29
       }
     ],
     "sortOrder": 0,
@@ -136,12 +142,6 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
     "providerDisplayName": "Google AI direct",
     "models": [
       {
-        "catalogKey": "google/gemini-3.1-flash-lite",
-        "model": "gemini-3.1-flash-lite",
-        "displayName": "Gemini 3.1 Flash Lite",
-        "sortOrder": 9
-      },
-      {
         "catalogKey": "google/gemini-3.5-flash-lite",
         "model": "gemini-3.5-flash-lite",
         "displayName": "Gemini 3.5 Flash Lite",
@@ -152,12 +152,6 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "model": "gemini-3.8-flash",
         "displayName": "Gemini 3.8 Flash",
         "sortOrder": 23
-      },
-      {
-        "catalogKey": "google/gemini-4-argon",
-        "model": "gemini-4-argon",
-        "displayName": "Gemini 4 Argon",
-        "sortOrder": 26
       },
       {
         "catalogKey": "google/gemini-4-carbon",
@@ -175,7 +169,7 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "google/gemini-4-neon",
         "model": "gemini-4-neon",
         "displayName": "Gemini 4 Neon",
-        "sortOrder": 29
+        "sortOrder": 31
       }
     ],
     "sortOrder": 2,
@@ -193,37 +187,37 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "alibaba/qwen3.7-plus",
         "model": "qwen3.7-plus",
         "displayName": "Qwen3.7 Plus",
-        "sortOrder": 8
+        "sortOrder": 14
       },
       {
         "catalogKey": "alibaba/qwen3.8-2.4t-a95b",
         "model": "qwen3.8-2.4t-a95b",
         "displayName": "Qwen3.8 2.4T A95B",
-        "sortOrder": 9
+        "sortOrder": 15
       },
       {
         "catalogKey": "alibaba/qwen3.8-flash",
         "model": "qwen3.8-flash",
         "displayName": "Qwen3.8 Flash",
-        "sortOrder": 10
+        "sortOrder": 16
       },
       {
         "catalogKey": "alibaba/qwen3.8-max",
         "model": "qwen3.8-max",
         "displayName": "Qwen3.8 Max",
-        "sortOrder": 11
+        "sortOrder": 17
       },
       {
         "catalogKey": "alibaba/qwen3.8-omni-flash",
         "model": "qwen3.8-omni-flash",
         "displayName": "Qwen3.8 Omni Flash",
-        "sortOrder": 12
+        "sortOrder": 18
       },
       {
         "catalogKey": "alibaba/qwen4-max",
         "model": "qwen4-max",
         "displayName": "Qwen4 Max",
-        "sortOrder": 13
+        "sortOrder": 19
       }
     ],
     "sortOrder": 3,
@@ -350,6 +344,12 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "model": "step-5-preview",
         "displayName": "Step 5 Preview",
         "sortOrder": 5
+      },
+      {
+        "catalogKey": "stepfun/step-5",
+        "model": "step-5",
+        "displayName": "Step 5",
+        "sortOrder": 6
       }
     ],
     "sortOrder": 12,
@@ -367,13 +367,13 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "tencent/hy4-flash",
         "model": "hy4-flash",
         "displayName": "Hy4 flash",
-        "sortOrder": 9
+        "sortOrder": 13
       },
       {
         "catalogKey": "tencent/hy4",
         "model": "hy4",
         "displayName": "Hy4",
-        "sortOrder": 11
+        "sortOrder": 15
       }
     ],
     "sortOrder": 13,
@@ -442,28 +442,52 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
     "providerDisplayName": "Zhipu AI",
     "models": [
       {
+        "catalogKey": "zhipu/glm-4.7-flash",
+        "model": "glm-4.7-flash",
+        "displayName": "GLM-4.7 Flash",
+        "sortOrder": 6
+      },
+      {
+        "catalogKey": "zhipu/glm-4.7-flashx",
+        "model": "glm-4.7-flashx",
+        "displayName": "GLM-4.7 FlashX",
+        "sortOrder": 7
+      },
+      {
+        "catalogKey": "zhipu/glm-4.7",
+        "model": "glm-4.7",
+        "displayName": "GLM-4.7",
+        "sortOrder": 8
+      },
+      {
         "catalogKey": "zhipu/glm-5.3-flash",
         "model": "glm-5.3-flash",
         "displayName": "GLM-5.3 Flash",
-        "sortOrder": 8
+        "sortOrder": 12
       },
       {
         "catalogKey": "zhipu/glm-5.3-flashx",
         "model": "glm-5.3-flashx",
         "displayName": "GLM-5.3 FlashX",
-        "sortOrder": 10
+        "sortOrder": 14
       },
       {
         "catalogKey": "zhipu/glm-5.3",
         "model": "glm-5.3",
         "displayName": "GLM-5.3",
-        "sortOrder": 11
+        "sortOrder": 15
+      },
+      {
+        "catalogKey": "zhipu/glm-5.4",
+        "model": "glm-5.4",
+        "displayName": "GLM-5.4",
+        "sortOrder": 16
       },
       {
         "catalogKey": "zhipu/glm-5v-turbo",
         "model": "glm-5v-turbo",
         "displayName": "GLM-5V-Turbo",
-        "sortOrder": 14
+        "sortOrder": 18
       }
     ],
     "sortOrder": 16,

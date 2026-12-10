@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "google",
+  "regionCode": "global",
+  "modelId": "gemini-nano-banana-3",
+  "catalogKey": "google/gemini-nano-banana-3",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "affbe041410be0d2391e549ab839872f9e3a7532c68fbf89dda468febbcfbb03",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "1.500000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official Nano Banana 3 standard token price per 1M tokens; fixed per-image estimates are not additionally materialized."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-output-text",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "aa8507a11880efbcddc611648f23489723646a7da76b0f41b6ed384ec8a02bae",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "7.500000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official Nano Banana 3 standard token price per 1M tokens; fixed per-image estimates are not additionally materialized."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "output_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-output-image",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5da8523d05726929324472e6e39fd945a65d273d9466f13724dbbe0340f503f2",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "30.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "outputType": "image",
+      "evidence": "Official Nano Banana 3 standard token price per 1M tokens; fixed per-image estimates are not additionally materialized."
+    }
+  ]
+}

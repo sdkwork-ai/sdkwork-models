@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway",
+  "regionCode": "global",
+  "catalogKey": "runway/eleven_text_to_sound_v2",
+  "modelId": "eleven_text_to_sound_v2",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "audio_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "sound.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_text_to_sound_v2-second",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.sfx",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "ce011da3504ff71455529dff9d0421530d0f156149e15e78b56a3b1e0b77d4d7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.010000",
+      "unitSize": "1",
+      "notes": "Provided duration: 1 credit per second of audio = $0.01/s."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "request_accepted",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "api_request",
+      "minimumQuantity": "0",
+      "operationCode": "sound.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_text_to_sound_v2-request-no-duration",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.sfx",
+      "quantityAggregation": "distinct_invocation",
+      "quantityStep": "1",
+      "rateHash": "9506af022cb37efb9bbd00ac36de66f171e5471c20c073b426675ecb91d21b63",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.020000",
+      "unitSize": "1",
+      "notes": "No duration supplied: 2 credits = $0.02 per request; separate from the per-second provided-duration meter."
+    }
+  ]
+}

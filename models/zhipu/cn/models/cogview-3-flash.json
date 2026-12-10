@@ -1,0 +1,46 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "zhipu/cogview-3-flash",
+  "codingVisible": false,
+  "colorToken": "#2563eb",
+  "description": "CogView-3-Flash free image generation model supporting multiple resolutions.",
+  "displayName": "CogView 3 Flash",
+  "familyCode": "cogview",
+  "inputModalities": [
+    "text"
+  ],
+  "latencyP50Ms": 4000,
+  "latencyP95Ms": 14000,
+  "lifecycle": "active",
+  "modelId": "cogview-3-flash",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "rankScore": "760.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash"
+  },
+  "strengths": [
+    "Text to image",
+    "Chinese characters",
+    "Flexible resolution"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.880000",
+  "usageScopes": [],
+  "vendorCode": "zhipu",
+  "vendorName": "Zhipu AI",
+  "winRate": "0.860000"
+}

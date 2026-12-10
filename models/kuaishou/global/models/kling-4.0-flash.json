@@ -1,0 +1,44 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "kuaishou/kling-4.0-flash",
+  "codingVisible": false,
+  "colorToken": "#7c3aed",
+  "description": "Kling 4.0 Flash video generation model: 3-20 seconds at 720p, with text-to-video, single-first-frame image-to-video and omni-reference-to-video. Combined first/last frames and multiple keyframes are not supported. Official rates are 0.6 Units/second without input video and 0.4 Units/second with input video; the USD conversion of Units is unconfirmed.",
+  "displayName": "Kling 4.0 Flash",
+  "familyCode": "kling",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "kling-4.0-flash",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://kling.ai/document-api/pricing/base/video"
+  },
+  "strengths": [
+    "3-20s video",
+    "720p",
+    "Single first frame",
+    "Omni reference"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "kuaishou",
+  "vendorName": "Kuaishou"
+}

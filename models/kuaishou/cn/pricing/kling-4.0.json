@@ -31,12 +31,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "noinput_res_720p",
       "unitPrice": "1.000000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     },
     {
       "billability": "chargeable",
@@ -66,12 +67,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "noinput_res_1080p",
       "unitPrice": "1.500000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     },
     {
       "billability": "chargeable",
@@ -101,12 +103,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_res_720p",
       "unitPrice": "0.600000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     },
     {
       "billability": "chargeable",
@@ -136,12 +139,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_res_1080p",
       "unitPrice": "0.900000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     },
     {
       "billability": "chargeable",
@@ -171,12 +175,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "noinput_res_4k",
       "unitPrice": "3.500000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     },
     {
       "billability": "chargeable",
@@ -206,12 +211,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_res_4k",
       "unitPrice": "2.100000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。"
     }
   ],
   "regionCode": "cn",

@@ -1,0 +1,37 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "minimax/MiniMax-H3-Image-Highspeed",
+  "codingVisible": false,
+  "colorToken": "#2563eb",
+  "description": "MiniMax H3 Image 高速版，支持文生图与多图参考编辑；文本输入、图片输入和图片输出分别按 token 计费。",
+  "displayName": "MiniMax H3 Image Highspeed",
+  "familyCode": "minimax-image",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "MiniMax-H3-Image-Highspeed",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "minimax",
+  "vendorName": "MiniMax"
+}

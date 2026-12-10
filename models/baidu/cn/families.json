@@ -7,6 +7,14 @@
       "familyType": "llm",
       "primaryModality": "text",
       "sortOrder": 10
+    },
+    {
+      "defaultModel": "musesteamer-air-image",
+      "displayName": "MuseSteamer",
+      "familyCode": "musesteamer",
+      "familyType": "image",
+      "primaryModality": "image",
+      "sortOrder": 20
     }
   ],
   "regionCode": "cn",

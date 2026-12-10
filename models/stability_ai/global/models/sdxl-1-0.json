@@ -6,7 +6,7 @@
   "catalogKey": "stability_ai/sdxl-1-0",
   "codingVisible": false,
   "colorToken": "#0d9488",
-  "description": "Legacy base model for straightforward image generation. Official pricing is variable — the pricing table lists \"From 0.9\" credits, tooltipped as \"Based on a 1024x1024 generation and variable steps\" — so no fixed price row is recorded and the model is catalog-only.",
+  "description": "Legacy base model for straightforward image generation. Official pricing is \"From 0.9\" credits ($0.009/image at 1 credit=$0.01), tooltipped as based on a 1024x1024 generation and variable steps. A from-minimum reference price is recorded; it is not a fixed quote for all steps.",
   "displayName": "SDXL 1.0",
   "familyCode": "stable-image",
   "inputModalities": [
@@ -27,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://platform.stability.ai/pricing"
   },
   "strengths": [

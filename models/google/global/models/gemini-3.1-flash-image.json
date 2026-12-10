@@ -7,7 +7,7 @@
   "codingVisible": false,
   "colorToken": "#4285f4",
   "contextTokens": 32768,
-  "description": "官方 2026-10-06 弃用公告（changelog）：\"The gemini-3.1-flash-image model is deprecated (no shutdown date announced). Migrate to gemini-nano-banana-2.1.\" 本模型为 gemini-image 家族 defaultModel，按家族不变式保持 listed/enabled；家族继任切换待主流程决策。",
+  "description": "官方 2026-10-06 弃用公告（changelog）：\"The gemini-3.1-flash-image model is deprecated (no shutdown date announced). Migrate to gemini-nano-banana-2.1.\" 本模型为 gemini-image 家族 defaultModel，按家族不变式保持 listed/enabled；家族继任切换待主流程决策。 Official model table has no announced shutdown date; current recommended replacement is gemini-nano-banana-3. Existing internal deprecated visibility is retained.",
   "displayName": "Gemini 3.1 Flash Image",
   "familyCode": "gemini-image",
   "inputModalities": [
@@ -26,13 +26,13 @@
   "rankScore": "860.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
-  "replacementModel": "gemini-nano-banana-2.1",
+  "replacementModel": "gemini-nano-banana-3",
   "routingState": "enabled",
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://ai.google.dev/gemini-api/docs/changelog"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
     "Fast image generation",

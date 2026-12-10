@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway",
+  "regionCode": "global",
+  "catalogKey": "runway/eleven_music_v2_5",
+  "modelId": "eleven_music_v2_5",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "music_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "music.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_music_v2_5-600-seconds",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.music",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "23c5e206a75d404a1a490fdf6f66a3faba98b07d1fc037c815d57131155a6d7c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "1.960000",
+      "unitSize": "600",
+      "notes": "196 credits per 10 minutes requested length = $1.96 per 600 seconds; rounded up to next credit, minimum 1 credit. Other requested lengths are not linearly exact after rounding."
+    }
+  ]
+}

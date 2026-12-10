@@ -53,6 +53,9 @@ Generated: 2026-11-26
 | cosyvoice-v3.5-flash | N/A | audio | N/A |
 | cosyvoice-v3.5-plus | N/A | audio | N/A |
 | fun-asr | N/A | audio | N/A |
+| happyhorse-1.1-i2v | N/A | video | N/A |
+| happyhorse-1.1-r2v | N/A | video | N/A |
+| happyhorse-1.1-t2v | N/A | video | N/A |
 | happywan | N/A | video | N/A |
 | happywan-prime | N/A | video | N/A |
 | paraformer-realtime-v2 | N/A | audio | N/A |
@@ -64,6 +67,8 @@ Generated: 2026-11-26
 | qwen-audio-3.1-asr-flash-streaming | N/A | audio | N/A |
 | qwen-audio-3.1-tts-flash | N/A | audio | N/A |
 | qwen-audio-3.1-tts-plus | N/A | audio | N/A |
+| qwen-image-2.1-pro | N/A | image | N/A |
+| qwen-image-2.1-turbo | N/A | image | N/A |
 | qwen-image-3.0 | N/A | image | N/A |
 | qwen-image-3.0-pro | N/A | image | N/A |
 | qwen3-asr-flash | N/A | audio | N/A |
@@ -79,23 +84,34 @@ Generated: 2026-11-26
 | sambert-zhichu-v1 | N/A | audio | N/A |
 | text-embedding-v4 | N/A | embedding | N/A |
 | wan2.6-i2v | N/A | video | N/A |
+| wan2.6-image | N/A | image | N/A |
 | wan2.6-r2v | N/A | video | N/A |
 | wan2.6-t2i | N/A | image | N/A |
 | wan2.6-t2v | N/A | video | N/A |
 | wan2.7-i2v | N/A | video | N/A |
+| wan2.7-image | N/A | image | N/A |
+| wan2.7-image-pro | N/A | image | N/A |
 | wan2.7-r2v | N/A | video | N/A |
 | wan2.7-t2v | N/A | video | N/A |
+| wan2.7-videoedit | N/A | video | N/A |
 | wan3.0-video | N/A | video | N/A |
 | wan3.0-video-prime | N/A | video | N/A |
+| z-image-turbo | N/A | image | N/A |
 
 **Region: GLOBAL** (USD)
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| happyhorse-1.1-i2v | N/A | video | N/A |
+| happyhorse-1.1-r2v | N/A | video | N/A |
+| happyhorse-1.1-t2v | N/A | video | N/A |
 | happywan | N/A | video | N/A |
 | happywan-prime | N/A | video | N/A |
+| happywan-prime-us | N/A | video | N/A |
 | qwen-audio-3.1-asr-flash-filetrans | N/A | audio | N/A |
 | qwen-audio-3.1-tts-flash | N/A | audio | N/A |
+| qwen-image-2.1-pro | N/A | image | N/A |
+| qwen-image-2.1-turbo | N/A | image | N/A |
 | qwen-image-3.0 | N/A | image | N/A |
 | qwen-image-3.0-pro | N/A | image | N/A |
 | qwen3.7-plus | 1000K | N/A | USD 0.40 / 1.60 |
@@ -104,11 +120,16 @@ Generated: 2026-11-26
 | qwen3.8-max | 1000K | chat | USD 2.00 / 6.00 |
 | qwen3.8-omni-flash | 1000K | chat | USD 0.15 / 0.47 |
 | qwen4-max | 1000K | chat | USD 1.50 / 4.50 |
+| wan2.6-image | N/A | image | N/A |
 | wan2.7-i2v | N/A | video | N/A |
+| wan2.7-image | N/A | image | N/A |
+| wan2.7-image-pro | N/A | image | N/A |
 | wan2.7-r2v | N/A | video | N/A |
 | wan2.7-t2v | N/A | video | N/A |
+| wan2.7-videoedit | N/A | video | N/A |
 | wan3.0-video | N/A | video | N/A |
 | wan3.0-video-prime | N/A | video | N/A |
+| z-image-turbo | N/A | image | N/A |
 
 ### Anthropic (anthropic)
 
@@ -123,7 +144,6 @@ Generated: 2026-11-26
 | claude-haiku-5-5 | 1000K | chat | USD 0.10 / 0.50 |
 | claude-mythos-5-1 | 1000K | chat | USD 10.00 / 50.00 |
 | claude-mythos-5-2 | 1000K | chat | USD 8.00 / 40.00 |
-| claude-opus-4-5 | 200K | chat | USD 5.00 / 25.00 |
 | claude-opus-4-6 | 1000K | chat | USD 5.00 / 25.00 |
 | claude-opus-4-7 | 1000K | chat | USD 5.00 / 25.00 |
 | claude-opus-4-8 | 1000K | chat | USD 5.00 / 25.00 |
@@ -140,6 +160,7 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | ernie-5.1 | 128K | chat | CNY 4.00 / 18.00 |
+| musesteamer-air-image | N/A | image | N/A |
 
 ### Black Forest Labs (black_forest_labs)
 
@@ -155,6 +176,8 @@ Generated: 2026-11-26
 | flux-3 | N/A | image, video, audio | N/A |
 | flux-3-image | N/A | image | N/A |
 | flux-3-image-klein | N/A | image | N/A |
+| flux-3.1-image | N/A | image | N/A |
+| flux-3.1-video | N/A | video | N/A |
 | flux-kontext-max | N/A | image | N/A |
 | flux-kontext-pro | N/A | image | N/A |
 | flux-pro-1.0-fill | N/A | image | N/A |
@@ -172,6 +195,7 @@ Generated: 2026-11-26
 | doubao-seed-2-1-pro-260628 | 256K | chat, reasoning | CNY 6.00 / 30.00 |
 | doubao-seed-2-1-pro-260915 | 1048K | chat, reasoning | CNY 6.00 / 30.00 |
 | doubao-seed-2-1-turbo-260628 | 256K | chat, reasoning | CNY 3.00 / 15.00 |
+| doubao-seed-audio-1-5-261128 | N/A | audio, sfx, music | N/A |
 | doubao-seed-character-251128 | 131K | chat | CNY 0.80 / 2.00 |
 | doubao-seed-character-260628 | 131K | chat, reasoning | CNY 0.80 / 2.00 |
 | doubao-seed-evolving | 1048K | chat, reasoning | CNY 6.00 / 30.00 |
@@ -272,12 +296,15 @@ Generated: 2026-11-26
 | gemini-3.8-flash-tts | 8K | audio | N/A |
 | gemini-3.8-live | N/A | chat, audio | USD 0.75 / 4.50 |
 | gemini-3.8-live-extended-thinking | N/A | chat, audio | USD 0.75 / 4.50 |
-| gemini-4-argon | 1048K | chat | USD 2.00 / 10.00 |
 | gemini-4-carbon | 1048K | chat | USD 2.00 / 10.00 |
 | gemini-4-hydrogen | 1048K | chat | USD 1.50 / 7.50 |
+| gemini-4-live | 131K | chat, audio | USD 0.75 / 4.50 |
+| gemini-4-live-translate | 16K | audio | N/A |
 | gemini-4-neon | 1048K | chat | USD 3.00 / 15.00 |
+| gemini-embedding-001 | 2K | embedding | N/A |
 | gemini-embedding-2 | 8K | embedding | N/A |
 | gemini-nano-banana-2.1 | 131K | image | USD 1.50 / 7.50 |
+| gemini-nano-banana-3 | 131K | image | USD 1.50 / 7.50 |
 | gemini-omni-1.2-flash | N/A | video | USD 1.50 / 9.00 |
 | gemini-robotics-er-2-preview | N/A | N/A | USD 1.00 / 5.00 |
 | gemini-robotics-er-2-streaming-preview | N/A | N/A | USD 1.00 / 5.00 |
@@ -293,6 +320,7 @@ Generated: 2026-11-26
 |----------|---------|------------|------------------------|
 | kling-3.0-turbo | N/A | video | N/A |
 | kling-4.0 | N/A | video | N/A |
+| kling-4.0-flash | N/A | video | N/A |
 | kling-ai-avatar-v2 | N/A | video | N/A |
 | kling-image-3.0 | N/A | image | N/A |
 | kling-image-3.0-omni | N/A | image | N/A |
@@ -312,6 +340,7 @@ Generated: 2026-11-26
 |----------|---------|------------|------------------------|
 | kling-3.0-turbo | N/A | video | N/A |
 | kling-4.0 | N/A | video | N/A |
+| kling-4.0-flash | N/A | video | N/A |
 | kling-ai-avatar-v2 | N/A | video | N/A |
 | kling-image-3.0 | N/A | image | N/A |
 | kling-image-3.0-omni | N/A | image | N/A |
@@ -332,6 +361,8 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | ray-3.2 | N/A | video | N/A |
+| uni-1 | N/A | image | N/A |
+| uni-1-max | N/A | image | N/A |
 
 ### Meituan (meituan)
 
@@ -348,16 +379,26 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | asr-1.0 | N/A | audio | N/A |
+| hailuo-02 | N/A | video | N/A |
+| hailuo-2.3 | N/A | video | N/A |
+| hailuo-2.3-fast | N/A | video | N/A |
 | image-01 | N/A | image | N/A |
 | image-01-live | N/A | image | N/A |
 | MiniMax-H3 | N/A | video | N/A |
 | MiniMax-H3-Context-IR | N/A | chat, video | CNY 5.80 / 23.00 |
 | MiniMax-H3-Highspeed | N/A | video | N/A |
+| MiniMax-H3-Image | N/A | image | N/A |
+| MiniMax-H3-Image-Highspeed | N/A | image | N/A |
 | MiniMax-H3-Lite | N/A | video | N/A |
 | MiniMax-H3-Max | N/A | video | N/A |
 | MiniMax-H3-Regeneration | N/A | video | N/A |
 | MiniMax-M3 | 1000K | chat, code | CNY 2.10 / 8.40 |
 | MiniMax-M3.1-Flash | 1000K | chat, code | CNY 1.00 / 4.00 |
+| MiniMax-M4 | 1000K | chat, code | CNY 5.00 / 20.00 |
+| speech-02-hd | N/A | audio | N/A |
+| speech-02-turbo | N/A | audio | N/A |
+| speech-2.6-hd | N/A | audio | N/A |
+| speech-2.6-turbo | N/A | audio | N/A |
 | speech-2.8-hd | N/A | audio | N/A |
 | speech-2.8-turbo | N/A | audio | N/A |
 
@@ -366,6 +407,9 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | asr-1.0 | N/A | audio | N/A |
+| hailuo-02 | N/A | video | N/A |
+| hailuo-2.3 | N/A | video | N/A |
+| hailuo-2.3-fast | N/A | video | N/A |
 | image-01 | N/A | image | N/A |
 | image-01-live | N/A | image | N/A |
 | MiniMax-H3 | N/A | video | N/A |
@@ -378,6 +422,11 @@ Generated: 2026-11-26
 | MiniMax-H3-Regeneration | N/A | video | N/A |
 | MiniMax-M3 | 1000K | chat, code | USD 0.30 / 1.20 |
 | MiniMax-M3.1-Flash | 1000K | chat, code | USD 0.15 / 0.60 |
+| MiniMax-M4 | 1000K | chat, code | USD 0.80 / 3.10 |
+| speech-02-hd | N/A | audio | N/A |
+| speech-02-turbo | N/A | audio | N/A |
+| speech-2.6-hd | N/A | audio | N/A |
+| speech-2.6-turbo | N/A | audio | N/A |
 | speech-2.8-hd | N/A | audio | N/A |
 | speech-2.8-turbo | N/A | audio | N/A |
 
@@ -415,39 +464,40 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
-| chat-latest | N/A | chat | USD 5.00 / 30.00 |
-| gpt-4o-mini-transcribe | 128K | audio | USD 1.25 / 5.00 |
+| chat-latest | 400K | chat | USD 5.00 / 30.00 |
+| gpt-4o-mini-transcribe | 16K | audio | USD 1.25 / 5.00 |
 | gpt-4o-mini-tts | N/A | audio | N/A |
-| gpt-4o-transcribe | N/A | audio | USD 2.50 / 10.00 |
-| gpt-4o-transcribe-diarize | N/A | audio | USD 2.50 / 10.00 |
-| gpt-5.6-cyber | N/A | chat | USD 12.50 / 75.00 |
+| gpt-4o-transcribe | 16K | audio | USD 2.50 / 10.00 |
+| gpt-4o-transcribe-diarize | 16K | audio | USD 2.50 / 10.00 |
+| gpt-5.2-pro | 400K | chat, reasoning | USD 21.00 / 168.00 |
+| gpt-5.6-cyber | 400K | chat | USD 12.50 / 75.00 |
 | gpt-6-astra | 1050K | chat | USD 10.00 / 50.00 |
 | gpt-6-astra-law | 1050K | chat | USD 10.00 / 50.00 |
-| gpt-6-cyber | N/A | chat | USD 20.00 / 100.00 |
+| gpt-6-cyber | 1050K | chat | USD 20.00 / 100.00 |
 | gpt-6-luna | 1050K | chat | USD 0.10 / 0.50 |
 | gpt-6.1-sol | 1050K | chat | USD 2.00 / 10.00 |
 | gpt-6.1-terra | 1050K | chat | USD 1.00 / 5.00 |
 | gpt-6.2-astra | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-astra-law | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-sol | 1050K | chat | USD 2.00 / 10.00 |
-| gpt-audio-1.5 | N/A | audio, chat | USD 2.50 / 10.00 |
+| gpt-audio-1.5 | 128K | audio, chat | USD 2.50 / 10.00 |
 | gpt-image-2.5-flare | N/A | image | N/A |
 | gpt-image-2.5-sunburst | N/A | image | N/A |
 | gpt-image-2.6-flare | N/A | image | N/A |
 | gpt-image-2.6-sunburst | N/A | image | N/A |
-| gpt-live-1 | N/A | audio, chat | N/A |
 | gpt-live-1.1 | N/A | audio, chat | N/A |
 | gpt-live-transcribe | N/A | audio | N/A |
-| gpt-realtime-1.5 | N/A | chat, audio | USD 4.00 / 16.00 |
-| gpt-realtime-2 | 128K | chat, audio | USD 4.00 / 24.00 |
+| gpt-realtime-1.5 | 32K | chat, audio | USD 4.00 / 16.00 |
 | gpt-realtime-2.1 | 128K | chat, audio | USD 4.00 / 24.00 |
 | gpt-realtime-2.1-mini | 128K | chat, audio | USD 0.60 / 2.40 |
-| gpt-realtime-mini | 128K | audio | USD 0.60 / 2.40 |
-| gpt-realtime-translate | 128K | audio | USD 4.00 / 16.00 |
-| gpt-realtime-whisper | 128K | audio | USD 3.00 / 12.00 |
+| gpt-realtime-mini | 32K | audio | USD 0.60 / 2.40 |
+| gpt-realtime-translate | 16K | audio | USD 4.00 / 16.00 |
+| gpt-realtime-whisper | 16K | audio | USD 3.00 / 12.00 |
 | gpt-transcribe | N/A | audio | N/A |
+| omni-moderation-latest | N/A | tool | N/A |
 | text-embedding-3-large | N/A | embedding | N/A |
 | text-embedding-3-small | N/A | embedding | N/A |
+| text-embedding-ada-002 | N/A | embedding | N/A |
 | vector-stores | N/A | tool | N/A |
 | whisper-1 | N/A | audio | N/A |
 
@@ -482,6 +532,12 @@ Generated: 2026-11-26
 | aleph2 | N/A | video | N/A |
 | bria_fibo_1_5 | N/A | image | N/A |
 | bria_fibo_edit_1_5 | N/A | image | N/A |
+| eleven_multilingual_v2 | N/A | audio | N/A |
+| eleven_music_v2_5 | N/A | music | N/A |
+| eleven_text_to_sound_v2 | N/A | sfx | N/A |
+| eleven_v3 | N/A | audio | N/A |
+| eleven_v4 | N/A | audio | N/A |
+| eleven_v4_turbo | N/A | audio | N/A |
 | enhance_frame_rate | N/A | video | N/A |
 | gemini_2.5_flash | N/A | image | N/A |
 | gemini_image3_pro | N/A | image | N/A |
@@ -506,6 +562,8 @@ Generated: 2026-11-26
 | h3_max | N/A | video | N/A |
 | hailuo3 | N/A | video | N/A |
 | happyhorse_1_0 | N/A | video | N/A |
+| happywan | N/A | video | N/A |
+| happywan_prime | N/A | video | N/A |
 | ideogram_4_0 | N/A | image | N/A |
 | ideogram_4_5 | N/A | image | N/A |
 | ideogram_vector | N/A | image | N/A |
@@ -520,9 +578,11 @@ Generated: 2026-11-26
 | klingO3_standard | N/A | video | N/A |
 | magnific_precision_upscaler_v2 | N/A | image | N/A |
 | minimax_h3_image | N/A | image | N/A |
+| mirelo_sfx_2_0 | N/A | sfx | N/A |
 | muse_image | N/A | image | N/A |
 | nano_banana_2.1 | N/A | image | N/A |
 | ruby | N/A | video | N/A |
+| seed_audio | N/A | audio | N/A |
 | seedance2 | N/A | video | N/A |
 | seedance2_5 | N/A | video | N/A |
 | seedance2_5_flash | N/A | video | N/A |
@@ -577,6 +637,7 @@ Generated: 2026-11-26
 | step-1o-audio | N/A | audio | N/A |
 | step-1o-turbo-vision | 32K | chat | CNY 2.50 / 8.00 |
 | step-3.7-flash | 256K | chat, reasoning | CNY 1.35 / 8.10 |
+| step-5 | 1000K | chat, reasoning | CNY 7.00 / 20.00 |
 | step-5-preview | 1000K | chat, reasoning | CNY 7.00 / 20.00 |
 | step-asr | N/A | audio | N/A |
 | step-asr-1.1 | N/A | audio | N/A |
@@ -610,9 +671,13 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| hy-image-v3.5-preview | N/A | image | N/A |
 | hy-mt2-lite | 8K | chat | CNY 0.30 / 1.20 |
 | hy-mt2-plus | 8K | chat | CNY 0.50 / 2.00 |
 | hy-mt2-pro | 8K | chat | CNY 0.50 / 2.00 |
+| hy-mt3-lite | 8K | chat | CNY 0.30 / 1.20 |
+| hy-mt3-plus | 8K | chat | CNY 0.50 / 2.00 |
+| hy-mt3-pro | 8K | chat | CNY 0.50 / 2.00 |
 | hy-role | 32K | chat | CNY 2.40 / 9.60 |
 | hy-role-latest | 32K | chat | CNY 2.40 / 9.60 |
 | hy4 | 1000K | chat | CNY 6.00 / 18.00 |
@@ -677,6 +742,7 @@ Generated: 2026-11-26
 | grok-imagine-video | N/A | video | N/A |
 | grok-imagine-video-1.5 | N/A | video | N/A |
 | grok-imagine-video-1.5-lite | N/A | video | N/A |
+| grok-voice-3.0 | N/A | audio, streaming | N/A |
 
 ### Xiaomi MiMo (xiaomi)
 
@@ -705,13 +771,18 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | cogvideox-3 | N/A | video | N/A |
+| cogview-3-flash | N/A | image | N/A |
 | cogview-4-250304 | N/A | image | N/A |
 | embedding-2 | 8K | embedding | N/A |
 | embedding-3 | 8K | embedding | N/A |
 | glm-4-voice | 8K | audio, chat | N/A |
+| glm-4.7 | 200K | chat | CNY 4.00 / 16.00 |
+| glm-4.7-flash | 200K | chat | CNY 0.00 / 0.00 |
+| glm-4.7-flashx | 200K | chat | CNY 0.50 / 3.00 |
 | glm-5.3 | 1000K | chat | CNY 8.00 / 28.00 |
 | glm-5.3-flash | 1000K | chat | CNY 0.80 / 2.80 |
 | glm-5.3-flashx | 1000K | chat | CNY 2.00 / 7.00 |
+| glm-5.4 | 1000K | chat | CNY 8.00 / 28.00 |
 | glm-5v-turbo | 200K | chat, reasoning | CNY 5.00 / 22.00 |
 | glm-asr-2512 | N/A | audio | N/A |
 | glm-image | N/A | image | N/A |
@@ -727,8 +798,8 @@ Generated: 2026-11-26
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 251 | 238 |
-| GLOBAL | 22 | 403 | 387 |
+| CN | 15 | 276 | 264 |
+| GLOBAL | 22 | 446 | 423 |
 
 ### Client API Support
 

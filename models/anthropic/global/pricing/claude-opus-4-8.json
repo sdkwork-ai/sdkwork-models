@@ -181,16 +181,18 @@
       "productCode": "models.anthropic.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "9318a67aa1c4dcf654e23777716cff27f69125253860f283438dac672ff3b774",
+      "rateHash": "4a28e4063fe48e72a61c1eafa777acb983f117b309cf9bea07a4ba572d98a1d3",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "tierCode": "fast_mode",
       "unitPrice": "10.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z",
+      "evidence": "2026-12-10 official fast-mode model list no longer includes Claude Opus 4.8; historical rate retained."
     },
     {
       "billability": "chargeable",
@@ -216,16 +218,18 @@
       "productCode": "models.anthropic.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "0a711d3285639c1a6010289c5dddcde76a7bed47786177d5c594e0e98ef6af49",
+      "rateHash": "77527957ff11201281496a0f03007e39e02576c107e1ff997d5ee2d0dc4a01ba",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "tierCode": "fast_mode",
       "unitPrice": "50.000000",
-      "unitSize": "1000000"
+      "unitSize": "1000000",
+      "effectiveTo": "2026-12-10T00:00:00Z",
+      "evidence": "2026-12-10 official fast-mode model list no longer includes Claude Opus 4.8; historical rate retained."
     },
     {
       "billability": "chargeable",

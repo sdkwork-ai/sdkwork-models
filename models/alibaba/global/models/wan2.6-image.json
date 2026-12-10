@@ -1,0 +1,29 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": ["image"],
+  "catalogKey": "alibaba/wan2.6-image",
+  "codingVisible": false,
+  "description": "Wanxiang 2.6 unified image generation and editing with multi-image fusion, identity consistency, aesthetic transfer and camera/lighting control. Supports image editing and interleaved text-image generation. In editing mode, 1K/2K presets or explicit total pixels from 768*768 to 2048*2048 are supported; interleaved mode supports 1K-class output with explicit total pixels from 768*768 to 1280*1280 and aspect ratios from 1:4 to 4:1. Billed per successful generated image result; editing n defaults to 4 and can be set to 1, while interleaved mode requires n=1.",
+  "displayName": "Wan 2.6 Image",
+  "familyCode": "wanx",
+  "inputModalities": ["text", "image"],
+  "lifecycle": "active",
+  "modelId": "wan2.6-image",
+  "outputModalities": ["image", "text"],
+  "primaryCapability": "image",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/wan2-6-image"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

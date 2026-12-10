@@ -1,0 +1,45 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "tencent/hy-mt3-lite",
+  "codingVisible": false,
+  "colorToken": "#0f766e",
+  "contextTokens": 8000,
+  "description": "Tencent Hunyuan Hy-MT3-lite translation model for low-latency lightweight translation; official list gives 8K context, 4K max input and 4K max output. Official TokenHub rates: CNY 0.300000 per 1M input tokens and CNY 1.200000 per 1M output tokens.",
+  "displayName": "Hy-MT3-Lite",
+  "familyCode": "hunyuan",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 4000,
+  "maxOutputTokens": 4000,
+  "modelId": "hy-mt3-lite",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://cloud.tencent.com/document/product/1823/130051"
+  },
+  "strengths": [
+    "Translation",
+    "Multilingual",
+    "Cost efficient"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [
+    "chat"
+  ],
+  "vendorCode": "tencent"
+}

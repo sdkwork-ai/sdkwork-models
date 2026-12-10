@@ -1,0 +1,42 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "embedding"
+  ],
+  "catalogKey": "openai/text-embedding-ada-002",
+  "codingVisible": false,
+  "colorToken": "#64748b",
+  "description": "Legacy OpenAI text embedding model; official standard price retained at 0.10 USD per 1M tokens.",
+  "displayName": "Text embedding ada-002",
+  "familyCode": "embedding-3",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "modelId": "text-embedding-ada-002",
+  "outputModalities": [
+    "embedding"
+  ],
+  "primaryCapability": "embedding",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/text-embedding-ada-002"
+  },
+  "strengths": [
+    "Embedding",
+    "Retrieval",
+    "Search",
+    "Cost efficient"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "openai",
+  "vendorName": "OpenAI"
+}

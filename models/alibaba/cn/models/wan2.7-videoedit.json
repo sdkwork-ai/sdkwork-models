@@ -1,0 +1,29 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": ["video"],
+  "catalogKey": "alibaba/wan2.7-videoedit",
+  "codingVisible": false,
+  "description": "Wan2.7 VideoEdit accepts text, reference images and an input video for local or global editing, element replacement, and motion/effect/camera replication. Supports 720P and 1080P, default 1080P; ratios 16:9, 9:16, 1:1, 4:3 and 3:4, or follow the input video when ratio is omitted. duration=0 preserves the full input duration without trimming; explicit duration is an integer from 2 to 10 seconds, trimmed from the start. Both input and output video seconds are billed at the output resolution.",
+  "displayName": "Wan 2.7 VideoEdit",
+  "familyCode": "wanx-video",
+  "inputModalities": ["text", "image", "video"],
+  "lifecycle": "active",
+  "modelId": "wan2.7-videoedit",
+  "outputModalities": ["video"],
+  "primaryCapability": "video",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/wan2-7-videoedit"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

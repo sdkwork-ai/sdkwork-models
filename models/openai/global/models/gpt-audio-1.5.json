@@ -30,8 +30,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/models"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-audio-1.5"
   },
   "strengths": [
     "Text to speech",
@@ -45,5 +45,7 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.900000"
+  "winRate": "0.900000",
+  "contextTokens": 128000,
+  "maxOutputTokens": 16384
 }

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu",
+  "regionCode": "cn",
+  "catalogKey": "zhipu/cogview-3-flash",
+  "modelId": "cogview-3-flash",
+  "currency": "CNY",
+  "prices": [
+    {
+      "billability": "unknown",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-cogview-3-flash-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "ff4186579764a63202deff54b050435cc51bc7ff1de1ce06071b4c0ba0e22eb8",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "0.000000",
+      "unitSize": "1",
+      "notes": "Official price: free; multiple resolutions."
+    }
+  ]
+}

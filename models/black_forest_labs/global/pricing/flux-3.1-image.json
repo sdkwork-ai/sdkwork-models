@@ -1,0 +1,526 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "black_forest_labs",
+  "regionCode": "global",
+  "catalogKey": "black_forest_labs/flux-3.1-image",
+  "modelId": "flux-3.1-image",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-1k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "664d2f28900f187abc000665448a34be09982ecc6378ba1b26387819840280d2",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.015",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 1k: official $0.015 per image; same for text-to-image and editing.",
+      "tierCode": "res_1k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-1_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "71232868d57cb9273362ddb5d43df87bbca19bcad57077e81b66f28678cfe05e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.024",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 1.5k: official $0.024 per image; same for text-to-image and editing.",
+      "tierCode": "res_1_5k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0c12d59fa5ce5d0bbbaacd44cd56cff32dad30132fe192e7966fb6a812f36e99",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.040",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 2k: official $0.040 per image; same for text-to-image and editing.",
+      "tierCode": "res_2k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-2_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "13631c9f8d815f3a7d9a9b57b1e1ec61b2f6b0251df6a6196575d317f166d645",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.066",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 2.5k: official $0.066 per image; same for text-to-image and editing.",
+      "tierCode": "res_2_5k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_3_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-3_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a17e8da2c8dd218672adf085d81552b5f82e174827ee1521a06fcffe964d997e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.089",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 3.5k: official $0.089 per image; same for text-to-image and editing.",
+      "tierCode": "res_3_5k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "fast"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-fast-4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bec03c8b7871a3c9060cb9f1957a798f0daed13a1ba29b9a6a1444f9ce4f6ba3",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.110",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image fast, 4k: official $0.110 per image; same for text-to-image and editing.",
+      "tierCode": "res_4k",
+      "quality": "fast"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-1k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "4fbf64ecb5b99acd402e4d5029c1d9c030a1d1040b9ab8a28e07ab646c755696",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.030",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 1k: official $0.030 per image; same for text-to-image and editing.",
+      "tierCode": "res_1k",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-1_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1e3abed3debff2e714f10f509bc9af24cc4744f5b06f5ca8c6943520258d476d",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.042",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 1.5k: official $0.042 per image; same for text-to-image and editing.",
+      "tierCode": "res_1_5k",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e39ebfb8374f98fe462fe451a7127d676133c32e4904a7000014be52cdab88d9",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.060",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 2k: official $0.060 per image; same for text-to-image and editing.",
+      "tierCode": "res_2k",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-2_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1704b24302e9a86d4a9c01ec7778db22d6f722e27cf875bf3818904a38cee84b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.130",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 2.5k: official $0.130 per image; same for text-to-image and editing.",
+      "tierCode": "res_2_5k",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_3_5k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-3_5k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b1439e4a91ed5e9b581915921e70a30400ff126ae61b8cd023426daa3db815f7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.203",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 3.5k: official $0.203 per image; same for text-to-image and editing.",
+      "tierCode": "res_3_5k",
+      "quality": "quality"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        },
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "quality"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.black_forest_labs.global.official",
+      "priceId": "bfl-flux-3.1-image-image-quality-4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.black_forest_labs.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5efa00137a80e023d486a9d9b02998eecdd8ea877dd9334db6df206530925e1f",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://bfl.ai/pricing"
+      },
+      "unitPrice": "0.280",
+      "unitSize": "1",
+      "notes": "FLUX 3.1 Image quality, 4k: official $0.280 per image; same for text-to-image and editing.",
+      "tierCode": "res_4k",
+      "quality": "quality"
+    }
+  ]
+}

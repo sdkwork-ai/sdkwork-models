@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "stability_ai",
+  "regionCode": "global",
+  "catalogKey": "stability_ai/sdxl-1-0",
+  "modelId": "sdxl-1-0",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.stability_ai.global.reference",
+      "priceId": "stability-ai-global-sdxl-1-0-image-from-0-9-credits",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.stability_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "64d8e8b5b9577e5780f860ef0d3548bd9845ce3182d99daebdb87359bafb7b8c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://platform.stability.ai/pricing"
+      },
+      "unitPrice": "0.009000",
+      "unitSize": "1",
+      "notes": "FROM 0.9 credits = from $0.009 per image at the official 1 credit=$0.01 conversion. Official tooltip: based on a 1024x1024 generation and variable steps. This is a minimum/from reference, not a fixed price for all SDXL requests."
+    }
+  ],
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "priceSemantics": "from_minimum_variable_steps",
+    "officialCredits": "From 0.9 credits",
+    "officialUsd": "From $0.009/image at 1 credit=$0.01",
+    "notFixedPrice": "Price varies with steps; do not treat this row as a universal SDXL quote.",
+    "sourceUrl": "https://platform.stability.ai/pricing"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "luma_ai",
+  "regionCode": "global",
+  "catalogKey": "luma_ai/uni-1",
+  "modelId": "uni-1",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-image-t2i",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b781555c970a2880c939950dc6f9fc56bbf76e0fcd262e4e7ebb3f66776e7be4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "unitPrice": "0.042000",
+      "unitSize": "1",
+      "notes": "Official 14 credits/image text-to-image. Reference conversion 1 credit=$0.003 gives $0.042000/image; this is not an official fixed USD price and account overage_rate may differ. Edit/reference tiers are documented in model description but not routed."
+    }
+  ],
+  "evidence": {
+    "creditPrice": "14 credits/image",
+    "referenceConversion": "1 credit=$0.003",
+    "usdCaveat": "Reference conversion only; Luma Usage docs state that account overage_rate may differ and say not to assume a default rate.",
+    "editAndReferenceCredits": {
+      "oneReference": 15,
+      "nineReferences": 23,
+      "eachAdditionalReference": "+1 credit over one-reference price"
+    },
+    "skipped": "edit/reference-count conditions lack a verified runtime dimension",
+    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+  }
+}

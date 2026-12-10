@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway",
+  "regionCode": "global",
+  "catalogKey": "runway/eleven_multilingual_v2",
+  "modelId": "eleven_multilingual_v2",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "meterCode": "tts_input_character",
+      "minimumQuantity": "0",
+      "operationCode": "speech.synthesize",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_multilingual_v2-character",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0aa4dcb36eb66b9355a13e626426c34a74ffd69512bc87c25fe6989c79ed8d6b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.200000",
+      "unitSize": "1000",
+      "notes": "1 credit per 50 characters = $0.20 per 1,000 characters."
+    }
+  ]
+}

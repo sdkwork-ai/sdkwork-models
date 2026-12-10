@@ -1,0 +1,40 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "tencent/hy-image-v3.5-preview",
+  "codingVisible": false,
+  "colorToken": "#0f766e",
+  "description": "Tencent Hunyuan Hy-Image-3.5-preview for text-to-image and image-to-image generation. Official price: image output tokens CNY 10 per million; 1K/2K images use 15,000 output tokens each (CNY 0.15/image equivalent) and 4K images use 20,000 tokens each (CNY 0.20/image equivalent). Billing remains token-based.",
+  "displayName": "Hy-Image-3.5-Preview",
+  "familyCode": "hunyuan",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "preview",
+  "modelId": "hy-image-v3.5-preview",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "cn",
+  "releaseStage": "preview",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://cloud.tencent.com/document/product/1823/130051"
+  },
+  "strengths": [
+    "Text to image",
+    "Image editing"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "tencent"
+}

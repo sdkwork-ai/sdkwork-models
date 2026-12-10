@@ -6,7 +6,7 @@
   "catalogKey": "openai/gpt-image-2",
   "codingVisible": false,
   "colorToken": "#0f766e",
-  "description": "Previous OpenAI image generation and editing model. Officially deprecated on 2026-11-10; scheduled for shutdown on February 10, 2027; official replacements: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
+  "description": "Previous OpenAI image generation and editing model. Officially deprecated on 2026-11-10; scheduled for shutdown on February 10, 2027; official replacements: gpt-image-2.6-sunburst or gpt-image-2.6-flare. Official deprecation date: 2027-02-10; replacements: gpt-image-2.6-sunburst or gpt-image-2.6-flare.",
   "displayName": "GPT Image 2",
   "familyCode": "gpt-image",
   "inputModalities": [
@@ -29,8 +29,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://developers.openai.com/api/docs/deprecations"
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
     "Image generation",
@@ -44,5 +44,6 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.960000"
+  "winRate": "0.960000",
+  "officialRetirementDate": "2027-02-10"
 }

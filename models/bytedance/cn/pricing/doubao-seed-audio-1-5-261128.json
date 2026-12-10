@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "bytedance",
+  "regionCode": "cn",
+  "catalogKey": "bytedance/doubao-seed-audio-1-5-261128",
+  "modelId": "doubao-seed-audio-1-5-261128",
+  "currency": "CNY",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "audio_output_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.bytedance.cn.official",
+      "priceId": "bytedance-cn-doubao-seed-audio-1-5-261128-output-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.bytedance.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "0.01",
+      "rateHash": "832736cc63a863765a1a9739fffbd0f98ff43e1fd0ac5566f1b78cc9662a5aad",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://docs.volcengine.com/docs/zh/ark/model-pricing"
+      },
+      "unitPrice": "1.000000",
+      "unitSize": "1",
+      "notes": "Official: text-to-audio and multimodal reference audio without video input are both CNY 1.00/minute; billed by original output audio duration from usage.duration_ms. Video-input reference (CNY 6/minute), video dubbing (CNY 4/minute) and track separation (CNY 0.35/minute) are not materialized."
+    }
+  ]
+}

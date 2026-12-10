@@ -12,7 +12,7 @@
       "effectiveFrom": "2026-07-03T00:00:00Z",
       "meterCode": "sfx_result",
       "minimumQuantity": "0",
-      "notes": "Retained historical reference price from the 2025-07-09 text-to-audio announcement (20 credits at $0.01/credit). The current official pricing page lists no standalone SFX row - SFX is only a TrackType prompt tag - so this row is kept as reference data after the model was marked catalog_only.",
+      "notes": "Historical 2025-07-09 text-to-audio announcement reference: 20 credits ($0.20 at $0.01/credit). The 2026-12-10 official pricing page has no standalone SFX SKU; SFX is a Stable Audio TrackType/prompt mode. End-dated 2026-12-10 and must not be used as a current standalone-SFX price.",
       "operationCode": "sound.generate",
       "priceBookCode": "models.stability_ai.global.reference",
       "priceId": "stability-ai-global-stable-audio-2-5-sfx-result",
@@ -22,18 +22,26 @@
       "productCode": "models.stability_ai.sfx",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "48314e05b68f16cd151839c2b570867c87d0469aeac3c0571b5b566e74d1ac4d",
+      "rateHash": "74bdbbf1b6939af8014a77849a5564165f3d5d4d9b33f081c96daff6c43346c6",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://stability.ai/api-pricing-update-25"
       },
       "unitPrice": "0.200000",
-      "unitSize": "1"
+      "unitSize": "1",
+      "effectiveTo": "2026-12-10T00:00:00Z"
     }
   ],
   "regionCode": "global",
   "schemaVersion": "2.0.0",
-  "vendorCode": "stability_ai"
+  "vendorCode": "stability_ai",
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "currentStandaloneSfxSku": false,
+    "historicalPrice": "20 credits = $0.20 per result",
+    "effectiveTo": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://platform.stability.ai/pricing"
+  }
 }

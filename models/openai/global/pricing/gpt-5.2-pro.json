@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "vendorCode": "openai",
+  "regionCode": "global",
+  "modelId": "gpt-5.2-pro",
+  "catalogKey": "openai/gpt-5.2-pro",
+  "currency": "USD",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-2-pro-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b8acbb666327d5dcc0254582d43c6eef5d0ee1d39829dcbb210bc42c94409234",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro"
+      },
+      "unitPrice": "21.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-2-pro-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "70a1f4604d8dcc76204024232c9202d685b10a2bbf22de207700877bfe3520e8",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro"
+      },
+      "unitPrice": "168.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published."
+    }
+  ]
+}

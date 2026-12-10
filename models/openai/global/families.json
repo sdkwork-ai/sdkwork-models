@@ -39,7 +39,7 @@
       "sortOrder": 25
     },
     {
-      "defaultModel": "gpt-realtime-2",
+      "defaultModel": "gpt-realtime-2.1",
       "displayName": "GPT Realtime",
       "familyCode": "gpt-realtime",
       "familyType": "audio",

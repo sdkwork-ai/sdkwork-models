@@ -1,0 +1,35 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "runway/eleven_voice_isolation",
+  "codingVisible": false,
+  "description": "Voice isolation through Runway. Official price: 1 credit per 6 seconds of audio (about $0.0016667/s); no price row materialized because the distinct operationCode/routing mapping was not verified.",
+  "displayName": "ElevenLabs Voice Isolation",
+  "familyCode": "runway-audio",
+  "inputModalities": [
+    "audio"
+  ],
+  "lifecycle": "catalog_only",
+  "modelId": "eleven_voice_isolation",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway"
+}
