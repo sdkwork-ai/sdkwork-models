@@ -2754,12 +2754,23 @@ pub(crate) fn pricing_scope_code(value: Option<&str>) -> i32 {
 }
 
 pub(crate) fn primary_modality(model: &ModelInfo) -> i32 {
+    // A specialized primary capability is the authoritative model type and
+    // wins over the IO modality list: TypeSafe Jev declares
+    // `primaryCapability: "decision"` with text-serialized structured
+    // output, but it is a decision model, not an LLM; speech-to-text
+    // models similarly declare `audio` capability with text output.
+    // Generic chat/text capabilities (code 1) keep the historical
+    // output-modality-first behavior.
+    let capability = capability_code(&model.primary_capability);
+    if capability != 1 {
+        return capability;
+    }
     model
         .output_modalities
         .first()
         .or_else(|| model.input_modalities.first())
         .map(|value| modality_code(value))
-        .unwrap_or_else(|| capability_code(&model.primary_capability))
+        .unwrap_or(capability)
 }
 
 pub(crate) fn model_modalities_json(model: &ModelInfo) -> String {
@@ -2810,6 +2821,38 @@ mod tests {
         assert_eq!(9, capability_code("decision"));
         assert_eq!(1, capability_code("chat"));
         assert_eq!(1, capability_code("code"));
+    }
+
+    #[test]
+    fn primary_modality_lets_specialized_capability_win_over_text_output() {
+        let model_of = |capability: &str, output: &[&str]| -> ModelInfo {
+            serde_json::from_value(serde_json::json!({
+                "catalogKey": "test/model",
+                "modelId": "model",
+                "displayName": "Test Model",
+                "vendorCode": "test",
+                "regionCode": "global",
+                "familyCode": "test",
+                "primaryCapability": capability,
+                "apiFormat": "openai_compatible",
+                "outputModalities": output,
+                "lifecycle": "active",
+                "releaseStage": "active",
+                "shelfState": "listed",
+                "routingState": "enabled",
+                "source": { "sourceUrl": "https://example.test/models", "observedAt": "2026-01-01T00:00:00Z" },
+            }))
+            .expect("test model must deserialize")
+        };
+
+        // Jev shape: decision capability, text-serialized structured output.
+        assert_eq!(9, super::primary_modality(&model_of("decision", &["text"])));
+        // Speech-to-text shape: audio capability, text transcript output.
+        assert_eq!(3, super::primary_modality(&model_of("audio", &["text"])));
+        // Generic chat keeps output-modality-first behavior.
+        assert_eq!(1, super::primary_modality(&model_of("chat", &["text"])));
+        assert_eq!(2, super::primary_modality(&model_of("chat", &["image"])));
+        assert_eq!(5, super::primary_modality(&model_of("video", &["video", "audio"])));
     }
 
     #[test]

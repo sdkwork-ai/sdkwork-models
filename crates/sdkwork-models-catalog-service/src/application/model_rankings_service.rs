@@ -1,4 +1,5 @@
-use std::collections::VecDeque;
+use std::collections::{HashMap, VecDeque};
+use std::hash::Hash;
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
@@ -15,8 +16,9 @@ use crate::ports::{
 };
 
 const MIN_CACHE_TTL_SECONDS: i64 = 1;
-const DEFAULT_CACHE_TTL_SECONDS: i64 = 60;
-const MAX_CACHE_ENTRIES: usize = 64;
+const DEFAULT_CACHE_TTL_SECONDS: i64 = 300;
+const MAX_CACHE_ENTRIES: usize = 256;
+const MAX_FLIGHTS: usize = 1024;
 const MIN_RANKING_LIMIT: i64 = 1;
 const MAX_RANKING_LIMIT: i64 = 200;
 const MIN_JOB_HISTORY_LIMIT: i64 = 1;
@@ -24,7 +26,7 @@ const MAX_JOB_HISTORY_LIMIT: i64 = 100;
 
 type MonotonicNow = Arc<dyn Fn() -> Instant + Send + Sync>;
 
-#[derive(Debug, Clone, PartialEq, Eq)]
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
 struct ModelRankingsCacheKey {
     tenant_id: i64,
     organization_id: i64,
@@ -35,7 +37,7 @@ struct ModelRankingsCacheKey {
     limit: i64,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq)]
+#[derive(Debug, Clone, PartialEq, Eq, Hash)]
 struct ModelRankingRefreshStatusCacheKey {
     tenant_id: i64,
     organization_id: i64,
@@ -68,6 +70,10 @@ pub struct ModelRankingsService {
     cache: Arc<Mutex<ModelRankingsCache>>,
     fallback_ttl_seconds: i64,
     now: MonotonicNow,
+    rankings_flights:
+        Arc<Mutex<HashMap<ModelRankingsCacheKey, Arc<tokio::sync::Mutex<()>>>>>,
+    status_flights:
+        Arc<Mutex<HashMap<ModelRankingRefreshStatusCacheKey, Arc<tokio::sync::Mutex<()>>>>>,
 }
 
 impl ModelRankingsService {
@@ -96,6 +102,8 @@ impl ModelRankingsService {
             cache: Arc::new(Mutex::new(ModelRankingsCache::default())),
             fallback_ttl_seconds: fallback_ttl_seconds.max(MIN_CACHE_TTL_SECONDS),
             now: Arc::new(now),
+            rankings_flights: Arc::new(Mutex::new(HashMap::new())),
+            status_flights: Arc::new(Mutex::new(HashMap::new())),
         }
     }
 }
@@ -110,6 +118,15 @@ impl ModelRankingsReadStore for ModelRankingsService {
             let query = normalize_rankings_query(query)?;
             let subject = normalize_subject_option(subject);
             let key = cache_key(&query, subject);
+            if let Some(snapshot) = self.load_cached(&key) {
+                return Ok(snapshot);
+            }
+
+            // Single-flight: concurrent cache misses for the same key
+            // coalesce into one read-store load, so a hot public rankings
+            // key expiring under load cannot stampede the database.
+            let flight = flight_lock(&self.rankings_flights, &key);
+            let _guard = flight.lock().await;
             if let Some(snapshot) = self.load_cached(&key) {
                 return Ok(snapshot);
             }
@@ -131,6 +148,12 @@ impl ModelRankingRefreshStatusReadStore for ModelRankingsService {
             let query = normalize_status_query(query);
             let subject = normalize_subject_option(subject);
             let key = status_cache_key(&query, subject);
+            if let Some(status) = self.load_status_cached(&key) {
+                return Ok(status);
+            }
+
+            let flight = flight_lock(&self.status_flights, &key);
+            let _guard = flight.lock().await;
             if let Some(status) = self.load_status_cached(&key) {
                 return Ok(status);
             }
@@ -273,6 +296,24 @@ impl ModelRankingsService {
     }
 }
 
+fn flight_lock<K>(flights: &Mutex<HashMap<K, Arc<tokio::sync::Mutex<()>>>>, key: &K) -> Arc<tokio::sync::Mutex<()>>
+where
+    K: Eq + Hash + Clone,
+{
+    let Ok(mut flights) = flights.lock() else {
+        return Arc::new(tokio::sync::Mutex::new(()));
+    };
+    if flights.len() >= MAX_FLIGHTS {
+        // Reclaim flights nobody is waiting on (the map holds one strong
+        // reference; an in-flight or awaited lock holds more).
+        flights.retain(|_, flight| Arc::strong_count(flight) > 1);
+    }
+    flights
+        .entry(key.clone())
+        .or_insert_with(|| Arc::new(tokio::sync::Mutex::new(())))
+        .clone()
+}
+
 fn same_scope(
     tenant_id: i64,
     organization_id: i64,
@@ -400,4 +441,79 @@ fn normalized_rank_scope(value: Option<&str>) -> Option<String> {
 
 fn normalized_filter_value(value: Option<&str>) -> Option<String> {
     normalize_model_ranking_filter_value(value)
+}
+
+#[cfg(test)]
+mod tests {
+    use std::sync::atomic::{AtomicUsize, Ordering};
+
+    use super::*;
+    use crate::ports::ModelRankingsSource;
+
+    struct CountingStore {
+        loads: Arc<AtomicUsize>,
+    }
+
+    impl ModelRankingsReadStore for CountingStore {
+        fn load_model_rankings<'a>(
+            &'a self,
+            _query: ModelRankingsQuery,
+            _subject: Option<ModelRankingsSubject>,
+        ) -> ModelRankingsReadFuture<'a> {
+            let loads = Arc::clone(&self.loads);
+            Box::pin(async move {
+                loads.fetch_add(1, Ordering::SeqCst);
+                tokio::time::sleep(Duration::from_millis(20)).await;
+                Ok(ModelRankingsSnapshot {
+                    source: ModelRankingsSource {
+                        cache_max_age_seconds: 300,
+                        ..ModelRankingsSource::default()
+                    },
+                    items: Vec::new(),
+                    history: Vec::new(),
+                })
+            })
+        }
+    }
+
+    impl ModelRankingRefreshStatusReadStore for CountingStore {}
+    impl ModelRankingRefreshJobHistoryReadStore for CountingStore {}
+    impl ModelRankingsCacheInvalidator for CountingStore {}
+
+    fn query(limit: i64) -> ModelRankingsQuery {
+        ModelRankingsQuery {
+            rank_scope: Some("commercial-default".to_owned()),
+            vendor_code: None,
+            modality: None,
+            search_query: None,
+            limit,
+        }
+    }
+
+    #[tokio::test]
+    async fn concurrent_misses_for_one_key_coalesce_into_a_single_load() {
+        let loads = Arc::new(AtomicUsize::new(0));
+        let service = ModelRankingsService::new(Arc::new(CountingStore {
+            loads: Arc::clone(&loads),
+        }));
+
+        let mut handles = Vec::new();
+        for _ in 0..16 {
+            let service = service.clone();
+            handles.push(tokio::spawn(async move {
+                service.load_model_rankings(query(200), None).await
+            }));
+        }
+        for handle in handles {
+            handle.await.expect("load task").expect("rankings load");
+        }
+        assert_eq!(loads.load(Ordering::SeqCst), 1);
+
+        // A different key is a different cache entry and loads separately.
+        service
+            .load_model_rankings(query(100), None)
+            .await
+            .expect("rankings load");
+        assert_eq!(loads.load(Ordering::SeqCst), 2);
+    }
 }

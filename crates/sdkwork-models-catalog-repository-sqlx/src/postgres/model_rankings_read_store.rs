@@ -20,6 +20,13 @@ use sdkwork_models_contract_service::{
 
 const MODEL_RANKING_REFRESH_JOB_TYPE: i64 = 20;
 
+// Rankings are usage statistics, not catalog editorial data: only
+// snapshots produced by the refresh worker from real billable usage
+// (`source_type = 'analytics-worker'`) are served. Catalog-imported rows
+// carry a vendor-local rank and zero usage volume and must never be
+// presented as usage rankings. Each worker run writes one complete
+// snapshot set per (date, period), so the list reads the latest complete
+// set in scope; history reads up to the 40 most recent sets.
 const LOAD_MODEL_RANKINGS: &str = r#"
 WITH selected_snapshot AS (
     SELECT
@@ -30,6 +37,7 @@ WITH selected_snapshot AS (
         COALESCE(rank_scope, 'commercial-default') AS rank_scope
     FROM ai_model_rank_snapshot
     WHERE status = 1
+      AND source_type = 'analytics-worker'
       AND (
           ($1 > 0 AND tenant_id = $1 AND organization_id = $2)
           OR ($1 > 0 AND $2 > 0 AND tenant_id = $1 AND organization_id = 0)
@@ -105,6 +113,7 @@ FROM (
     JOIN public_model_catalog visible_model
       ON visible_model.catalog_key = NULLIF(r.catalog_key, '')
     WHERE r.status = 1
+      AND r.source_type = 'analytics-worker'
       AND ($4::text IS NULL OR lower(COALESCE(r.vendor_code, '')) = $4)
       AND ($5::int8 IS NULL OR r.modality = $5)
       AND ($6::text IS NULL OR lower(COALESCE(r.model, '') || ' ' || COALESCE(r.vendor_name_snapshot, '') || ' ' || COALESCE(r.vendor_code, '')) LIKE $6)
@@ -124,6 +133,7 @@ WITH selected_snapshot AS (
         COALESCE(rank_scope, 'commercial-default') AS rank_scope
     FROM ai_model_rank_snapshot
     WHERE status = 1
+      AND source_type = 'analytics-worker'
       AND (
           ($1 > 0 AND tenant_id = $1 AND organization_id = $2)
           OR ($1 > 0 AND $2 > 0 AND tenant_id = $1 AND organization_id = 0)
@@ -172,6 +182,7 @@ JOIN selected_snapshot s
 JOIN public_model_catalog visible_model
   ON visible_model.catalog_key = NULLIF(r.catalog_key, '')
 WHERE r.status = 1
+  AND r.source_type = 'analytics-worker'
 ORDER BY r.rank_no ASC NULLS LAST, r.id ASC
 LIMIT 1
 "#;
@@ -184,6 +195,7 @@ WITH selected_scope AS (
         COALESCE(rank_scope, 'commercial-default') AS rank_scope
     FROM ai_model_rank_snapshot
     WHERE status = 1
+      AND source_type = 'analytics-worker'
       AND (
           ($1 > 0 AND tenant_id = $1 AND organization_id = $2)
           OR ($1 > 0 AND $2 > 0 AND tenant_id = $1 AND organization_id = 0)
@@ -215,6 +227,7 @@ latest_snapshot AS (
      AND r.organization_id = s.organization_id
      AND COALESCE(r.rank_scope, 'commercial-default') = s.rank_scope
     WHERE r.status = 1
+      AND r.source_type = 'analytics-worker'
     GROUP BY r.tenant_id, r.organization_id, r.snapshot_date, r.snapshot_period, COALESCE(r.rank_scope, 'commercial-default')
     ORDER BY r.snapshot_date DESC NULLS LAST, r.snapshot_period DESC NULLS LAST
     LIMIT 1
@@ -247,6 +260,7 @@ selected_catalog_keys AS (
     JOIN public_model_catalog visible_model
       ON visible_model.catalog_key = NULLIF(r.catalog_key, '')
     WHERE r.status = 1
+      AND r.source_type = 'analytics-worker'
       AND ($4::text IS NULL OR lower(COALESCE(r.vendor_code, '')) = $4)
       AND ($5::int8 IS NULL OR r.modality = $5)
       AND ($6::text IS NULL OR lower(COALESCE(r.model, '') || ' ' || COALESCE(r.vendor_name_snapshot, '') || ' ' || COALESCE(r.vendor_code, '')) LIKE $6)
@@ -255,14 +269,21 @@ selected_catalog_keys AS (
     LIMIT $7
 ),
 selected_snapshots AS (
-    SELECT
-        tenant_id,
-        organization_id,
-        snapshot_date,
-        snapshot_period,
-        rank_scope
-    FROM latest_snapshot
-    ORDER BY snapshot_date ASC NULLS LAST, snapshot_period ASC NULLS LAST
+    SELECT DISTINCT
+        r.tenant_id,
+        r.organization_id,
+        r.snapshot_date,
+        r.snapshot_period,
+        COALESCE(r.rank_scope, 'commercial-default') AS rank_scope
+    FROM ai_model_rank_snapshot r
+    JOIN selected_scope s
+      ON r.tenant_id = s.tenant_id
+     AND r.organization_id = s.organization_id
+     AND COALESCE(r.rank_scope, 'commercial-default') = s.rank_scope
+    WHERE r.status = 1
+      AND r.source_type = 'analytics-worker'
+    ORDER BY r.snapshot_date DESC NULLS LAST, r.snapshot_period DESC NULLS LAST
+    LIMIT 40
 ),
 ranked AS (
     SELECT
@@ -282,6 +303,7 @@ ranked AS (
      AND r.snapshot_period = s.snapshot_period
      AND COALESCE(r.rank_scope, 'commercial-default') = s.rank_scope
      AND r.status = 1
+     AND r.source_type = 'analytics-worker'
      AND NULLIF(r.catalog_key, '') = k.catalog_key
 )
 SELECT
@@ -941,5 +963,40 @@ fn normalize_subject(subject: ModelRankingsSubject) -> ModelRankingsSubject {
         tenant_id,
         organization_id,
         user_id: subject.user_id.max(0),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn rankings_read_serves_only_usage_snapshots_from_latest_complete_set() {
+        // Rankings are real-usage statistics: catalog-imported editorial
+        // rows (source_type `sdkwork_models`, zero volume) must never be
+        // served, and the list must read the worker's latest complete
+        // snapshot set rather than mixing rows across run dates.
+        for sql in [
+            LOAD_MODEL_RANKINGS,
+            LOAD_MODEL_RANKING_SOURCE,
+            LOAD_MODEL_RANKING_HISTORY,
+        ] {
+            assert!(
+                sql.contains("source_type = 'analytics-worker'"),
+                "rankings read must filter to usage-generated snapshots"
+            );
+        }
+        assert!(
+            LOAD_MODEL_RANKINGS.contains("AND r.snapshot_date = s.snapshot_date"),
+            "items must come from the latest complete snapshot set"
+        );
+        assert!(
+            LOAD_MODEL_RANKING_HISTORY.contains("LIMIT 40"),
+            "history must span up to the 40 most recent snapshot dates"
+        );
+        assert!(
+            LOAD_MODEL_RANKING_HISTORY.contains("latest_snapshot AS ("),
+            "history keys must come from the latest complete snapshot set"
+        );
     }
 }

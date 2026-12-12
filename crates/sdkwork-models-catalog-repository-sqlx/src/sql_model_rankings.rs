@@ -10,7 +10,7 @@ use sdkwork_models_contract_service::{
 pub const DEFAULT_RANK_SCOPE: &str = DEFAULT_MODEL_RANKING_RANK_SCOPE;
 pub const DEFAULT_SNAPSHOT_PERIOD: &str = DEFAULT_MODEL_RANKING_SNAPSHOT_PERIOD;
 pub const DEFAULT_REFRESH_INTERVAL_SECONDS: i64 = 3_600;
-pub const DEFAULT_CACHE_MAX_AGE_SECONDS: i64 = 60;
+pub const DEFAULT_CACHE_MAX_AGE_SECONDS: i64 = 300;
 
 pub fn modality_code(value: Option<&str>) -> Option<i64> {
     model_modality::code_from_text(value)

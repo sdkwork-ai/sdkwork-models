@@ -17,7 +17,12 @@ use crate::ports::{
 };
 
 const JOB_NAME: &str = "model_ranking_refresh";
-const DEFAULT_TENANT_ID: i64 = 100_001;
+/// The scheduled worker publishes the platform rankings snapshot: tenant 0
+/// aggregates billable usage across all tenants (counts only) and writes
+/// snapshots under the platform scope every rankings consumer can read.
+/// Tenant-scoped snapshots remain available through manual admin refresh,
+/// which runs under the caller's verified subject.
+const DEFAULT_TENANT_ID: i64 = 0;
 const DEFAULT_RANK_SCOPE: &str = DEFAULT_MODEL_RANKING_RANK_SCOPE;
 const DEFAULT_SNAPSHOT_PERIOD: &str = DEFAULT_MODEL_RANKING_SNAPSHOT_PERIOD;
 const MIN_LIMIT: i64 = 1;
@@ -28,7 +33,7 @@ const DEFAULT_LOOKBACK_DAYS: i64 = 7;
 const MAX_LOOKBACK_DAYS: i64 = 366;
 const DEFAULT_INTERVAL_MILLIS: u64 = 3_600_000;
 const MIN_INTERVAL_MILLIS: u64 = 60_000;
-const DEFAULT_CACHE_MAX_AGE_SECONDS: i64 = 60;
+const DEFAULT_CACHE_MAX_AGE_SECONDS: i64 = 300;
 const MIN_CACHE_MAX_AGE_SECONDS: i64 = 1;
 const DEFAULT_RUN_TIMEOUT_MILLIS: u64 = 300_000;
 const MIN_RUN_TIMEOUT_MILLIS: u64 = 5_000;

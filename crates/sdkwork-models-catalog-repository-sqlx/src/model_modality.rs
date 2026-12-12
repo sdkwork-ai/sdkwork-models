@@ -56,8 +56,13 @@ pub fn ranking_label(value: Option<i64>) -> &'static str {
         Some(MODALITY_EMBEDDING) => "Embedding",
         Some(MODALITY_RERANK) => "Rerank",
         Some(MODALITY_DECISION) => "Decision",
-        Some(MODALITY_TEXT) => "LLM",
-        _ => "LLM",
+        // Missing modality on legacy snapshots is overwhelmingly chat;
+        // keep the historical LLM label for it. Explicitly persisted
+        // non-chat capability codes (tool/storage/…) must never be
+        // relabeled as LLM: emit "unknown" so ranking consumers drop
+        // them instead of listing them as language models.
+        Some(MODALITY_TEXT) | None => "LLM",
+        _ => "unknown",
     }
 }
 
@@ -110,6 +115,17 @@ mod tests {
             MODALITY_DECISION as i32
         );
         assert_eq!(model_type_capability_code("unknown"), MODALITY_TEXT as i32);
+    }
+
+    #[test]
+    fn ranking_label_never_relabels_specialized_capabilities_as_llm() {
+        assert_eq!(ranking_label(Some(MODALITY_DECISION)), "Decision");
+        assert_eq!(ranking_label(Some(MODALITY_TEXT)), "LLM");
+        assert_eq!(ranking_label(None), "LLM");
+        // Tool/storage codes have no ranking tab; the explicit unknown
+        // label lets consumers drop them instead of showing them as LLMs.
+        assert_eq!(ranking_label(Some(8)), "unknown");
+        assert_eq!(ranking_label(Some(0)), "unknown");
     }
 
     #[test]

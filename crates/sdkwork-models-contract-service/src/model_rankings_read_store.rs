@@ -190,7 +190,7 @@ impl Default for ModelRankingsSource {
             generated_at: String::new(),
             refresh_interval_seconds: 3_600,
             next_refresh_at: String::new(),
-            cache_max_age_seconds: 60,
+            cache_max_age_seconds: 300,
             rank_scope: "commercial-default".to_owned(),
             source_tables: vec!["ai_model_rank_snapshot".to_owned()],
         }
