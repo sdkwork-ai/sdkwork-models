@@ -4,8 +4,8 @@ use sqlx::{PgPool, Postgres, Row, Transaction};
 
 use crate::admin_models_list::{
     capability_codes_from_model_types, normalized_modalities, normalized_release_stages,
-    normalized_search_pattern, normalized_vendor_codes, optional_non_empty,
-    LIST_MODELS_BASE_WHERE_POSTGRES, LIST_MODELS_COUNT_WHERE_POSTGRES,
+    normalized_search_pattern, normalized_type_label, normalized_vendor_codes,
+    optional_non_empty, LIST_MODELS_BASE_WHERE_POSTGRES, LIST_MODELS_COUNT_WHERE_POSTGRES,
 };
 use crate::model_catalog_import::{
     catalog_preview_admin_items, catalog_scope_counts, catalog_scope_source_hash,
@@ -733,6 +733,7 @@ async fn list_models(
     let vendor_codes = normalized_vendor_codes(&query);
     let search_pattern = normalized_search_pattern(&query);
     let capability_codes = capability_codes_from_model_types(query.model_types.as_deref());
+    let type_label = normalized_type_label(&query);
     let modalities = normalized_modalities(&query);
     let release_stages = normalized_release_stages(&query);
     let status = query.status.as_deref().map(status_code);
@@ -755,6 +756,7 @@ async fn list_models(
     .bind(&release_stages)
     .bind(query.shelf_state)
     .bind(query.routing_state)
+    .bind(type_label)
     .fetch_one(pool)
     .await
     .map_err(|error| store_error("failed to count ai models", error))?;
@@ -785,6 +787,7 @@ async fn list_models(
     let rows = list_query
         .bind(limit)
         .bind(offset)
+        .bind(type_label)
         .fetch_all(pool)
         .await
         .map_err(|error| store_error("failed to list ai models", error))?;

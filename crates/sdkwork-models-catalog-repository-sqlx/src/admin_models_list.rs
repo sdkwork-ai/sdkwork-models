@@ -35,6 +35,23 @@ pub const LIST_MODELS_BASE_WHERE_POSTGRES: &str = r#"
           AND (cardinality($13::int[]) = 0 OR m.release_stage = ANY($13))
           AND ($14::int IS NULL OR m.shelf_state = $14)
           AND ($15::int IS NULL OR m.routing_state = $15)
+          AND (
+              $18::text IS NULL
+              -- Mirrors `read_label_for_capability` in the contract service:
+              -- embedding/sfx modalities win over the persisted capability,
+              -- rerank (7) reads as Embedding, and every other capability
+              -- (including NULL) reads as Chat.
+              OR CASE
+                  WHEN m.modalities ?| ARRAY['embedding', 'embeddings'] THEN 'Embedding'
+                  WHEN m.modalities ?| ARRAY['sfx', 'sound_effect', 'sound_effects'] THEN 'SoundEffect'
+                  WHEN m.capability = 2 THEN 'Image'
+                  WHEN m.capability = 3 THEN 'Audio'
+                  WHEN m.capability = 4 THEN 'Music'
+                  WHEN m.capability = 5 THEN 'Video'
+                  WHEN m.capability IN (6, 7) THEN 'Embedding'
+                  ELSE 'Chat'
+              END = $18
+          )
         ORDER BY
           COALESCE(m.rank_score, 0) DESC,
           CASE WHEN m.tenant_id = $5 AND m.organization_id = $6 THEN 0 ELSE 1 END,
@@ -75,6 +92,21 @@ pub const LIST_MODELS_COUNT_WHERE_POSTGRES: &str = r#"
           AND (cardinality($11::int[]) = 0 OR m.release_stage = ANY($11))
           AND ($12::int IS NULL OR m.shelf_state = $12)
           AND ($13::int IS NULL OR m.routing_state = $13)
+          AND (
+              $14::text IS NULL
+              -- Same read-label CASE as the page query (see
+              -- LIST_MODELS_BASE_WHERE_POSTGRES).
+              OR CASE
+                  WHEN m.modalities ?| ARRAY['embedding', 'embeddings'] THEN 'Embedding'
+                  WHEN m.modalities ?| ARRAY['sfx', 'sound_effect', 'sound_effects'] THEN 'SoundEffect'
+                  WHEN m.capability = 2 THEN 'Image'
+                  WHEN m.capability = 3 THEN 'Audio'
+                  WHEN m.capability = 4 THEN 'Music'
+                  WHEN m.capability = 5 THEN 'Video'
+                  WHEN m.capability IN (6, 7) THEN 'Embedding'
+                  ELSE 'Chat'
+              END = $14
+          )
         "#;
 
 pub const LIST_MODELS_BASE_WHERE_SQLITE: &str = r#"
@@ -157,6 +189,14 @@ pub fn normalized_vendor_codes(query: &ListAdminAiModelsQuery) -> Vec<String> {
     values.sort();
     values.dedup();
     values
+}
+
+pub fn normalized_type_label(query: &ListAdminAiModelsQuery) -> Option<&str> {
+    query
+        .type_label
+        .as_deref()
+        .map(str::trim)
+        .filter(|value| !value.is_empty())
 }
 
 pub fn normalized_modalities(query: &ListAdminAiModelsQuery) -> Vec<String> {
@@ -260,6 +300,7 @@ mod tests {
             ],
             q: None,
             model_types: None,
+            type_label: None,
             status: None,
             release_stages: Vec::new(),
             shelf_state: None,
@@ -288,6 +329,7 @@ mod tests {
             vendor_codes: Vec::new(),
             q: None,
             model_types: None,
+            type_label: Some("SoundEffect".to_owned()),
             status: Some("active".to_owned()),
             release_stages: vec![2, 1, 2],
             shelf_state: Some(1),
@@ -302,6 +344,37 @@ mod tests {
             vec!["image".to_owned(), "text".to_owned()]
         );
         assert_eq!(normalized_release_stages(&query), vec![1, 2]);
+        assert_eq!(normalized_type_label(&query), Some("SoundEffect"));
+    }
+
+    #[test]
+    fn type_label_predicate_mirrors_the_published_read_label_mapping() {
+        // The CASE must stay in lockstep with `read_label_for_capability`:
+        // modality checks (embedding, then sfx) precede the capability
+        // match, rerank (7) folds into Embedding, and the default is Chat.
+        for sql in [
+            LIST_MODELS_BASE_WHERE_POSTGRES,
+            LIST_MODELS_COUNT_WHERE_POSTGRES,
+        ] {
+            let embedding_at = sql
+                .find("ARRAY['embedding', 'embeddings']")
+                .expect("embedding modality check");
+            let sfx_at = sql
+                .find("ARRAY['sfx', 'sound_effect', 'sound_effects']")
+                .expect("sfx modality check");
+            let rerank_at = sql
+                .find("m.capability IN (6, 7) THEN 'Embedding'")
+                .expect("rerank capability folds into Embedding");
+            assert!(embedding_at < sfx_at && sfx_at < rerank_at, "{sql}");
+            assert!(sql.contains("ELSE 'Chat'"), "{sql}");
+            let order_at = sql.find("ORDER BY").unwrap_or(usize::MAX);
+            assert!(
+                embedding_at < order_at,
+                "type filter precedes paging: {sql}"
+            );
+        }
+        assert!(LIST_MODELS_BASE_WHERE_POSTGRES.contains("$18::text IS NULL"));
+        assert!(LIST_MODELS_COUNT_WHERE_POSTGRES.contains("$14::text IS NULL"));
     }
 
     #[test]

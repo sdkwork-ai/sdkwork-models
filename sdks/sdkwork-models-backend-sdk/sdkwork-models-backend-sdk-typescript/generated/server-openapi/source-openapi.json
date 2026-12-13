@@ -1396,6 +1396,24 @@
               "type": "array"
             },
             "style": "form"
+          },
+          {
+            "description": "Model type query parameter.",
+            "in": "query",
+            "name": "model_type",
+            "required": false,
+            "schema": {
+              "enum": [
+                "chat",
+                "image",
+                "audio",
+                "video",
+                "embedding",
+                "music",
+                "sound-effect"
+              ],
+              "type": "string"
+            }
           }
         ],
         "responses": {

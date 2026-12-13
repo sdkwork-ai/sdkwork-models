@@ -229,6 +229,7 @@ export interface AiModelsListParams {
   pageSize?: number;
   q?: string;
   vendorCodes?: string[];
+  modelType?: 'chat' | 'image' | 'audio' | 'video' | 'embedding' | 'music' | 'sound-effect';
 }
 
 export class AiModelsApi {
@@ -246,6 +247,7 @@ export class AiModelsApi {
       { name: 'page_size', value: params?.pageSize, style: 'form', explode: true, allowReserved: false },
       { name: 'q', value: params?.q, style: 'form', explode: true, allowReserved: false },
       { name: 'vendor_codes', value: params?.vendorCodes, style: 'form', explode: false, allowReserved: false },
+      { name: 'model_type', value: params?.modelType, style: 'form', explode: true, allowReserved: false },
     ]);
     return this.client.request<AdminAiModelPage>(appendQueryString(backendApiPath(`/ai/models`), query), { ...(requestOptions?.signal !== undefined ? { signal: requestOptions.signal } : {}), ...(requestOptions?.timeout !== undefined ? { timeout: requestOptions.timeout } : {}), method: 'GET' as any, sdkworkUnwrapKind: 'page' });
   }

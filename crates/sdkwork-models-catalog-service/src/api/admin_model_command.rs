@@ -31,7 +31,9 @@ use crate::ports::{
     ListAdminModelVendorsQuery, ResolveAdminModelMappingQuery, ResolveAdminModelMappingResult,
     SyncAdminModelCatalogCommand, UpdateAdminAiModelCommand, UpdateAdminModelMappingCommand,
 };
-use sdkwork_models_contract_service::{AdminModelType, DEFAULT_CATALOG_REFRESH_SOURCE};
+use sdkwork_models_contract_service::{
+    read_label_for_type_filter, AdminModelType, DEFAULT_CATALOG_REFRESH_SOURCE,
+};
 use sdkwork_web_core::WebRequestContext;
 
 const MAX_VENDOR_CODE_LEN: usize = 64;
@@ -213,6 +215,7 @@ struct AdminModelMappingsQuery {
 struct AdminModelsListQuery {
     q: Option<String>,
     vendor_codes: Option<String>,
+    model_type: Option<String>,
     page: Option<i64>,
     page_size: Option<i64>,
 }
@@ -1127,6 +1130,7 @@ fn build_list_models_query(
         vendor_codes: normalize_list_vendor_codes(query.vendor_codes.as_deref())?,
         q: query.q,
         model_types: None,
+        type_label: normalize_list_model_type(query.model_type.as_deref())?,
         status: None,
         release_stages: Vec::new(),
         shelf_state: None,
@@ -1135,6 +1139,18 @@ fn build_list_models_query(
         page_size: Some(page_size),
         offset: Some((page - 1) * page_size),
     })
+}
+
+fn normalize_list_model_type(value: Option<&str>) -> Result<Option<String>, String> {
+    let value = value.unwrap_or_default().trim();
+    if value.is_empty() {
+        return Ok(None);
+    }
+    read_label_for_type_filter(value)
+        .map(|label| Some(label.to_owned()))
+        .ok_or_else(|| {
+            format!("model_type must be one of chat, image, audio, video, embedding, music, sound-effect; got {value}")
+        })
 }
 
 fn normalize_list_vendor_codes(value: Option<&str>) -> Result<Vec<String>, String> {
@@ -3124,6 +3140,7 @@ mod tests {
             AdminModelsListQuery {
                 q: Some("gpt".to_owned()),
                 vendor_codes: Some(" OpenAI,anthropic,openai ".to_owned()),
+                model_type: None,
                 page: Some(2),
                 page_size: Some(10),
             },
@@ -3135,8 +3152,53 @@ mod tests {
             vec!["openai".to_owned(), "anthropic".to_owned()]
         );
         assert_eq!(query.q.as_deref(), Some("gpt"));
+        assert_eq!(query.type_label, None);
         assert_eq!(query.normalized_limit(), 10);
         assert_eq!(query.normalized_offset(), 10);
+    }
+
+    #[test]
+    fn models_query_maps_model_type_to_canonical_read_label() {
+        for (value, expected) in [
+            ("chat", "Chat"),
+            ("image", "Image"),
+            ("audio", "Audio"),
+            ("video", "Video"),
+            ("embedding", "Embedding"),
+            ("music", "Music"),
+            ("sound-effect", "SoundEffect"),
+        ] {
+            let query = build_list_models_query(
+                test_subject(),
+                AdminModelsListQuery {
+                    q: None,
+                    vendor_codes: None,
+                    model_type: Some(value.to_owned()),
+                    page: Some(1),
+                    page_size: Some(20),
+                },
+            )
+            .expect("published read type must be a valid list filter");
+            assert_eq!(query.type_label.as_deref(), Some(expected), "{value}");
+        }
+    }
+
+    #[test]
+    fn models_query_rejects_model_types_without_a_read_label() {
+        for value in ["rerank", "moderation", "decision", "not-a-type"] {
+            let error = build_list_models_query(
+                test_subject(),
+                AdminModelsListQuery {
+                    q: None,
+                    vendor_codes: None,
+                    model_type: Some(value.to_owned()),
+                    page: Some(1),
+                    page_size: Some(20),
+                },
+            )
+            .expect_err("create-only or unknown model types must be rejected");
+            assert!(error.contains("model_type"), "{value}: {error}");
+        }
     }
 
     fn region_price() -> AdminAiModelRegionPriceRequest {

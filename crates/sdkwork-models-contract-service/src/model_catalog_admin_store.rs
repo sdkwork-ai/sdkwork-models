@@ -225,6 +225,12 @@ pub struct ListAdminAiModelsQuery {
     pub vendor_codes: Vec<String>,
     pub q: Option<String>,
     pub model_types: Option<String>,
+    /// Canonical admin read label (`Chat`, `Image`, ...) selected by the
+    /// catalog `model_type` list filter, or `None` for no type filter. Unlike
+    /// `model_types` (a capability-code filter), this matches the read label
+    /// each row publishes, so rerank rows belong to `Embedding` and
+    /// sound-effect rows are selected by their `sfx` modality.
+    pub type_label: Option<String>,
     pub status: Option<String>,
     pub release_stages: Vec<i32>,
     pub shelf_state: Option<i32>,

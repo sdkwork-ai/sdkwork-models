@@ -20,9 +20,9 @@ pub use frontend_config_store::*;
 pub use model_catalog_admin_store::*;
 pub use model_ranking_refresh_store::*;
 pub use model_type::{
-    read_label_for_capability, AdminModelType, CAPABILITY_AUDIO, CAPABILITY_DECISION,
-    CAPABILITY_EMBEDDING, CAPABILITY_IMAGE, CAPABILITY_MUSIC, CAPABILITY_RERANK, CAPABILITY_TEXT,
-    CAPABILITY_VIDEO,
+    read_label_for_capability, read_label_for_type_filter, AdminModelType, CAPABILITY_AUDIO,
+    CAPABILITY_DECISION, CAPABILITY_EMBEDDING, CAPABILITY_IMAGE, CAPABILITY_MUSIC,
+    CAPABILITY_RERANK, CAPABILITY_TEXT, CAPABILITY_VIDEO, READ_TYPE_LABELS,
 };
 pub use model_rankings_read_store::*;
 pub use ops_audit_log_recorder::{NoopOpsAuditLogRecorder, OpsAuditLogEntry, OpsAuditLogRecorder};

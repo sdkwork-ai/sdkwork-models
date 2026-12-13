@@ -232,6 +232,44 @@ pub fn read_label_for_capability(capability: Option<i64>, modalities: &[String])
     }
 }
 
+/// Admin read labels a catalog list filter may select, in tab order.
+///
+/// These are exactly the labels [`read_label_for_capability`] can emit, so a
+/// filter value always matches the type label shown on the returned rows.
+/// `Rerank` and `Moderation` are create wire types without a dedicated read
+/// label (they read back as `Embedding` / `Chat`) and are deliberately absent.
+pub const READ_TYPE_LABELS: [&str; 7] = [
+    "Chat", "Image", "Audio", "Video", "Embedding", "Music", "SoundEffect",
+];
+
+/// Resolve an admin catalog list `model_type` filter value to the canonical
+/// read label it selects.
+///
+/// Accepts the published read-label enum values (`chat`, `image`, `audio`,
+/// `video`, `embedding`, `music`, `sound-effect`) case-insensitively, plus
+/// the capitalised labels and the `sfx` / `sound_effect` aliases the write
+/// path accepts. Create-only wire types without a read label (`rerank`,
+/// `moderation`) and unknown values return `None` so callers can reject the
+/// query instead of silently widening it.
+pub fn read_label_for_type_filter(value: &str) -> Option<&'static str> {
+    let normalized = value.trim().to_ascii_lowercase();
+    let model_type = if normalized == "sound-effect" {
+        AdminModelType::SoundEffect
+    } else {
+        AdminModelType::from_wire(normalized.as_str())?
+    };
+    match model_type {
+        AdminModelType::Chat
+        | AdminModelType::Image
+        | AdminModelType::Audio
+        | AdminModelType::Video
+        | AdminModelType::Embedding
+        | AdminModelType::Music
+        | AdminModelType::SoundEffect => Some(model_type.label()),
+        AdminModelType::Rerank | AdminModelType::Moderation => None,
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -375,5 +413,54 @@ mod tests {
             AdminModelType::Moderation.input_billing_meter(),
             "llm_input_token"
         );
+    }
+
+    #[test]
+    fn read_type_labels_match_the_filterable_admin_types() {
+        let expected = [
+            AdminModelType::Chat.label(),
+            AdminModelType::Image.label(),
+            AdminModelType::Audio.label(),
+            AdminModelType::Video.label(),
+            AdminModelType::Embedding.label(),
+            AdminModelType::Music.label(),
+            AdminModelType::SoundEffect.label(),
+        ];
+        assert_eq!(READ_TYPE_LABELS, expected);
+    }
+
+    #[test]
+    fn type_filter_resolves_only_published_read_labels() {
+        for (value, expected) in [
+            ("chat", "Chat"),
+            ("Image", "Image"),
+            ("audio", "Audio"),
+            ("video", "Video"),
+            ("embedding", "Embedding"),
+            ("music", "Music"),
+            ("sound-effect", "SoundEffect"),
+            ("SoundEffect", "SoundEffect"),
+            ("sfx", "SoundEffect"),
+            (" sound_effect ", "SoundEffect"),
+        ] {
+            assert_eq!(
+                read_label_for_type_filter(value),
+                Some(expected),
+                "filter value {value}"
+            );
+            assert!(
+                READ_TYPE_LABELS.contains(&expected),
+                "{expected} must be a selectable read-type tab label"
+            );
+        }
+        // Create-only wire types have no dedicated read label, so they must
+        // never widen a list filter into their family silently.
+        for value in ["rerank", "moderation", "decision", "unknown", ""] {
+            assert_eq!(
+                read_label_for_type_filter(value),
+                None,
+                "filter value {value}"
+            );
+        }
     }
 }
