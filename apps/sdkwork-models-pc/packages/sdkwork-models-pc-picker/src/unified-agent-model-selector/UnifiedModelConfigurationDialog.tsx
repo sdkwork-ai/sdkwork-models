@@ -6,6 +6,7 @@ import {
   useState,
   type FormEvent,
   type KeyboardEvent as ReactKeyboardEvent,
+  type ReactElement,
   type RefObject,
 } from 'react';
 import { createPortal } from 'react-dom';
@@ -55,7 +56,7 @@ export function UnifiedModelConfigurationDialog({
   options,
   providerOptions,
   returnFocusRef,
-}: UnifiedModelConfigurationDialogProps) {
+}: UnifiedModelConfigurationDialogProps): ReactElement | null {
   const titleId = useId();
   const dialogRef = useRef<HTMLDivElement>(null);
   const defaultModelInputRef = useRef<HTMLInputElement>(null);

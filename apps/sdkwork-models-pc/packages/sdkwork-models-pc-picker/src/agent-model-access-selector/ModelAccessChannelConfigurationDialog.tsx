@@ -6,6 +6,7 @@ import {
   useState,
   type FormEvent,
   type KeyboardEvent as ReactKeyboardEvent,
+  type ReactElement,
   type RefObject,
 } from 'react';
 import { createPortal } from 'react-dom';
@@ -137,7 +138,7 @@ export function ModelAccessChannelConfigurationDialog({
   providerOptions,
   returnFocusRef,
   vendorOptions,
-}: ModelAccessChannelConfigurationDialogProps) {
+}: ModelAccessChannelConfigurationDialogProps): ReactElement | null {
   const titleId = useId();
   const offeringPanelId = useId();
   const dialogRef = useRef<HTMLDivElement>(null);
