@@ -14,11 +14,13 @@
   },
   "dependencies": {
     "@sdkwork/models-pc-core": "workspace:*",
-    "react": "catalog:",
     "@sdkwork/models-sdk": "workspace:*"
   },
   "devDependencies": {
     "@types/react": "catalog:",
     "typescript": "^5.9.0"
+  },
+  "peerDependencies": {
+    "react": "catalog:"
   }
 }
