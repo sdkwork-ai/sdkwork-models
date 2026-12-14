@@ -87,6 +87,8 @@ export default defineConfig(({ mode }) => {
     "process.env.SDKWORK_MODELS_CATALOG_ROOT": JSON.stringify(catalogMountPath),
   },
   resolve: {
+    // React must resolve to one instance: a second copy makes every hook in it read a null dispatcher.
+    dedupe: ['react', 'react-dom'],
     alias: {
     },
   },
