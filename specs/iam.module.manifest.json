@@ -15,7 +15,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "intelligence.intelligence_catalog_models"
       },
       {
         "code": "intelligence.models.manage",
@@ -24,7 +25,8 @@
         "action": "manage",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "intelligence.intelligence_catalog_models"
       },
       {
         "code": "intelligence.resources.read",
@@ -33,7 +35,8 @@
         "action": "read",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "intelligence.intelligence_catalog_resources"
       },
       {
         "code": "intelligence.resources.manage",
@@ -42,40 +45,139 @@
         "action": "manage",
         "status": "active",
         "since": "1.0.0",
-        "replacementCode": null
+        "replacementCode": null,
+        "group": "intelligence.intelligence_catalog_resources"
       }
     ],
     "openapiAuthorities": [
       {
         "apiAuthority": "sdkwork-models-backend-api",
         "operationPermissions": [
-          { "operationId": "modelVendors.list", "permission": "intelligence.models.read" },
-          { "operationId": "models.list", "permission": "intelligence.models.read" },
-          { "operationId": "modelMappings.list", "permission": "intelligence.models.read" },
-          { "operationId": "modelMappings.resolve", "permission": "intelligence.models.read" },
-          { "operationId": "modelRankings.list", "permission": "intelligence.models.read" },
-          { "operationId": "modelRankings.status.retrieve", "permission": "intelligence.models.read" },
-          { "operationId": "modelRankings.jobs.list", "permission": "intelligence.models.read" },
-          { "operationId": "resources.list", "permission": "intelligence.resources.read" },
-          { "operationId": "resourceGroups.list", "permission": "intelligence.resources.read" },
-          { "operationId": "resourceGroups.resources.list", "permission": "intelligence.resources.read" },
-          { "operationId": "modelVendors.create", "permission": "intelligence.models.manage" },
-          { "operationId": "models.create", "permission": "intelligence.models.manage" },
-          { "operationId": "models.sync", "permission": "intelligence.models.manage" },
-          { "operationId": "models.update", "permission": "intelligence.models.manage" },
-          { "operationId": "models.delete", "permission": "intelligence.models.manage" },
-          { "operationId": "modelMappings.create", "permission": "intelligence.models.manage" },
-          { "operationId": "modelMappings.update", "permission": "intelligence.models.manage" },
-          { "operationId": "modelMappings.delete", "permission": "intelligence.models.manage" },
-          { "operationId": "modelRankings.refresh", "permission": "intelligence.models.manage" },
-          { "operationId": "resources.create", "permission": "intelligence.resources.manage" },
-          { "operationId": "resources.update", "permission": "intelligence.resources.manage" },
-          { "operationId": "resourceGroups.create", "permission": "intelligence.resources.manage" },
-          { "operationId": "resourceGroups.update", "permission": "intelligence.resources.manage" },
-          { "operationId": "resourceGroups.resources.update", "permission": "intelligence.resources.manage" },
-          { "operationId": "resourceGroups.resources.delete", "permission": "intelligence.resources.manage" },
-          { "operationId": "resourceGroups.delete", "permission": "intelligence.resources.manage" }
+          {
+            "operationId": "modelVendors.list",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "models.list",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "modelMappings.list",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "modelMappings.resolve",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "modelRankings.list",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "modelRankings.status.retrieve",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "modelRankings.jobs.list",
+            "permission": "intelligence.models.read"
+          },
+          {
+            "operationId": "resources.list",
+            "permission": "intelligence.resources.read"
+          },
+          {
+            "operationId": "resourceGroups.list",
+            "permission": "intelligence.resources.read"
+          },
+          {
+            "operationId": "resourceGroups.resources.list",
+            "permission": "intelligence.resources.read"
+          },
+          {
+            "operationId": "modelVendors.create",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "models.create",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "models.sync",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "models.update",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "models.delete",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "modelMappings.create",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "modelMappings.update",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "modelMappings.delete",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "modelRankings.refresh",
+            "permission": "intelligence.models.manage"
+          },
+          {
+            "operationId": "resources.create",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resources.update",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resourceGroups.create",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resourceGroups.update",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resourceGroups.resources.update",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resourceGroups.resources.delete",
+            "permission": "intelligence.resources.manage"
+          },
+          {
+            "operationId": "resourceGroups.delete",
+            "permission": "intelligence.resources.manage"
+          }
         ]
+      }
+    ],
+    "groups": [
+      {
+        "code": "intelligence.intelligence_catalog_models",
+        "name": "Models",
+        "description": "Permission bundle owned by intelligence-catalog for models",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "intelligence.intelligence_catalog_resources",
+        "name": "Resources",
+        "description": "Permission bundle owned by intelligence-catalog for resources",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   },
