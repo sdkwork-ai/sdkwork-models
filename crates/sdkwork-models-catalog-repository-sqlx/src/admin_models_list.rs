@@ -13,30 +13,30 @@ pub const LIST_MODELS_BASE_WHERE_POSTGRES: &str = r#"
                 AND tenant_model.id <> m.id
                 AND tenant_model.deleted_at IS NULL
           )
-          AND ($7::text IS NULL OR m.vendor_id::text = $7)
-          AND (cardinality($8::text[]) = 0 OR m.vendor_code = ANY($8))
+          AND ($5::text IS NULL OR m.vendor_id::text = $5)
+          AND (cardinality($6::text[]) = 0 OR m.vendor_code = ANY($6))
           AND (
-              $9::text IS NULL
-              OR m.display_name ILIKE $9
-              OR m.model ILIKE $9
-              OR m.vendor_code ILIKE $9
-              OR COALESCE(m.catalog_key, '') ILIKE $9
+              $7::text IS NULL
+              OR m.display_name ILIKE $7
+              OR m.model ILIKE $7
+              OR m.vendor_code ILIKE $7
+              OR COALESCE(m.catalog_key, '') ILIKE $7
           )
-          AND (cardinality($10::int[]) = 0 OR m.capability = ANY($10))
-          AND ($11::int IS NULL OR m.status = $11)
+          AND (cardinality($8::int[]) = 0 OR m.capability = ANY($8))
+          AND ($9::int IS NULL OR m.status = $9)
           AND (
-              cardinality($12::text[]) = 0
+              cardinality($10::text[]) = 0
               -- jsonb `?|` keeps the predicate index-served by the
               -- `idx_ai_model_modalities_gin` GIN index; imported values are
               -- stored lowercase, and the query normalizes its filter values
               -- the same way.
-              OR m.modalities ?| $12::text[]
+              OR m.modalities ?| $10::text[]
           )
-          AND (cardinality($13::int[]) = 0 OR m.release_stage = ANY($13))
-          AND ($14::int IS NULL OR m.shelf_state = $14)
-          AND ($15::int IS NULL OR m.routing_state = $15)
+          AND (cardinality($11::int[]) = 0 OR m.release_stage = ANY($11))
+          AND ($12::int IS NULL OR m.shelf_state = $12)
+          AND ($13::int IS NULL OR m.routing_state = $13)
           AND (
-              $18::text IS NULL
+              $16::text IS NULL
               -- Mirrors `read_label_for_capability` in the contract service:
               -- embedding/sfx modalities win over the persisted capability,
               -- rerank (7) reads as Embedding, and every other capability
@@ -50,14 +50,12 @@ pub const LIST_MODELS_BASE_WHERE_POSTGRES: &str = r#"
                   WHEN m.capability = 5 THEN 'Video'
                   WHEN m.capability IN (6, 7) THEN 'Embedding'
                   ELSE 'Chat'
-              END = $18
+              END = $16
           )
         ORDER BY
-          COALESCE(m.rank_score, 0) DESC,
-          CASE WHEN m.tenant_id = $5 AND m.organization_id = $6 THEN 0 ELSE 1 END,
-          m.display_name ASC NULLS LAST,
-          m.id ASC
-        LIMIT $16 OFFSET $17
+          m.created_at DESC,
+          m.id DESC
+        LIMIT $14 OFFSET $15
         "#;
 
 pub const LIST_MODELS_COUNT_WHERE_POSTGRES: &str = r#"
@@ -137,10 +135,8 @@ pub const LIST_MODELS_BASE_WHERE_SQLITE: &str = r#"
 
 pub const LIST_MODELS_ORDER_PAGE_SQLITE: &str = r#"
         ORDER BY
-          CAST(COALESCE(m.rank_score, '0') AS REAL) DESC,
-          CASE WHEN m.tenant_id = ? AND m.organization_id = ? THEN 0 ELSE 1 END,
-          m.display_name ASC,
-          m.id ASC
+          m.created_at DESC,
+          m.id DESC
         LIMIT ? OFFSET ?
         "#;
 
@@ -271,7 +267,8 @@ mod tests {
         // the chat capability the same way the write path persists it.
         let codes = capability_codes_from_model_types(Some("Rerank,Moderation"));
         assert_eq!(codes, vec![7, 1]);
-        let labels = capability_codes_from_model_types(Some("Chat,Image,Embedding,Rerank,Moderation"));
+        let labels =
+            capability_codes_from_model_types(Some("Chat,Image,Embedding,Rerank,Moderation"));
         assert_eq!(labels, vec![1, 2, 6, 7, 1]);
     }
 
@@ -373,23 +370,23 @@ mod tests {
                 "type filter precedes paging: {sql}"
             );
         }
-        assert!(LIST_MODELS_BASE_WHERE_POSTGRES.contains("$18::text IS NULL"));
+        assert!(LIST_MODELS_BASE_WHERE_POSTGRES.contains("$16::text IS NULL"));
         assert!(LIST_MODELS_COUNT_WHERE_POSTGRES.contains("$14::text IS NULL"));
     }
 
     #[test]
-    fn public_lifecycle_filters_precede_ranked_page_selection() {
+    fn public_lifecycle_filters_precede_latest_first_page_selection() {
         let lifecycle = [
-            "m.status = $11",
-            "m.release_stage = ANY($13)",
-            "m.shelf_state = $14",
-            "m.routing_state = $15",
+            "m.status = $9",
+            "m.release_stage = ANY($11)",
+            "m.shelf_state = $12",
+            "m.routing_state = $13",
         ];
         let order_position = LIST_MODELS_BASE_WHERE_POSTGRES
             .find("ORDER BY")
-            .expect("rank ordering");
+            .expect("latest-first ordering");
         let limit_position = LIST_MODELS_BASE_WHERE_POSTGRES
-            .find("LIMIT $16 OFFSET $17")
+            .find("LIMIT $14 OFFSET $15")
             .expect("SQL pagination");
         for predicate in lifecycle {
             let position = LIST_MODELS_BASE_WHERE_POSTGRES
@@ -398,8 +395,51 @@ mod tests {
             assert!(position < order_position);
             assert!(position < limit_position);
         }
-        assert!(LIST_MODELS_BASE_WHERE_POSTGRES.contains("COALESCE(m.rank_score, 0) DESC"));
-        assert!(LIST_MODELS_ORDER_PAGE_SQLITE
-            .contains("CAST(COALESCE(m.rank_score, '0') AS REAL) DESC"));
+        assert_latest_first_page_order(LIST_MODELS_BASE_WHERE_POSTGRES);
+        assert_latest_first_page_order(LIST_MODELS_ORDER_PAGE_SQLITE);
+    }
+
+    #[test]
+    fn default_model_page_order_is_created_at_desc_then_id_desc() {
+        for sql in [
+            LIST_MODELS_BASE_WHERE_POSTGRES,
+            LIST_MODELS_ORDER_PAGE_SQLITE,
+        ] {
+            let order_at = sql.find("ORDER BY").expect("ORDER BY clause");
+            let clause = &sql[order_at..];
+            let created_at_at = clause
+                .find("m.created_at DESC")
+                .expect("created_at DESC must lead the default order");
+            let id_at = clause
+                .find("m.id DESC")
+                .expect("id DESC must be the stable tie-breaker");
+            assert!(
+                created_at_at < id_at,
+                "created_at must sort before id: {clause}"
+            );
+            assert!(
+                !clause.contains("rank_score")
+                    && !clause.contains("display_name")
+                    && !clause.contains("tenant_id"),
+                "the admin default must not rank by score, name, or tenant: {clause}"
+            );
+            let limit_at = clause.find("LIMIT").expect("LIMIT follows ORDER BY");
+            assert!(id_at < limit_at, "ORDER BY must precede LIMIT: {clause}");
+        }
+    }
+
+    fn assert_latest_first_page_order(sql: &str) {
+        let order_at = sql.find("ORDER BY").expect("ORDER BY clause");
+        let clause = &sql[order_at..];
+        assert!(
+            clause.contains("m.created_at DESC") && clause.contains("m.id DESC"),
+            "expected created_at DESC, id DESC default order: {clause}"
+        );
+        assert!(
+            !clause.contains("rank_score")
+                && !clause.contains("display_name")
+                && !clause.contains("tenant_id"),
+            "old rank/name/tenant ordering must be gone: {clause}"
+        );
     }
 }

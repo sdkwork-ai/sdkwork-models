@@ -3,7 +3,7 @@
   "name": "@sdkwork/models-catalog",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "stop": "pnpm exec sdkwork-app stop",
     "dev": "pnpm dev:standalone",
@@ -88,23 +88,6 @@
   "dependencies": {
     "@sdkwork/utils": "workspace:*",
     "@sdkwork/app-topology": "workspace:*"
-  },
-  "pnpm": {
-    "peerDependencyRules": {
-      "ignoreMissing": [
-        "@sdkwork/cloudroutes-pc-commons",
-        "@sdkwork/cloudrouter-pc-commons",
-        "lucide-react",
-        "react",
-        "react-dom",
-        "react-i18next"
-      ]
-    },
-    "overrides": {
-      "@sdkwork/sdk-common": "workspace:*",
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   },
   "exports": {
     ".": {

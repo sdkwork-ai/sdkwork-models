@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.organization-global-fallback",
+  "authority": {
+    "spec": "../../sdkwork-specs/API_SPEC.md",
+    "section": "10.4.2"
+  },
+  "declarations": [
+    {
+      "domain": "model-pricing",
+      "readOnly": true,
+      "operations": [
+        "models.list",
+        "models.create",
+        "models.update",
+        "models.sync",
+        "modelVendors.list",
+        "modelVendors.create",
+        "modelAccessChannels.list",
+        "modelAccessChannelPresets.list",
+        "modelAccessChannels.upsert"
+      ],
+      "resources": [
+        "ai_model",
+        "ai_model_vendor",
+        "ai_model_rank_snapshot"
+      ],
+      "sources": [
+        "crates/sdkwork-models-catalog-repository-sqlx/src/admin_models_list.rs",
+        "crates/sdkwork-models-catalog-repository-sqlx/src/postgres/model_catalog_admin_store.rs"
+      ],
+      "fallbackRule": "Read-only platform model, vendor, and rank-snapshot catalog fallback. The model catalog list reads intentionally combine the declared catalog tiers: the caller's organization rows, the tenant-global organization_id = 0 catalog row of the verified tenant, and the platform-global tenant_id = 0 / organization_id = 0 catalog tier; a tenant-owned model row shadows a same-named platform-global row through the NOT EXISTS tenant_model predicate so the catalog page returns one model definition. A single-vendor lookup prefers the caller's own tenant_id + organization_id row, then the matching id, then the lowest id, and returns one tier. The commercial-default rank snapshot is resolved to exactly one highest-specificity snapshot tier: the caller's tenant_id + organization_id snapshot first, then the tenant-global organization_id = 0 snapshot of the verified tenant, then the platform-global tenant_id = 0 / organization_id = 0 snapshot. tenant_id remains bound to the verified tenant for tenant-owned rows. This covers the model/vendor catalog data required to price a request only; organization credentials, account groups, upstream accounts, routing resources, quotas, usage, and billing facts never use this fallback."
+    },
+    {
+      "domain": "base-data",
+      "readOnly": true,
+      "operations": [
+        "frontendConfig.retrieve"
+      ],
+      "resources": [
+        "ai_model"
+      ],
+      "sources": [
+        "crates/sdkwork-models-catalog-repository-sqlx/src/postgres/frontend_config_store.rs"
+      ],
+      "fallbackRule": "Read-only frontend model catalog visibility and freshness fallback. The caller's organization catalog row is the primary tier, the tenant-global organization_id = 0 catalog row of the verified tenant is the next tier, and the platform-global tenant_id = 0 / organization_id = 0 catalog tier is the final declared tier consulted only to decide whether a catalog-backed frontend channel model is present and whether the catalog changed. tenant_id remains bound to the verified tenant for tenant-owned rows. The frontend channel, channel-model, field, and revision rows themselves bind the resolved tenant and organization exactly. This is reference data only; organization credentials, account groups, routing resources, quotas, usage, and billing facts never use this fallback."
+    }
+  ]
+}

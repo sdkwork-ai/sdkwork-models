@@ -25,6 +25,19 @@ use crate::runtime_id::next_cloud_runtime_id;
 const AI_RESOURCE_TARGET_TYPE: i32 = 91;
 const MAX_RESOURCE_GROUP_MEMBERS: i64 = 512;
 
+/// AI resource lists keep their configured `sort_order`; rows without one
+/// fall back to newest-first with the id as the stable tie-breaker.
+const AI_RESOURCES_LIST_ORDER_BY: &str =
+    "ORDER BY sort_order ASC NULLS LAST, created_at DESC, id DESC";
+const AI_RESOURCE_GROUPS_LIST_ORDER_BY: &str =
+    "ORDER BY g.sort_order ASC NULLS LAST, g.created_at DESC, g.id DESC";
+const AI_RESOURCE_GROUP_DYNAMIC_RESOURCES_ORDER_BY: &str =
+    "ORDER BY r.sort_order ASC NULLS LAST, r.created_at DESC, r.id DESC";
+const AI_RESOURCE_GROUP_MEMBERS_ORDER_BY: &str =
+    "ORDER BY COALESCE(item.sort_order, r.sort_order) ASC NULLS LAST, r.created_at DESC, r.id DESC";
+const AI_RESOURCE_MEMBERS_ORDER_BY: &str =
+    "ORDER BY resource_group_code ASC, sort_order ASC NULLS LAST, created_at DESC, id DESC";
+
 struct ResolvedAiResourceGroupMember {
     item_type: &'static str,
     resource_id: Option<i64>,
@@ -485,7 +498,7 @@ async fn list_ai_resources(
     .fetch_one(pool)
     .await
     .map_err(|error| store_error("failed to count AI resources", error))?;
-    let rows = sqlx::query(
+    let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
             ai_resource.id,
@@ -635,10 +648,10 @@ async fn list_ai_resources(
                   )
               )
           )
-        ORDER BY COALESCE(sort_order, 100000) ASC, id ASC
+        {AI_RESOURCES_LIST_ORDER_BY}
         LIMIT $10 OFFSET $11
         "#,
-    )
+    )))
     .bind(query.subject.tenant_id)
     .bind(query.subject.organization_id)
     .bind(search.as_deref())
@@ -716,7 +729,7 @@ async fn list_ai_resource_groups(
     .await
     .map_err(|error| store_error("failed to count AI resource groups", error))?;
 
-    let rows = sqlx::query(
+    let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
             g.id,
@@ -809,12 +822,10 @@ async fn list_ai_resource_groups(
               OR g.group_name ILIKE $3
               OR COALESCE(g.description, '') ILIKE $3
           )
-        ORDER BY CASE WHEN g.tenant_id = $1 AND g.organization_id = $2 THEN 0 ELSE 1 END,
-                 COALESCE(g.sort_order, 100000) ASC,
-                 g.id ASC
+        {AI_RESOURCE_GROUPS_LIST_ORDER_BY}
         LIMIT $4 OFFSET $5
         "#,
-    )
+    )))
     .bind(query.subject.tenant_id)
     .bind(query.subject.organization_id)
     .bind(search.as_deref())
@@ -902,7 +913,7 @@ async fn list_ai_resource_group_resources(
         .fetch_one(pool)
         .await
         .map_err(|error| store_error("failed to count AI resource group resources", error))?;
-        let rows = sqlx::query(
+        let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
             r#"
             SELECT
                 r.id,
@@ -950,10 +961,10 @@ async fn list_ai_resource_group_resources(
                   OR COALESCE(r.model, '') ILIKE $3
                   OR COALESCE(r.provider_native_model, '') ILIKE $3
               )
-            ORDER BY COALESCE(r.sort_order, 100000) ASC, r.id ASC
+            {AI_RESOURCE_GROUP_DYNAMIC_RESOURCES_ORDER_BY}
             LIMIT $4 OFFSET $5
             "#,
-        )
+        )))
         .bind(group.tenant_id)
         .bind(group.organization_id)
         .bind(search.as_deref())
@@ -1015,7 +1026,7 @@ async fn list_ai_resource_group_resources(
         .fetch_one(pool)
         .await
         .map_err(|error| store_error("failed to count AI resource group resources", error))?;
-        let rows = sqlx::query(
+        let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
             r#"
             SELECT
                 r.id,
@@ -1070,10 +1081,10 @@ async fn list_ai_resource_group_resources(
                   OR COALESCE(r.model, '') ILIKE $4
                   OR COALESCE(r.provider_native_model, '') ILIKE $4
               )
-            ORDER BY COALESCE(item.sort_order, r.sort_order, 100000) ASC, item.id ASC
+            {AI_RESOURCE_GROUP_MEMBERS_ORDER_BY}
             LIMIT $5 OFFSET $6
             "#,
-        )
+        )))
         .bind(group.tenant_id)
         .bind(group.organization_id)
         .bind(group.id)
@@ -3095,7 +3106,7 @@ async fn load_members(
     if parent_resource_codes.is_empty() {
         return Ok(HashMap::new());
     }
-    let rows = sqlx::query(
+    let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
             resource_group_code AS parent_resource_code,
@@ -3109,9 +3120,9 @@ async fn load_members(
           AND resource_group_code::text = ANY($3::text[])
           AND deleted_at IS NULL
           AND status = 1
-        ORDER BY resource_group_code ASC, COALESCE(sort_order, 100000) ASC, id ASC
+        {AI_RESOURCE_MEMBERS_ORDER_BY}
         "#,
-    )
+    )))
     .bind(tenant_id)
     .bind(organization_id)
     .bind(parent_resource_codes)
@@ -3131,7 +3142,7 @@ async fn load_members_tx(
     if parent_resource_codes.is_empty() {
         return Ok(HashMap::new());
     }
-    let rows = sqlx::query(
+    let rows = sqlx::query(sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
             resource_group_code AS parent_resource_code,
@@ -3145,9 +3156,9 @@ async fn load_members_tx(
           AND resource_group_code::text = ANY($3::text[])
           AND deleted_at IS NULL
           AND status = 1
-        ORDER BY resource_group_code ASC, COALESCE(sort_order, 100000) ASC, id ASC
+        {AI_RESOURCE_MEMBERS_ORDER_BY}
         "#,
-    )
+    )))
     .bind(tenant_id)
     .bind(organization_id)
     .bind(parent_resource_codes)
@@ -3568,6 +3579,8 @@ fn store_error(context: &str, error: sqlx::Error) -> DomainError {
 
 #[cfg(test)]
 mod tests {
+    use super::*;
+
     #[test]
     fn resource_lists_bound_rows_and_member_hydration_in_postgresql() {
         let source = include_str!("admin_ai_resource_store.rs")
@@ -3622,5 +3635,78 @@ mod tests {
         assert!(delete.contains("insert_audit_log("));
         assert!(delete.contains("record_postgres_ai_routing_config_change("));
         assert!(delete.contains("Ok(true)"));
+    }
+
+    #[test]
+    fn admin_resource_lists_default_to_latest_first_after_explicit_sort_order() {
+        assert_eq!(
+            AI_RESOURCES_LIST_ORDER_BY,
+            "ORDER BY sort_order ASC NULLS LAST, created_at DESC, id DESC"
+        );
+        assert_eq!(
+            AI_RESOURCE_GROUPS_LIST_ORDER_BY,
+            "ORDER BY g.sort_order ASC NULLS LAST, g.created_at DESC, g.id DESC"
+        );
+        assert_eq!(
+            AI_RESOURCE_GROUP_DYNAMIC_RESOURCES_ORDER_BY,
+            "ORDER BY r.sort_order ASC NULLS LAST, r.created_at DESC, r.id DESC"
+        );
+        assert_eq!(
+            AI_RESOURCE_GROUP_MEMBERS_ORDER_BY,
+            "ORDER BY COALESCE(item.sort_order, r.sort_order) ASC NULLS LAST, r.created_at DESC, r.id DESC"
+        );
+        assert_eq!(
+            AI_RESOURCE_MEMBERS_ORDER_BY,
+            "ORDER BY resource_group_code ASC, sort_order ASC NULLS LAST, created_at DESC, id DESC"
+        );
+
+        for order in [
+            AI_RESOURCES_LIST_ORDER_BY,
+            AI_RESOURCE_GROUPS_LIST_ORDER_BY,
+            AI_RESOURCE_GROUP_DYNAMIC_RESOURCES_ORDER_BY,
+            AI_RESOURCE_GROUP_MEMBERS_ORDER_BY,
+            AI_RESOURCE_MEMBERS_ORDER_BY,
+        ] {
+            let sort_at = order
+                .find("sort_order")
+                .unwrap_or_else(|| panic!("explicit sort order missing: {order}"));
+            let nulls_last_at = order
+                .find("ASC NULLS LAST")
+                .unwrap_or_else(|| panic!("nullable explicit sort order missing: {order}"));
+            let created_at_at = order
+                .find("created_at DESC")
+                .unwrap_or_else(|| panic!("created_at fallback missing: {order}"));
+            let id_at = order
+                .find("id DESC")
+                .unwrap_or_else(|| panic!("id tie-breaker missing: {order}"));
+            assert!(
+                sort_at < nulls_last_at && nulls_last_at < created_at_at && created_at_at < id_at,
+                "explicit sort, created_at, id order is required: {order}"
+            );
+            assert!(!order.contains("display_name"), "{order}");
+            assert!(!order.contains("100000"), "{order}");
+            assert!(!order.contains("tenant_id"), "{order}");
+        }
+
+        let source = include_str!("admin_ai_resource_store.rs")
+            .split("#[cfg(test)]")
+            .next()
+            .expect("production source before test module");
+        for marker in [
+            "{AI_RESOURCES_LIST_ORDER_BY}",
+            "{AI_RESOURCE_GROUPS_LIST_ORDER_BY}",
+            "{AI_RESOURCE_GROUP_DYNAMIC_RESOURCES_ORDER_BY}",
+            "{AI_RESOURCE_GROUP_MEMBERS_ORDER_BY}",
+            "{AI_RESOURCE_MEMBERS_ORDER_BY}",
+        ] {
+            assert!(source.contains(marker), "list SQL must use {marker}");
+        }
+        assert!(!source.contains("ORDER BY COALESCE(sort_order, 100000) ASC"));
+        assert!(!source.contains("ORDER BY COALESCE(r.sort_order, 100000) ASC"));
+        assert!(!source.contains("ORDER BY COALESCE(item.sort_order, r.sort_order, 100000)"));
+        assert!(!source.contains("ORDER BY resource_group_code ASC, COALESCE(sort_order, 100000)"));
+        assert!(!source.contains(
+            "ORDER BY CASE WHEN g.tenant_id = $1 AND g.organization_id = $2 THEN 0 ELSE 1 END"
+        ));
     }
 }

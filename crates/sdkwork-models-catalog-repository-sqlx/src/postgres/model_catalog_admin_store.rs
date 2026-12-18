@@ -4,8 +4,8 @@ use sqlx::{PgPool, Postgres, Row, Transaction};
 
 use crate::admin_models_list::{
     capability_codes_from_model_types, normalized_modalities, normalized_release_stages,
-    normalized_search_pattern, normalized_type_label, normalized_vendor_codes,
-    optional_non_empty, LIST_MODELS_BASE_WHERE_POSTGRES, LIST_MODELS_COUNT_WHERE_POSTGRES,
+    normalized_search_pattern, normalized_type_label, normalized_vendor_codes, optional_non_empty,
+    LIST_MODELS_BASE_WHERE_POSTGRES, LIST_MODELS_COUNT_WHERE_POSTGRES,
 };
 use crate::model_catalog_import::{
     catalog_preview_admin_items, catalog_scope_counts, catalog_scope_source_hash,
@@ -19,13 +19,13 @@ use sdkwork_models_contract_service::{
     read_label_for_capability, AdminAiModelItem, AdminAiModelListPage,
     AdminAiModelRegionPriceCommand, AdminModelCatalogSyncItem, AdminModelCommandFuture,
     AdminModelMappingListPage, AdminModelMappingRuleBindingDraft, AdminModelMappingRuleBindingItem,
-    AdminModelMappingRuleItem, AdminModelMappingRuleItemDraft,
-    AdminModelMappingRuleMappingItem, AdminModelSubject, AdminModelType, AdminModelVendorItem,
-    CreateAdminAiModelCommand, CreateAdminModelMappingCommand, CreateAdminModelVendorCommand,
-    DeleteAdminAiModelCommand, DeleteAdminModelMappingCommand, ListAdminAiModelsQuery,
-    ListAdminModelMappingsQuery, ListAdminModelVendorsQuery, ModelCatalogAdminStore,
-    ResolveAdminModelMappingQuery, ResolveAdminModelMappingResult, SyncAdminModelCatalogCommand,
-    UpdateAdminAiModelCommand, UpdateAdminModelMappingCommand,
+    AdminModelMappingRuleItem, AdminModelMappingRuleItemDraft, AdminModelMappingRuleMappingItem,
+    AdminModelSubject, AdminModelType, AdminModelVendorItem, CreateAdminAiModelCommand,
+    CreateAdminModelMappingCommand, CreateAdminModelVendorCommand, DeleteAdminAiModelCommand,
+    DeleteAdminModelMappingCommand, ListAdminAiModelsQuery, ListAdminModelMappingsQuery,
+    ListAdminModelVendorsQuery, ModelCatalogAdminStore, ResolveAdminModelMappingQuery,
+    ResolveAdminModelMappingResult, SyncAdminModelCatalogCommand, UpdateAdminAiModelCommand,
+    UpdateAdminModelMappingCommand,
 };
 use sdkwork_models_contract_service::{DomainError, DomainResult};
 
@@ -38,6 +38,51 @@ const INPUT_BILLING_METER_FILTER_SQL: &str = "('llm_input_token', 'embedding_inp
 const OUTPUT_BILLING_METER_FILTER_SQL: &str = "('llm_output_token', 'image_output_token', 'image_result', 'image_megapixel', 'audio_output_second', 'music_output_second', 'sfx_result', 'video_output_second', 'video_result', 'api_result')";
 const CACHE_READ_BILLING_METER_FILTER_SQL: &str = "('llm_cache_read_token')";
 const CACHE_WRITE_BILLING_METER_FILTER_SQL: &str = "('llm_cache_write_token')";
+
+/// Default order for the admin model vendor lists. A configured `sort_order`
+/// stays authoritative; rows without one fall back to newest-first with the
+/// primary key as the stable tie-breaker.
+const MODEL_VENDOR_LIST_ORDER_BY: &str =
+    "ORDER BY sort_order ASC NULLS LAST, created_at DESC, id DESC";
+
+/// Default order for the internal unbounded admin model list (catalog sync).
+const MODEL_CATALOG_ADMIN_LIST_ORDER_BY: &str = "ORDER BY m.created_at DESC, m.id DESC";
+
+/// Model mapping rules keep their binding-type priority; within one priority
+/// class the newest created rule sorts first with the id as stable tie-breaker.
+const MODEL_MAPPING_LIST_ORDER_BY: &str = r#"
+        ORDER BY
+          CASE COALESCE((
+              SELECT b.binding_type
+              FROM ai_model_mapping_rule_binding b
+              WHERE b.rule_id = r.id
+                AND b.tenant_id = r.tenant_id
+                AND b.organization_id = r.organization_id
+                AND b.deleted_at IS NULL
+                AND b.status = 1
+                AND b.enabled = TRUE
+              ORDER BY CASE b.binding_type
+                  WHEN 'upstream_account' THEN 0
+                  WHEN 'upstream_account_group' THEN 1
+                  WHEN 'supplier_endpoint' THEN 2
+                  WHEN 'upstream_supplier' THEN 3
+                  WHEN 'vendor' THEN 4
+                  WHEN 'global' THEN 5
+                  ELSE 6
+              END, b.sort_order ASC, b.id ASC
+              LIMIT 1
+          ), 'global')
+              WHEN 'upstream_account' THEN 0
+              WHEN 'upstream_account_group' THEN 1
+              WHEN 'supplier_endpoint' THEN 2
+              WHEN 'upstream_supplier' THEN 3
+              WHEN 'vendor' THEN 4
+              WHEN 'global' THEN 5
+              ELSE 6
+          END,
+          r.created_at DESC,
+          r.id DESC
+        "#;
 
 #[derive(Debug, Clone)]
 pub struct PostgresModelCatalogAdminStore {
@@ -692,20 +737,14 @@ async fn list_vendors(
     pool: &PgPool,
     query: ListAdminModelVendorsQuery,
 ) -> DomainResult<Vec<AdminModelVendorItem>> {
-    let rows = sqlx::query(vendor_select_sql(
+    let rows = sqlx::query(vendor_select_sql(&format!(
         r#"
         WHERE (tenant_id = 0 OR tenant_id = $1)
           AND (organization_id = 0 OR organization_id = $2)
           AND deleted_at IS NULL
-        ORDER BY
-          CASE WHEN tenant_id = $3 AND organization_id = $4 THEN 0 ELSE 1 END,
-          COALESCE(sort_order, 1000000) ASC,
-          display_name ASC NULLS LAST,
-          id ASC
+        {MODEL_VENDOR_LIST_ORDER_BY}
         "#,
-    ))
-    .bind(query.subject.tenant_id)
-    .bind(query.subject.organization_id)
+    )))
     .bind(query.subject.tenant_id)
     .bind(query.subject.organization_id)
     .fetch_all(pool)
@@ -715,12 +754,8 @@ async fn list_vendors(
         .into_iter()
         .map(vendor_from_row)
         .collect::<DomainResult<Vec<_>>>()?;
-    let counts = vendor_model_counts(
-        pool,
-        query.subject.tenant_id,
-        query.subject.organization_id,
-    )
-    .await?;
+    let counts =
+        vendor_model_counts(pool, query.subject.tenant_id, query.subject.organization_id).await?;
     attach_vendor_model_counts(&mut vendors, &counts);
     Ok(vendors)
 }
@@ -768,8 +803,6 @@ async fn list_models(
         query.subject.organization_id,
     );
     let list_query = sqlx::query(list_sql)
-        .bind(query.subject.tenant_id)
-        .bind(query.subject.organization_id)
         .bind(query.subject.tenant_id)
         .bind(query.subject.organization_id)
         .bind(query.subject.tenant_id)
@@ -910,7 +943,7 @@ async fn list_model_mappings(
     .await
     .map_err(|error| store_error("failed to count model mappings", error))?;
     let total_count: i64 = count_row.try_get("total_count").map_err(row_error)?;
-    let rows = sqlx::query(mapping_select_sql(
+    let rows = sqlx::query(mapping_select_sql(&format!(
         r#"
         WHERE r.tenant_id = $1
           AND r.organization_id = $2
@@ -992,41 +1025,11 @@ async fn list_model_mappings(
                     AND (COALESCE(b.binding_code, '') ILIKE '%' || $7 || '%' OR COALESCE(b.binding_name_snapshot, '') ILIKE '%' || $7 || '%')
               )
           )
-        ORDER BY
-          CASE COALESCE((
-              SELECT b.binding_type
-              FROM ai_model_mapping_rule_binding b
-              WHERE b.rule_id = r.id
-                AND b.tenant_id = r.tenant_id
-                AND b.organization_id = r.organization_id
-                AND b.deleted_at IS NULL
-                AND b.status = 1
-                AND b.enabled = TRUE
-              ORDER BY CASE b.binding_type
-                  WHEN 'upstream_account' THEN 0
-                  WHEN 'upstream_account_group' THEN 1
-                  WHEN 'supplier_endpoint' THEN 2
-                  WHEN 'upstream_supplier' THEN 3
-                  WHEN 'vendor' THEN 4
-                  WHEN 'global' THEN 5
-                  ELSE 6
-              END, b.sort_order ASC, b.id ASC
-              LIMIT 1
-          ), 'global')
-              WHEN 'upstream_account' THEN 0
-              WHEN 'upstream_account_group' THEN 1
-              WHEN 'supplier_endpoint' THEN 2
-              WHEN 'upstream_supplier' THEN 3
-              WHEN 'vendor' THEN 4
-              WHEN 'global' THEN 5
-              ELSE 6
-          END,
-          r.updated_at DESC,
-          r.id DESC
+        {MODEL_MAPPING_LIST_ORDER_BY}
         LIMIT $8
         OFFSET $9
         "#,
-    ))
+    )))
     .bind(query.subject.tenant_id)
     .bind(query.subject.organization_id)
     .bind(binding_type)
@@ -1052,20 +1055,14 @@ async fn list_vendors_tx(
     tenant_id: i64,
     organization_id: i64,
 ) -> DomainResult<Vec<AdminModelVendorItem>> {
-    let rows = sqlx::query(vendor_select_sql(
+    let rows = sqlx::query(vendor_select_sql(&format!(
         r#"
         WHERE (tenant_id = 0 OR tenant_id = $1)
           AND (organization_id = 0 OR organization_id = $2)
           AND deleted_at IS NULL
-        ORDER BY
-          CASE WHEN tenant_id = $3 AND organization_id = $4 THEN 0 ELSE 1 END,
-          COALESCE(sort_order, 1000000) ASC,
-          display_name ASC NULLS LAST,
-          id ASC
+        {MODEL_VENDOR_LIST_ORDER_BY}
         "#,
-    ))
-    .bind(tenant_id)
-    .bind(organization_id)
+    )))
     .bind(tenant_id)
     .bind(organization_id)
     .fetch_all(&mut **tx)
@@ -1086,7 +1083,8 @@ async fn list_models_tx(
     organization_id: i64,
 ) -> DomainResult<Vec<AdminAiModelItem>> {
     let rows = sqlx::query(model_select_sql(
-        r#"
+        &format!(
+            r#"
         WHERE (m.tenant_id = 0 OR m.tenant_id = $1)
           AND (m.organization_id = 0 OR m.organization_id = $2)
           AND m.deleted_at IS NULL
@@ -1099,17 +1097,12 @@ async fn list_models_tx(
                 AND tenant_model.id <> m.id
                 AND tenant_model.deleted_at IS NULL
           )
-        ORDER BY
-          COALESCE(m.rank_score, 0) DESC,
-          CASE WHEN m.tenant_id = $5 AND m.organization_id = $6 THEN 0 ELSE 1 END,
-          m.display_name ASC NULLS LAST,
-          m.id ASC
+        {MODEL_CATALOG_ADMIN_LIST_ORDER_BY}
         "#,
+        ),
         tenant_id,
         organization_id,
     ))
-    .bind(tenant_id)
-    .bind(organization_id)
     .bind(tenant_id)
     .bind(organization_id)
     .bind(tenant_id)
@@ -2325,23 +2318,30 @@ fn default_currency_for_region(region_code: &str) -> &'static str {
     }
 }
 
+/// Write-target lookup predicate for the admin model update/delete paths.
+///
+/// This is not a catalog read: the target row must be owned by the resolved
+/// tenant and organization exactly, so the declared tenant-global catalog read
+/// fallback can never authorize an update or delete of a tenant-global
+/// `organization_id = 0` row.
+const ADMIN_MODEL_WRITE_TARGET_WHERE: &str = r#"
+        WHERE m.tenant_id = $1
+          AND m.organization_id = $2
+          AND m.deleted_at IS NULL
+          AND (($3::bigint IS NOT NULL AND m.id = $4) OR m.uuid = $5)
+        ORDER BY
+          CASE WHEN m.id = $6 THEN 0 ELSE 1 END,
+          m.id ASC
+        LIMIT 1
+        "#;
+
 async fn find_model_for_delete(
     tx: &mut Transaction<'_, Postgres>,
     command: &DeleteAdminAiModelCommand,
 ) -> DomainResult<AdminAiModelItem> {
     let numeric_id = command.model_id.trim().parse::<i64>().ok();
     let row = sqlx::query(model_select_sql(
-        r#"
-        WHERE (m.tenant_id = 0 OR m.tenant_id = $1)
-          AND (m.organization_id = 0 OR m.organization_id = $2)
-          AND m.deleted_at IS NULL
-          AND (($3::bigint IS NOT NULL AND m.id = $4) OR m.uuid = $5)
-        ORDER BY
-          CASE WHEN m.tenant_id = $6 AND m.organization_id = $7 THEN 0 ELSE 1 END,
-          CASE WHEN m.id = $8 THEN 0 ELSE 1 END,
-          m.id ASC
-        LIMIT 1
-        "#,
+        ADMIN_MODEL_WRITE_TARGET_WHERE,
         command.subject.tenant_id,
         command.subject.organization_id,
     ))
@@ -2350,8 +2350,6 @@ async fn find_model_for_delete(
     .bind(numeric_id)
     .bind(numeric_id.unwrap_or(0))
     .bind(&command.model_id)
-    .bind(command.subject.tenant_id)
-    .bind(command.subject.organization_id)
     .bind(numeric_id.unwrap_or(0))
     .fetch_optional(&mut **tx)
     .await
@@ -2367,17 +2365,7 @@ async fn find_model_for_update(
 ) -> DomainResult<AdminAiModelItem> {
     let numeric_id = command.model_id.trim().parse::<i64>().ok();
     let row = sqlx::query(model_select_sql(
-        r#"
-        WHERE (m.tenant_id = 0 OR m.tenant_id = $1)
-          AND (m.organization_id = 0 OR m.organization_id = $2)
-          AND m.deleted_at IS NULL
-          AND (($3::bigint IS NOT NULL AND m.id = $4) OR m.uuid = $5)
-        ORDER BY
-          CASE WHEN m.tenant_id = $6 AND m.organization_id = $7 THEN 0 ELSE 1 END,
-          CASE WHEN m.id = $8 THEN 0 ELSE 1 END,
-          m.id ASC
-        LIMIT 1
-        "#,
+        ADMIN_MODEL_WRITE_TARGET_WHERE,
         command.subject.tenant_id,
         command.subject.organization_id,
     ))
@@ -2386,8 +2374,6 @@ async fn find_model_for_update(
     .bind(numeric_id)
     .bind(numeric_id.unwrap_or(0))
     .bind(&command.model_id)
-    .bind(command.subject.tenant_id)
-    .bind(command.subject.organization_id)
     .bind(numeric_id.unwrap_or(0))
     .fetch_optional(&mut **tx)
     .await
@@ -3296,7 +3282,7 @@ async fn insert_audit_log(
     Ok(())
 }
 
-fn vendor_select_sql(predicate: &'static str) -> sqlx::AssertSqlSafe<String> {
+fn vendor_select_sql(predicate: &str) -> sqlx::AssertSqlSafe<String> {
     sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
@@ -3424,7 +3410,7 @@ fn model_select_sql(
     ))
 }
 
-fn mapping_select_sql(predicate: &'static str) -> sqlx::AssertSqlSafe<String> {
+fn mapping_select_sql(predicate: &str) -> sqlx::AssertSqlSafe<String> {
     sqlx::AssertSqlSafe(format!(
         r#"
         SELECT
@@ -3620,7 +3606,9 @@ fn mapping_binding_select_sql() -> &'static str {
       AND rule_id = $3
       AND deleted_at IS NULL
       AND status = 1
-    ORDER BY sort_order ASC, id ASC
+    ORDER BY ai_model_mapping_rule_binding.sort_order ASC NULLS LAST,
+             ai_model_mapping_rule_binding.created_at DESC,
+             ai_model_mapping_rule_binding.id DESC
     "#
 }
 
@@ -3646,7 +3634,9 @@ fn mapping_item_select_sql() -> &'static str {
       AND rule_id = $3
       AND deleted_at IS NULL
       AND status = 1
-    ORDER BY sort_order ASC, id ASC
+    ORDER BY ai_model_mapping_rule_item.sort_order ASC NULLS LAST,
+             ai_model_mapping_rule_item.created_at DESC,
+             ai_model_mapping_rule_item.id DESC
     "#
 }
 
@@ -3705,7 +3695,9 @@ async fn vendor_model_counts_tx(
     vendor_model_count_rows(rows)
 }
 
-fn vendor_model_count_rows(rows: Vec<sqlx::postgres::PgRow>) -> DomainResult<BTreeMap<String, i32>> {
+fn vendor_model_count_rows(
+    rows: Vec<sqlx::postgres::PgRow>,
+) -> DomainResult<BTreeMap<String, i32>> {
     let mut counts = BTreeMap::new();
     for row in rows {
         let vendor_code: String = row.try_get("vendor_code").map_err(row_error)?;
@@ -4318,5 +4310,67 @@ mod tests {
         assert!(invalid
             .to_string()
             .contains("invalid model modalities json from database row"));
+    }
+
+    #[test]
+    fn admin_model_vendor_list_keeps_sort_order_and_falls_back_to_newest() {
+        assert_eq!(
+            MODEL_VENDOR_LIST_ORDER_BY,
+            "ORDER BY sort_order ASC NULLS LAST, created_at DESC, id DESC"
+        );
+        assert!(!MODEL_VENDOR_LIST_ORDER_BY.contains("display_name"));
+        assert!(!MODEL_VENDOR_LIST_ORDER_BY.contains("tenant_id"));
+        assert!(!MODEL_VENDOR_LIST_ORDER_BY.contains("COALESCE"));
+    }
+
+    #[test]
+    fn admin_model_write_target_lookup_binds_exact_scope_without_fallback() {
+        assert!(ADMIN_MODEL_WRITE_TARGET_WHERE.contains("WHERE m.tenant_id = $1"));
+        assert!(ADMIN_MODEL_WRITE_TARGET_WHERE.contains("AND m.organization_id = $2"));
+        assert!(!ADMIN_MODEL_WRITE_TARGET_WHERE.contains("tenant_id = 0"));
+        assert!(!ADMIN_MODEL_WRITE_TARGET_WHERE.contains("organization_id = 0"));
+    }
+
+    #[test]
+    fn unbounded_admin_model_list_is_newest_first_with_id_tiebreak() {
+        assert_eq!(
+            MODEL_CATALOG_ADMIN_LIST_ORDER_BY,
+            "ORDER BY m.created_at DESC, m.id DESC"
+        );
+        assert!(!MODEL_CATALOG_ADMIN_LIST_ORDER_BY.contains("rank_score"));
+        assert!(!MODEL_CATALOG_ADMIN_LIST_ORDER_BY.contains("display_name"));
+        assert!(!MODEL_CATALOG_ADMIN_LIST_ORDER_BY.contains("tenant_id"));
+    }
+
+    #[test]
+    fn admin_model_mapping_list_keeps_binding_priority_and_uses_created_at() {
+        let created_at_at = MODEL_MAPPING_LIST_ORDER_BY
+            .find("r.created_at DESC")
+            .expect("mapping list must sort by creation time");
+        let id_at = MODEL_MAPPING_LIST_ORDER_BY
+            .find("r.id DESC")
+            .expect("mapping list must keep an id tie-breaker");
+        assert!(created_at_at < id_at);
+        assert!(!MODEL_MAPPING_LIST_ORDER_BY.contains("r.updated_at DESC"));
+        for priority in [
+            "WHEN 'upstream_account' THEN 0",
+            "WHEN 'upstream_account_group' THEN 1",
+            "WHEN 'supplier_endpoint' THEN 2",
+            "WHEN 'upstream_supplier' THEN 3",
+            "WHEN 'vendor' THEN 4",
+            "WHEN 'global' THEN 5",
+        ] {
+            assert!(
+                MODEL_MAPPING_LIST_ORDER_BY.contains(priority),
+                "missing binding priority: {priority}"
+            );
+        }
+        let priority_at = MODEL_MAPPING_LIST_ORDER_BY
+            .find("WHEN 'upstream_account' THEN 0")
+            .expect("binding priority");
+        assert!(
+            priority_at < created_at_at,
+            "binding priority must sort before creation time"
+        );
     }
 }
