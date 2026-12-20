@@ -1011,7 +1011,7 @@
       "rankingSnapshotCount": 1,
       "rankingsPath": "google/global/rankings.json",
       "regionCode": "global",
-      "sha256": "44f21ad726217fc86247469eb6f47d055042759b14d0c32ea5afe5ded63a4065",
+      "sha256": "c28caa7147adc0224cd1bbb3cd2f2318591e49fb7ac3ed62454c19adf6f76b16",
       "vendorCode": "google",
       "videoProfileCount": 15,
       "voiceCount": 30,
@@ -1374,9 +1374,9 @@
       "rankingSnapshotCount": 1,
       "rankingsPath": "minimax/cn/rankings.json",
       "regionCode": "cn",
-      "sha256": "31bea5778834032a7114285b4d89f4ccc4cb5ca39a08eb83599916f0a95fc5b7",
+      "sha256": "f20ff0b473a45fde7914376b9be7fbcf15218f9132d29673fe44089233c5909d",
       "vendorCode": "minimax",
-      "videoProfileCount": 30,
+      "videoProfileCount": 33,
       "voiceCount": 1,
       "voicesPath": "minimax/cn/voices.json"
     },
@@ -1800,7 +1800,7 @@
       "rankingSnapshotCount": 1,
       "rankingsPath": "openai/global/rankings.json",
       "regionCode": "global",
-      "sha256": "64c8d36e40fb50e5b0ad9bd99045e95f8890329750b86760750a882f30db3fed",
+      "sha256": "43380c14f0a6602ed92cb5c417d814ab98705d6b7589cc7a42bb2d6473739a88",
       "vendorCode": "openai",
       "videoProfileCount": 4,
       "voiceCount": 11,
@@ -2883,6 +2883,6 @@
       "voicesPath": "zhipu/cn/voices.json"
     }
   ],
-  "videoProfileCount": 802,
+  "videoProfileCount": 805,
   "voiceCount": 112
 }

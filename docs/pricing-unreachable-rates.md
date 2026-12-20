@@ -82,9 +82,9 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-cache-write | llm_cache_write_token | 1.250000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-haiku-4-5.json | anthropic-claude-haiku-4-5-cache-write-1h | llm_cache_write_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-input | llm_input_token | 0.050000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
-| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-input-over-100k | llm_input_token | 0.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch_prompts_over_100k | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-input-over-100k | llm_input_token | 0.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 100000 |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-output | llm_output_token | 0.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
-| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-output-over-100k | llm_output_token | 1.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch_prompts_over_100k | - |
+| anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-batch-output-over-100k | llm_output_token | 1.250000 | USD | 1000000 | tier_code | dimension_never_populated | batch | 100000 |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-read-over-100k | llm_cache_read_token | 0.050000 | USD | 1000000 | tier_code | dimension_never_populated | prompts_over_100k | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-write | llm_cache_write_token | 0.125000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-haiku-5-5.json | anthropic-claude-haiku-5-5-cache-write-1h | llm_cache_write_token | 0.200000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |

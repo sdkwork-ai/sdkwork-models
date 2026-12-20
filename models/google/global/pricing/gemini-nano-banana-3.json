@@ -102,6 +102,123 @@
       "effectiveTo": null,
       "outputType": "image",
       "evidence": "Official Nano Banana 3 standard token price per 1M tokens; fixed per-image estimates are not additionally materialized."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "7a100d6d96d5557b8a7051a7a86f8a98a2835f144d44ddd48c393ad37a109b57",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.750000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official Google Batch API rate per official pricing page.",
+      "tierCode": "batch"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-output-text-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "d4686754c07f8e524b80bf9bf98d4f65cdf7d5b02d42a5fdf3a210e527f4b15b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "3.750000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "evidence": "Official Google Batch API rate per official pricing page.",
+      "tierCode": "batch"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        },
+        {
+          "dimensionCode": "output_type",
+          "operator": "eq",
+          "value": "image"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-3-output-image-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0cf69cdf5b37e9228d8ceb5fe3f9eb63dac79e6c564870b27018b5f911e29661",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "15.000000",
+      "unitSize": "1000000",
+      "effectiveTo": null,
+      "outputType": "image",
+      "evidence": "Official Google Batch API rate per official pricing page.",
+      "tierCode": "batch"
     }
   ]
 }

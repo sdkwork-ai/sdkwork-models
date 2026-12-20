@@ -173,6 +173,225 @@
       },
       "unitPrice": "0.150000",
       "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-02T00:00:00Z",
+      "effectiveTo": "2026-12-31T23:59:59Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "887559bde72864b500959218e07da136e6f23429ba8a3a884a26130213914310",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.375000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-02T00:00:00Z",
+      "effectiveTo": "2026-12-31T23:59:59Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-output-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1da0326a69e5eca1a62222ce5b7499a4c5fcb7992fd7fcc26cde139e374df0e1",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "1.875000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-02T00:00:00Z",
+      "effectiveTo": "2026-12-31T23:59:59Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-cache-read-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "40459346fbf3283d7bc853a90590a7af7c8789f4dca47fca5b21dbb6b3f666cb",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.037500",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-01T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-input-post_promo-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "d5ab969b6395a979a1d47d8978b5e8d34970c3d7c00c54ec8350122fafe306bc",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.750000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-01T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-output-post_promo-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "0e3bf2d70e3f1f9a737d648a2daf3274c2bb8190e18db3ef1f1390f66715543a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "3.750000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-01T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-3.8-flash-cache-read-post_promo-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "fc2134582d5d345c8943ffc134e6097e72896c34649ea0a3dfd29c8271bd23f9",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.075000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
     }
   ],
   "regionCode": "global",

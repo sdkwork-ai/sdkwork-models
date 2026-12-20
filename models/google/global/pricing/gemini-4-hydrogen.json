@@ -86,6 +86,114 @@
       },
       "unitPrice": "0.075000",
       "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-12T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-4-hydrogen-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "276ced5760dfb27b504309ad217bec7788fe180885242dc8eef87e9ee31ea6bd",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.750000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-12T00:00:00Z",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-4-hydrogen-output-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "3d0c84d3e25cc8d50f82d8d09989d902929e4894d059d62f91ebb44fd3597188",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "3.750000",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-12T00:00:00Z",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-4-hydrogen-cache-read-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "d488e2fdf42e284d560e7facd9f3012395ae538243767cca399226ee168b33fd",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-10T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.037500",
+      "unitSize": "1000000",
+      "tierCode": "batch",
+      "evidence": "Official Google Batch API rate per official pricing page."
     }
   ],
   "regionCode": "global",
