@@ -1,0 +1,75 @@
+{
+  "catalogKey": "zhipu/cogvideox-2",
+  "currency": "CNY",
+  "modelId": "cogvideox-2",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-cogvideox-2-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "edd9ca94472c1a64a76f96e4935629632fdf7bdf8896b1f1d82ea5003421b802",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "0.500000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-cogvideox-2-result-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "9099977ee7bb71a323eff872a3624c045b38b92443096ee5164e246fa87ade08",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.250000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
+}

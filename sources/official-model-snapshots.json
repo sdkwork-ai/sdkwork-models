@@ -24,13 +24,13 @@
           "modelId": "web_tools"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
         "https://api-docs.deepseek.com/zh-cn/updates/"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "f8fa7ee1a2a7fd8e7cebed3688ffdfebe9362ffa06ce0a7dde91b1540efae9c0",
+      "sourceSnapshotHash": "9a47b2164edcda0392897c7bc4e3f5ef219ccf4a854412663a413b9695a34953",
       "vendorCode": "deepseek"
     },
     {
@@ -54,13 +54,13 @@
           "modelId": "web_tools"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://api-docs.deepseek.com/quick_start/pricing",
         "https://api-docs.deepseek.com/updates/"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "5fede6cec019e3729955faf4499dd33ff44842ce0ba0b701ec50261c49b1ecb5",
+      "sourceSnapshotHash": "bba24a0d100326178e80036cee32410b82e6ccd05d4f5404f342f8f43760b48c",
       "vendorCode": "deepseek"
     },
     {
@@ -117,6 +117,9 @@
           "modelId": "MiniMax-M4"
         },
         {
+          "modelId": "MiniMax-M4-Highspeed"
+        },
+        {
           "modelId": "speech-02-hd"
         },
         {
@@ -135,7 +138,7 @@
           "modelId": "speech-2.8-turbo"
         }
       ],
-      "observedAt": "2026-12-10T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://platform.minimaxi.com/docs/guides/models-intro",
         "https://platform.minimaxi.com/docs/guides/music-generation",
@@ -145,7 +148,7 @@
         "https://platform.minimaxi.com/docs/guides/text-generation"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "8f6e5c881be1bc95d7fe3c38418b96b5a347765e65ab9b6ad8fbe5ad3640091a",
+      "sourceSnapshotHash": "806b237d4a29c336af46391c7b2faeff2980a624b247836c70c31b9779dd54aa",
       "vendorCode": "minimax"
     },
     {
@@ -202,6 +205,9 @@
           "modelId": "MiniMax-M4"
         },
         {
+          "modelId": "MiniMax-M4-Highspeed"
+        },
+        {
           "modelId": "speech-02-hd"
         },
         {
@@ -220,7 +226,7 @@
           "modelId": "speech-2.8-turbo"
         }
       ],
-      "observedAt": "2026-12-10T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://platform.minimax.io/docs/api-reference/music-generation",
         "https://platform.minimax.io/docs/guides/image-generation",
@@ -234,7 +240,7 @@
         "https://www.minimax.io/blog/minimax-m3"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "2e7fa78dcaad3bf85b6e6c7106426b5f9878a478e7a4b09a3ebd50d1595facb7",
+      "sourceSnapshotHash": "f7a8dbfffaa4e2e9fe39dae31ecd2c338b79548eeeab7b921ea424fc71822b97",
       "vendorCode": "minimax"
     },
     {
@@ -258,7 +264,7 @@
           "modelId": "kimi-k3.1-pro-highspeed"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://platform.kimi.com/",
         "https://platform.kimi.com/docs/pricing/chat-k25",
@@ -267,7 +273,7 @@
         "https://www.kimi.com/blog/kimi-k3"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "369e0467c0ab6ca91bba0390cdffc433197dfa1a2e76ebd47619038c3dc87cf1",
+      "sourceSnapshotHash": "69583f539dd08d885deb7a3a3a357c502677711d1ec44752b1094d48d3cdfbb9",
       "vendorCode": "moonshot"
     },
     {
@@ -291,7 +297,7 @@
           "modelId": "kimi-k3.1-pro-highspeed"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-21T00:00:00Z",
       "officialUrls": [
         "https://platform.kimi.ai/",
         "https://platform.kimi.ai/docs/pricing/chat-k25",
@@ -300,7 +306,7 @@
         "https://www.kimi.com/blog/kimi-k3"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "40e9af9ab958f04ec1725f086da0babba5a554a0373783ac5fc3a9da1a1cf946",
+      "sourceSnapshotHash": "279d4165da6b5078de092390ec60ae500c45fab7e7af42a2bf60814337faf4af",
       "vendorCode": "moonshot"
     },
     {

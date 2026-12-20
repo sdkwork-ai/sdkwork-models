@@ -1,7 +1,7 @@
 {
   "families": [
     {
-      "defaultModel": "gemini-3.8-flash",
+      "defaultModel": "gemini-helium",
       "displayName": "Gemini",
       "familyCode": "gemini",
       "familyType": "llm",
@@ -31,7 +31,7 @@
       "sortOrder": 30
     },
     {
-      "defaultModel": "gemini-3.1-flash-tts-preview",
+      "defaultModel": "gemini-3.8-flash-tts",
       "displayName": "Gemini TTS",
       "familyCode": "gemini-tts",
       "familyType": "audio",
@@ -39,7 +39,7 @@
       "sortOrder": 35
     },
     {
-      "defaultModel": "lyria-3.5",
+      "defaultModel": "lyria-4",
       "displayName": "Lyria",
       "familyCode": "lyria",
       "familyType": "music",

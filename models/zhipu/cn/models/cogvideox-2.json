@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "zhipu/cogvideox-2",
+  "codingVisible": false,
+  "description": "Zhipu hosted CogVideoX-2 video generation model; 0.5 CNY per generation and 0.25 CNY per generation for Batch API.",
+  "displayName": "CogVideoX-2",
+  "familyCode": "cogvideo",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "cogvideox-2",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "zhipu",
+  "vendorName": "Zhipu AI"
+}

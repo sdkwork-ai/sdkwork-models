@@ -1,0 +1,39 @@
+{
+  "catalogKey": "runway/fish_drama_3",
+  "currency": "USD",
+  "modelId": "fish_drama_3",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "4 credits ($0.04) per 1,000 characters (1 credit per 250), rounded up to a whole credit per request with a 1 credit minimum.",
+      "meterCode": "tts_input_character",
+      "minimumQuantity": "0",
+      "operationCode": "speech.synthesize",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-fish_drama_3-character",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "25f500250df4d4980763831c3263b2e7fb4c218bbede3e6b4538b9cbd1963298",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.040000",
+      "unitSize": "1000"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
+}

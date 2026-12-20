@@ -1,0 +1,42 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-live-1.2",
+  "codingVisible": false,
+  "colorToken": "#6366f1",
+  "description": "Latest GPT-Live full-duplex voice model with live video input. Sessions are billed per second at $0.05 per minute active, $0.07 per minute with video ($0.05 audio + $0.02 video) and $0.02 per minute standby.",
+  "displayName": "GPT-Live 1.2",
+  "familyCode": "gpt-realtime",
+  "inputModalities": [
+    "text",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "gpt-live-1.2",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "chat"
+  ],
+  "vendorCode": "openai",
+  "vendorName": "OpenAI"
+}

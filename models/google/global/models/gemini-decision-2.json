@@ -1,0 +1,43 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "decision"
+  ],
+  "catalogKey": "google/gemini-decision-2",
+  "codingVisible": false,
+  "description": "Latest multimodal decision model for calibrated yes/no, choice and score evaluations across text, images, video, audio and PDFs; zero output tokens, billed on shared input tokens.",
+  "displayName": "Gemini Decision 2",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-decision-2",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "decision",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Calibrated decisions",
+    "Multimodal",
+    "Zero output tokens"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

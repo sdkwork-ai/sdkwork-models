@@ -63,6 +63,14 @@
       "familyType": "embedding",
       "primaryModality": "embedding",
       "sortOrder": 40
+    },
+    {
+      "defaultModel": "viduq1-text",
+      "displayName": "Vidu (hosted)",
+      "familyCode": "vidu-hosted",
+      "familyType": "video",
+      "primaryModality": "video",
+      "sortOrder": 45
     }
   ],
   "regionCode": "cn",

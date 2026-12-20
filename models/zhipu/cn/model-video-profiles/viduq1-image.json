@@ -1,0 +1,36 @@
+{
+  "catalogKey": "zhipu/viduq1-image",
+  "modelId": "viduq1-image",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "zhipu/viduq1-image/i2v_1080p",
+      "displayName": "Image to Video · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "i2v_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "resolution": "1080p"
+      }
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  },
+  "vendorCode": "zhipu"
+}

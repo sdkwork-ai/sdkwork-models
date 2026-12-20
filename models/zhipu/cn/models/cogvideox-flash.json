@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "zhipu/cogvideox-flash",
+  "codingVisible": false,
+  "description": "Zhipu hosted free CogVideoX-Flash video generation model supporting text-to-video and image-to-video.",
+  "displayName": "CogVideoX-Flash",
+  "familyCode": "cogvideo",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "cogvideox-flash",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "zhipu",
+  "vendorName": "Zhipu AI"
+}

@@ -1,0 +1,111 @@
+{
+  "catalogKey": "runway/product_swap",
+  "currency": "USD",
+  "modelId": "product_swap",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_720p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway product swap recipe; 720p 212 credits for 4s plus 36 credits/s, 1080p 228 credits for 4s plus 40 credits/s (4–15s).",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-product_swap-second-res_720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "43191b917db708d373652f5cd7cb1c40d377567045a1a83f07d809bee04a7f35",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "tierCode": "res_720p",
+      "unitPrice": "0.360000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway product swap recipe; 720p 212 credits for 4s plus 36 credits/s, 1080p 228 credits for 4s plus 40 credits/s (4–15s).",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-product_swap-second-res_1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a4ab39e1aa32f0e2533d4adb21abfd64061c085d826ac3b2e97db583256b3a4e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "tierCode": "res_1080p",
+      "unitPrice": "0.400000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "request_accepted",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway product swap recipe; 720p 212 credits for 4s plus 36 credits/s, 1080p 228 credits for 4s plus 40 credits/s (4–15s). Base-fee residual after 4 seconds of per-second billing (2.12 - 4 × 0.36).",
+      "meterCode": "api_request",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-product_swap-request",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.video",
+      "quantityAggregation": "distinct_invocation",
+      "quantityStep": "1",
+      "rateHash": "82743b68de5d70ac7b627de7bb33d66f10d6feca2b475d63482a8e3ed7ad4c55",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.680000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
+}

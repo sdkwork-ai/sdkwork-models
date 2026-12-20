@@ -1,0 +1,55 @@
+{
+  "catalogKey": "google/genie-4",
+  "modelId": "genie-4",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9"
+      ],
+      "catalogKey": "google/genie-4/t2v_range_720p",
+      "displayName": "Text to Interactive World · 4–60s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 60,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "t2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9"
+      ],
+      "catalogKey": "google/genie-4/r2v_range_720p",
+      "displayName": "Reference Image to Interactive World · 4–60s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 60,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "r2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 20,
+      "wireParameters": {
+        "resolution": "720p"
+      }
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "vendorCode": "google"
+}

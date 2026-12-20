@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_responses",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-6.3-astra",
+  "codingVisible": true,
+  "colorToken": "#0f766e",
+  "contextTokens": 1050000,
+  "description": "GPT-6.3 Astra is OpenAI's newest flagship for the hardest reasoning, long-horizon agentic work and coding tasks. 1,050,000 context window; $8 input / $40 output per 1M tokens with $0.40 cached input and $10/$20 cache writes.",
+  "displayName": "GPT-6.3 Astra",
+  "familyCode": "gpt-6",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 1000,
+  "latencyP95Ms": 3500,
+  "lifecycle": "active",
+  "maxInputTokens": 922000,
+  "maxOutputTokens": 128000,
+  "modelId": "gpt-6.3-astra",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "rankScore": "1310.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models"
+  },
+  "strengths": [
+    "Reasoning",
+    "Coding",
+    "Agents",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "openai"
+}

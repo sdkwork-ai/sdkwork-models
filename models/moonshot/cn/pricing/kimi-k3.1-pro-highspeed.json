@@ -161,6 +161,78 @@
       "tierCode": "cache_write_1h",
       "unitPrice": "52.000000",
       "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of the standard rate for kimi-k3.1-pro and kimi-k3.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.cn.official",
+      "priceId": "moonshot-cn-kimi-k3.1-pro-highspeed-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5df05cc422c8b6839f5b6058e22f2cef54d47e9feac950a1c5c078786e9b7f3c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.com/docs/pricing/chat"
+      },
+      "tierCode": "batch",
+      "unitPrice": "15.600000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of the standard rate for kimi-k3.1-pro and kimi-k3.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.cn.official",
+      "priceId": "moonshot-cn-kimi-k3.1-pro-highspeed-output-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.chat",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c4b23e0c84155cbca1f52322bf6d1ce21cecd4f840cfeace0c182da843db8fbe",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.com/docs/pricing/chat"
+      },
+      "tierCode": "batch",
+      "unitPrice": "81.600000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "cn",

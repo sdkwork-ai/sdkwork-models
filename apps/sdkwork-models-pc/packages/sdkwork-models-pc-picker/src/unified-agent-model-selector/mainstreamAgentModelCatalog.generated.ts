@@ -6,6 +6,40 @@ export const SDKWORK_MODELS_CATALOG_GENERATED_AT = "2026-11-26T00:00:00Z";
 
 export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentModelCatalogEntry[] = [
   {
+    "catalogKey": "openai/gpt-6.3-astra",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.3 Astra is OpenAI's newest flagship for the hardest reasoning, long-horizon agentic work and coding tasks. 1,050,000 context window; $8 input / $40 output per 1M tokens with $0.40 cached input and $10/$20 cache writes.",
+    "displayName": "GPT-6.3 Astra",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.3-astra",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 1310,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Reasoning",
+      "Coding",
+      "Agents",
+      "Long context"
+    ],
+    "sortOrder": 0,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
     "catalogKey": "openai/gpt-6.2-astra",
     "catalogVersion": "2026.11.26.3",
     "contextTokens": 1050000,
@@ -30,7 +64,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 0,
+    "sortOrder": 1,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -64,7 +98,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Computer use"
     ],
-    "sortOrder": 1,
+    "sortOrder": 2,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -98,7 +132,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 2,
+    "sortOrder": 3,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -131,7 +165,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Agents"
     ],
-    "sortOrder": 3,
+    "sortOrder": 4,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -164,7 +198,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 4,
+    "sortOrder": 5,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -197,7 +231,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 5,
+    "sortOrder": 6,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -231,7 +265,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Computer use"
     ],
-    "sortOrder": 6,
+    "sortOrder": 7,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -264,7 +298,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Low cost",
       "High volume"
     ],
-    "sortOrder": 7,
+    "sortOrder": 8,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -298,7 +332,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Vision"
     ],
-    "sortOrder": 8,
+    "sortOrder": 9,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -328,8 +362,107 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "searchTerms": [
       "gpt-5"
     ],
-    "sortOrder": 9,
+    "sortOrder": 10,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6-astra-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6 Astra Healthcare is a healthcare-domain configuration of gpt-6-astra listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6 Astra Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6-astra-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 11,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6-luna-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6 Luna Healthcare is a healthcare-domain configuration of gpt-6-luna listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6 Luna Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6-luna-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 12,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6.1-sol-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.1 Sol Healthcare is a healthcare-domain configuration of gpt-6.1-sol listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6.1 Sol Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.1-sol-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 13,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
     ],
@@ -362,8 +495,140 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Writing",
       "Agents"
     ],
-    "sortOrder": 10,
+    "sortOrder": 14,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6.1-terra-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.1 Terra Healthcare is a healthcare-domain configuration of gpt-6.1-terra listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6.1 Terra Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.1-terra-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 15,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6.2-astra-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.2 Astra Healthcare is a healthcare-domain configuration of gpt-6.2-astra listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6.2 Astra Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.2-astra-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 16,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6.2-sol-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.2 Sol Healthcare is a healthcare-domain configuration of gpt-6.2-sol listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6.2 Sol Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.2-sol-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 17,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
+    "catalogKey": "openai/gpt-6.3-astra-healthcare",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.3 Astra Healthcare is a healthcare-domain configuration of gpt-6.3-astra listed in the official Healthcare model configurations pricing group; promotional pricing available at least through December 31, 2026.",
+    "displayName": "GPT-6.3 Astra Healthcare",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.3-astra-healthcare",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Healthcare",
+      "Reasoning",
+      "Long context"
+    ],
+    "sortOrder": 18,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
     ],
@@ -397,7 +662,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 11,
+    "sortOrder": 19,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -432,7 +697,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 12,
+    "sortOrder": 20,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -467,7 +732,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 13,
+    "sortOrder": 21,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -502,7 +767,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 14,
+    "sortOrder": 22,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -536,7 +801,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Tool use"
     ],
-    "sortOrder": 15,
+    "sortOrder": 23,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -571,7 +836,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 16,
+    "sortOrder": 24,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -605,7 +870,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Long context"
     ],
-    "sortOrder": 17,
+    "sortOrder": 25,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -641,7 +906,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Multimodal",
       "Long context"
     ],
-    "sortOrder": 18,
+    "sortOrder": 26,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -677,7 +942,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Multimodal",
       "High throughput"
     ],
-    "sortOrder": 19,
+    "sortOrder": 27,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -713,7 +978,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 20,
+    "sortOrder": 28,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -749,7 +1014,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 21,
+    "sortOrder": 29,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -785,7 +1050,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 22,
+    "sortOrder": 30,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -818,8 +1083,8 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agentic tool calling",
       "Long-trajectory reliability"
     ],
-    "sortOrder": 23,
-    "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "sortOrder": 31,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
     "vendorCode": "xai",
@@ -848,8 +1113,8 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Speed",
       "Vision"
     ],
-    "sortOrder": 24,
-    "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "sortOrder": 32,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
     "vendorCode": "xai",
@@ -881,7 +1146,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Coding"
     ],
-    "sortOrder": 25,
+    "sortOrder": 33,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -919,7 +1184,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Coding"
     ],
-    "sortOrder": 26,
+    "sortOrder": 34,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -954,7 +1219,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 27,
+    "sortOrder": 35,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -992,7 +1257,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Audio understanding",
       "Video understanding"
     ],
-    "sortOrder": 28,
+    "sortOrder": 36,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1028,7 +1293,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Chinese"
     ],
-    "sortOrder": 29,
+    "sortOrder": 37,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1061,7 +1326,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "searchTerms": [
       "qwen"
     ],
-    "sortOrder": 30,
+    "sortOrder": 38,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1095,7 +1360,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Cost efficient"
     ],
-    "sortOrder": 31,
+    "sortOrder": 39,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1110,7 +1375,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "catalogKey": "deepseek/deepseek-flash",
     "catalogVersion": "2026.11.26.3",
     "contextTokens": 1048576,
-    "description": "DeepSeek-V4.1-Flash-1017, the official model name is deepseek-flash. Current Flash tier; legacy ids deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted but their models are retired and now served by this model at Flash pricing. 1M context, 384K max output, Vision, JSON Output, Tool Calls, Responses API and Anthropic API.",
+    "description": "DeepSeek-V4.1-Flash-1214, the official model name is deepseek-flash. Current Flash tier; legacy ids deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted but their models are retired and now served by this model at Flash pricing. 1M context, 384K max output, Vision, JSON Output, Tool Calls, Responses API and Anthropic API.",
     "displayName": "DeepSeek V4.1 Flash",
     "inputModalities": [
       "text",
@@ -1131,8 +1396,8 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision understanding",
       "Coding"
     ],
-    "sortOrder": 32,
-    "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "sortOrder": 40,
+    "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
       "codex",
@@ -1169,7 +1434,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Multilingual"
     ],
-    "sortOrder": 33,
+    "sortOrder": 41,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1203,7 +1468,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Multilingual"
     ],
-    "sortOrder": 34,
+    "sortOrder": 42,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1234,7 +1499,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 35,
+    "sortOrder": 43,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1268,7 +1533,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Chinese"
     ],
-    "sortOrder": 36,
+    "sortOrder": 44,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1299,7 +1564,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 37,
+    "sortOrder": 45,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1330,7 +1595,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 38,
+    "sortOrder": 46,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1361,7 +1626,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 39,
+    "sortOrder": 47,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1395,7 +1660,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Long context"
     ],
-    "sortOrder": 40,
+    "sortOrder": 48,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1428,7 +1693,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Visual understanding"
     ],
-    "sortOrder": 41,
+    "sortOrder": 49,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1460,7 +1725,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Visual understanding",
       "Agents"
     ],
-    "sortOrder": 42,
+    "sortOrder": 50,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1490,7 +1755,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Knowledge",
       "Search"
     ],
-    "sortOrder": 43,
+    "sortOrder": 51,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1523,7 +1788,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Long context"
     ],
-    "sortOrder": 44,
+    "sortOrder": 52,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1556,7 +1821,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Long context"
     ],
-    "sortOrder": 45,
+    "sortOrder": 53,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1589,7 +1854,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Structured output"
     ],
-    "sortOrder": 46,
+    "sortOrder": 54,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1622,7 +1887,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Structured output"
     ],
-    "sortOrder": 47,
+    "sortOrder": 55,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1655,7 +1920,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Long context"
     ],
-    "sortOrder": 48,
+    "sortOrder": 56,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1688,7 +1953,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "GUI tasks",
       "Tool use"
     ],
-    "sortOrder": 49,
+    "sortOrder": 57,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1721,7 +1986,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Reasoning"
     ],
-    "sortOrder": 50,
+    "sortOrder": 58,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1754,7 +2019,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Agents"
     ],
-    "sortOrder": 51,
+    "sortOrder": 59,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1787,7 +2052,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Agents"
     ],
-    "sortOrder": 52,
+    "sortOrder": 60,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1821,7 +2086,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Multimodal understanding"
     ],
-    "sortOrder": 53,
+    "sortOrder": 61,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1855,7 +2120,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Agents"
     ],
-    "sortOrder": 54,
+    "sortOrder": 62,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1893,7 +2158,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long Context"
     ],
-    "sortOrder": 55,
+    "sortOrder": 63,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1932,7 +2197,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long Context"
     ],
-    "sortOrder": 56,
+    "sortOrder": 64,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",

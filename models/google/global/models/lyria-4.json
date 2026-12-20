@@ -1,0 +1,40 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "music"
+  ],
+  "catalogKey": "google/lyria-4",
+  "codingVisible": false,
+  "description": "Google music generation and editing model for 48 kHz stereo songs up to 5 minutes, instrumental audio references and iterative song and stem editing; billed per request including each editing turn.",
+  "displayName": "Lyria 4",
+  "familyCode": "lyria",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "lifecycle": "active",
+  "modelId": "lyria-4",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "music",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Music generation",
+    "Stem editing"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

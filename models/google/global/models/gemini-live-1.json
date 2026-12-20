@@ -1,0 +1,51 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "chat",
+    "audio"
+  ],
+  "catalogKey": "google/gemini-live-1",
+  "codingVisible": false,
+  "contextTokens": 131072,
+  "description": "Production real-time conversational audio and video model across 70+ languages and 2,000+ expressive voices with configurable thinking levels; supports Live Interactions API (WebRTC/WebSocket) and BidiGenerateContent.",
+  "displayName": "Gemini Live 1",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "audio",
+    "video",
+    "image"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 131072,
+  "maxOutputTokens": 65536,
+  "modelId": "gemini-live-1",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Realtime",
+    "Audio",
+    "Multimodal"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

@@ -32,7 +32,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://platform.sand.ai/docs/model-pricing/"
       },
       "tierCode": "res_1080p",

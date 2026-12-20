@@ -1,0 +1,35 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "runway/nano_banana_3_upscale",
+  "codingVisible": false,
+  "description": "Nano Banana 3 image upscaling model resold through the Runway Dev API; 6/12/35 credits per 2K/4K/8K image.",
+  "displayName": "Nano Banana 3 Upscale",
+  "familyCode": "runway-image",
+  "inputModalities": [
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "nano_banana_3_upscale",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway"
+}

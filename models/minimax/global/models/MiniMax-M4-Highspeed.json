@@ -1,0 +1,48 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "code"
+  ],
+  "catalogKey": "minimax/MiniMax-M4-Highspeed",
+  "codingVisible": true,
+  "colorToken": "#6366f1",
+  "contextTokens": 1000000,
+  "description": "MiniMax-M4-Highspeed is the high-speed tier of MiniMax-M4 with a 1M context window; $1.60 input / $6.20 output / $0.10 cache-read per 1M tokens.",
+  "displayName": "MiniMax-M4-Highspeed",
+  "familyCode": "minimax",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1000000,
+  "modelId": "MiniMax-M4-Highspeed",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "code",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+  },
+  "strengths": [
+    "Coding",
+    "Multimodal",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "minimax",
+  "vendorName": "MiniMax"
+}

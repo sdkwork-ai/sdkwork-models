@@ -32,11 +32,47 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
-        "sourceUrl": "https://sand.ai/blog/magi-2/"
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://platform.sand.ai/docs/model-pricing/"
       },
       "tierCode": "res_1080p",
       "unitPrice": "0.500000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-25T00:00:00Z",
+      "evidence": "Sand.ai 官方发布口径：Batch API 每秒 0.3 元，为标准 API 0.5 元/秒的 6 折。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.sand_ai.cn.official",
+      "priceId": "sand-ai-cn-magi-2-second-1080p-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.sand_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "fcd691fcc6c6bcc8e2a10b30cd1ea64da1855a413ffdf453c3c1d986fb020205",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://36kr.com/p/4106125289096966"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.300000",
       "unitSize": "1"
     }
   ],

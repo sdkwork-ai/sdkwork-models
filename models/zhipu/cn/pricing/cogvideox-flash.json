@@ -1,0 +1,39 @@
+{
+  "catalogKey": "zhipu/cogvideox-flash",
+  "currency": "CNY",
+  "modelId": "cogvideox-flash",
+  "prices": [
+    {
+      "billability": "unknown",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-cogvideox-flash-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "cd138d3bd51a3e3f61df3f7699b5230ad2aef7b9dda04133ab2f85abaa8f0aba",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "0.000000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
+}

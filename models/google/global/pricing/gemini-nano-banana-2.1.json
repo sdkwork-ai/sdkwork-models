@@ -86,6 +86,114 @@
       },
       "unitPrice": "30.000000",
       "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-06T00:00:00Z",
+      "evidence": "Official Batch API rate (50% of standard) for Nano Banana 2.1.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-2.1-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "fe40797461ec62489b522cf6c5fb3bfe73d3161293bac98f10726ce25cbb0f74",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.750000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-06T00:00:00Z",
+      "evidence": "Official Batch API rate (50% of standard) for Nano Banana 2.1.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-2.1-output-text-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "875d99546bbbaa32caa0a38229ced47211c332f7fd32721fa892aaa418586e5c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "tierCode": "batch",
+      "unitPrice": "3.750000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-06T00:00:00Z",
+      "evidence": "Official Batch API rate (50% of standard) for Nano Banana 2.1.",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-gemini-nano-banana-2.1-output-image-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a38ba6a05e205c0dad8d95ba825265434f82f0d4c71fdb7b91f88e863d6679e4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "tierCode": "batch",
+      "unitPrice": "15.000000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

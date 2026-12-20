@@ -1,0 +1,40 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "google/gemini-transcribe-live-1",
+  "codingVisible": false,
+  "description": "Low-latency streaming speech-to-text model on the Live API supporting 8 kHz and 16 kHz PCM audio, 1,000-term custom vocabulary and Smart transcription across 88 languages.",
+  "displayName": "Gemini Transcribe Live 1",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "audio"
+  ],
+  "lifecycle": "active",
+  "modelId": "gemini-transcribe-live-1",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Streaming",
+    "Speech to text",
+    "Live API"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

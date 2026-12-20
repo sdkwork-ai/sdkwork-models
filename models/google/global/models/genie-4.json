@@ -1,0 +1,43 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "video",
+    "audio"
+  ],
+  "catalogKey": "google/genie-4",
+  "codingVisible": false,
+  "description": "Real-time interactive world generation model streaming steerable 24 fps 16:9 video with synchronized 48 kHz stereo audio over WebRTC and WebSockets; billed on emitted video output tokens (240 tokens/frame) with audio included.",
+  "displayName": "Genie 4",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "genie-4",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Interactive worlds",
+    "Real-time video",
+    "Stereo audio"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

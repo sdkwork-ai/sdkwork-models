@@ -1,0 +1,39 @@
+{
+  "catalogKey": "zhipu/vidu2-image",
+  "currency": "CNY",
+  "modelId": "vidu2-image",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-vidu2-image-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "385d19d996dc5454d57f0b548a07ea28d9db45c8da673ca72aa393ef446c09ce",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "1.250000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
+}

@@ -22,58 +22,106 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "sortOrder": 15
       },
       {
+        "catalogKey": "openai/gpt-6-astra-healthcare",
+        "model": "gpt-6-astra-healthcare",
+        "displayName": "GPT-6 Astra Healthcare",
+        "sortOrder": 19
+      },
+      {
         "catalogKey": "openai/gpt-6-astra-law",
         "model": "gpt-6-astra-law",
         "displayName": "GPT-6 Astra for Law",
-        "sortOrder": 19
+        "sortOrder": 20
       },
       {
         "catalogKey": "openai/gpt-6-astra",
         "model": "gpt-6-astra",
         "displayName": "GPT-6 Astra",
-        "sortOrder": 20
+        "sortOrder": 21
       },
       {
         "catalogKey": "openai/gpt-6-cyber",
         "model": "gpt-6-cyber",
         "displayName": "GPT-6 Cyber",
-        "sortOrder": 21
+        "sortOrder": 22
+      },
+      {
+        "catalogKey": "openai/gpt-6-luna-healthcare",
+        "model": "gpt-6-luna-healthcare",
+        "displayName": "GPT-6 Luna Healthcare",
+        "sortOrder": 23
       },
       {
         "catalogKey": "openai/gpt-6-luna",
         "model": "gpt-6-luna",
         "displayName": "GPT-6 Luna",
-        "sortOrder": 22
+        "sortOrder": 24
+      },
+      {
+        "catalogKey": "openai/gpt-6.1-sol-healthcare",
+        "model": "gpt-6.1-sol-healthcare",
+        "displayName": "GPT-6.1 Sol Healthcare",
+        "sortOrder": 27
       },
       {
         "catalogKey": "openai/gpt-6.1-sol",
         "model": "gpt-6.1-sol",
         "displayName": "GPT-6.1 Sol",
-        "sortOrder": 25
+        "sortOrder": 28
+      },
+      {
+        "catalogKey": "openai/gpt-6.1-terra-healthcare",
+        "model": "gpt-6.1-terra-healthcare",
+        "displayName": "GPT-6.1 Terra Healthcare",
+        "sortOrder": 29
       },
       {
         "catalogKey": "openai/gpt-6.1-terra",
         "model": "gpt-6.1-terra",
         "displayName": "GPT-6.1 Terra",
-        "sortOrder": 26
+        "sortOrder": 30
+      },
+      {
+        "catalogKey": "openai/gpt-6.2-astra-healthcare",
+        "model": "gpt-6.2-astra-healthcare",
+        "displayName": "GPT-6.2 Astra Healthcare",
+        "sortOrder": 31
       },
       {
         "catalogKey": "openai/gpt-6.2-astra-law",
         "model": "gpt-6.2-astra-law",
         "displayName": "GPT-6.2 Astra for Law",
-        "sortOrder": 27
+        "sortOrder": 32
       },
       {
         "catalogKey": "openai/gpt-6.2-astra",
         "model": "gpt-6.2-astra",
         "displayName": "GPT-6.2 Astra",
-        "sortOrder": 28
+        "sortOrder": 33
+      },
+      {
+        "catalogKey": "openai/gpt-6.2-sol-healthcare",
+        "model": "gpt-6.2-sol-healthcare",
+        "displayName": "GPT-6.2 Sol Healthcare",
+        "sortOrder": 34
       },
       {
         "catalogKey": "openai/gpt-6.2-sol",
         "model": "gpt-6.2-sol",
         "displayName": "GPT-6.2 Sol",
-        "sortOrder": 29
+        "sortOrder": 35
+      },
+      {
+        "catalogKey": "openai/gpt-6.3-astra-healthcare",
+        "model": "gpt-6.3-astra-healthcare",
+        "displayName": "GPT-6.3 Astra Healthcare",
+        "sortOrder": 36
+      },
+      {
+        "catalogKey": "openai/gpt-6.3-astra",
+        "model": "gpt-6.3-astra",
+        "displayName": "GPT-6.3 Astra",
+        "sortOrder": 37
       }
     ],
     "sortOrder": 0,
@@ -445,49 +493,49 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "zhipu/glm-4.7-flash",
         "model": "glm-4.7-flash",
         "displayName": "GLM-4.7 Flash",
-        "sortOrder": 6
+        "sortOrder": 8
       },
       {
         "catalogKey": "zhipu/glm-4.7-flashx",
         "model": "glm-4.7-flashx",
         "displayName": "GLM-4.7 FlashX",
-        "sortOrder": 7
+        "sortOrder": 9
       },
       {
         "catalogKey": "zhipu/glm-4.7",
         "model": "glm-4.7",
         "displayName": "GLM-4.7",
-        "sortOrder": 8
+        "sortOrder": 10
       },
       {
         "catalogKey": "zhipu/glm-5.3-flash",
         "model": "glm-5.3-flash",
         "displayName": "GLM-5.3 Flash",
-        "sortOrder": 12
+        "sortOrder": 14
       },
       {
         "catalogKey": "zhipu/glm-5.3-flashx",
         "model": "glm-5.3-flashx",
         "displayName": "GLM-5.3 FlashX",
-        "sortOrder": 14
+        "sortOrder": 16
       },
       {
         "catalogKey": "zhipu/glm-5.3",
         "model": "glm-5.3",
         "displayName": "GLM-5.3",
-        "sortOrder": 15
+        "sortOrder": 17
       },
       {
         "catalogKey": "zhipu/glm-5.4",
         "model": "glm-5.4",
         "displayName": "GLM-5.4",
-        "sortOrder": 16
+        "sortOrder": 18
       },
       {
         "catalogKey": "zhipu/glm-5v-turbo",
         "model": "glm-5v-turbo",
         "displayName": "GLM-5V-Turbo",
-        "sortOrder": 18
+        "sortOrder": 20
       }
     ],
     "sortOrder": 16,

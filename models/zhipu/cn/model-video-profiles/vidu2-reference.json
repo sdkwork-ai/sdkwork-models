@@ -1,0 +1,36 @@
+{
+  "catalogKey": "zhipu/vidu2-reference",
+  "modelId": "vidu2-reference",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "zhipu/vidu2-reference/r2v_720p",
+      "displayName": "Reference to Video · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "r2v_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "resolution": "720p"
+      }
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  },
+  "vendorCode": "zhipu"
+}

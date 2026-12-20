@@ -1,0 +1,40 @@
+{
+  "catalogKey": "xai/grok-voice-2.0",
+  "currency": "USD",
+  "modelId": "grok-voice-2.0",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Speech to Speech price $0.08/min. Uses the existing audio_output_minute meter for session speech; text-input charge omitted until its unit is confirmed.",
+      "meterCode": "audio_output_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-voice-3-0-speech-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "75f4b5addd18d3966edd9f6eddbce1e6116f85bddd67cf683de6842a8323cc27",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "unitPrice": "0.080000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "xai"
+}

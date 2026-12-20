@@ -1,0 +1,35 @@
+{
+  "apiFormat": "openai_responses",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-rosalind-discovery",
+  "codingVisible": false,
+  "description": "Rosalind life sciences discovery model listed in the official Life Sciences trusted-access pricing group at $5 input / $25 output per 1M tokens with $0.50 cached input; access is limited to approved research programs.",
+  "displayName": "GPT-Rosalind Discovery",
+  "familyCode": "gpt-6",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "modelId": "gpt-rosalind-discovery",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models"
+  },
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [],
+  "vendorCode": "openai"
+}

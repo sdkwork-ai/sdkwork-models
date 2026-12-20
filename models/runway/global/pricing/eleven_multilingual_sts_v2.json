@@ -1,0 +1,39 @@
+{
+  "catalogKey": "runway/eleven_multilingual_sts_v2",
+  "currency": "USD",
+  "modelId": "eleven_multilingual_sts_v2",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "1 credit per 3 seconds of audio.",
+      "meterCode": "audio_input_second",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-eleven_multilingual_sts_v2-second",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "35871efb00f5353459fe20163887194105071a83e0a120aa7433754b0b75358a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.010000",
+      "unitSize": "3"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
+}

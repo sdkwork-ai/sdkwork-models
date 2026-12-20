@@ -52,7 +52,11 @@ function chargeTiming(meterCode) {
 function conditions(price) {
   const result = [];
   if (price.thresholdTokens !== undefined) {
-    result.push({ dimensionCode: "context_tokens", operator: "gt", value: String(price.thresholdTokens) });
+    result.push({
+      dimensionCode: "context_tokens",
+      operator: price.thresholdOperator ?? "gt",
+      value: String(price.thresholdTokens),
+    });
   }
   for (const [field, dimensionCode] of [
     ["tierCode", "tier_code"],

@@ -1,7 +1,7 @@
 {
-  "catalogKey": "openai/gpt-5.5-cyber",
+  "catalogKey": "openai/gpt-5.5-cyber-preview",
   "currency": "USD",
-  "modelId": "gpt-5.5-cyber",
+  "modelId": "gpt-5.5-cyber-preview",
   "prices": [
     {
       "billability": "chargeable",
@@ -21,11 +21,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "0eedc67e56d5ac54e4aa7468dbf2024a6b9ed0ee758bc470668d30633e39e254",
+      "rateHash": "bd08aacbbb06e3ab1f8097b0c13dcf326aab4651cf065d7e79ea3d8d0c404693",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "12.500000",
@@ -49,11 +49,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "2bbdbf765af34dd8a96955a89eb49f4eb92d38ea84ef1f86732f8654f0fe1894",
+      "rateHash": "96315798bd1935d3bada527d997a0cfc83d279734732da3c498999db373ab463",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "1.250000",
@@ -77,11 +77,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "e2f49a015b805c7d2ec9368a8bab49985c23598092100351e247147cc0dc5835",
+      "rateHash": "5ae8f8fa9b966089c1511471c27ca9f0310d4071193bfb1b1801cedbf38e9098",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "75.000000",
@@ -105,11 +105,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "43ca65c37f5570487755f290fe7a5e903bfc02a2108043e043a8f198297f314a",
+      "rateHash": "d296f33f8316fcde1bc5ed6aaa725b6022625ee6e0de488c3a80d80389efb652",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "10.000000",
@@ -133,11 +133,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "fd7c7f9f7ee3da3a5befadbb81339a5632807985c0ad46712728eb7278d6750f",
+      "rateHash": "f187cde4cf0d9490608e5d9ac2a1c05e27b421499f17ebd6888c1e0e755977a0",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "2.500000",
@@ -161,11 +161,11 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "cd6cd927debba9ed4682aad056566cec3ce14c82f75f6da75d1a35e0c04c25d3",
+      "rateHash": "a0cb85fb6b738b0d179baf009454094e0f548412982741e18375e009b7171f54",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "0.030000",

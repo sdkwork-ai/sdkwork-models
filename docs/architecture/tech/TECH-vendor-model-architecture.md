@@ -301,16 +301,25 @@ Generated: 2026-11-26
 | gemini-4-live | 131K | chat, audio | USD 0.75 / 4.50 |
 | gemini-4-live-translate | 16K | audio | N/A |
 | gemini-4-neon | 1048K | chat | USD 3.00 / 15.00 |
+| gemini-decision-1 | N/A | decision | N/A |
+| gemini-decision-2 | N/A | decision | N/A |
 | gemini-embedding-001 | 2K | embedding | N/A |
 | gemini-embedding-2 | 8K | embedding | N/A |
+| gemini-helium | 1048K | chat, reasoning | USD 1.50 / 7.50 |
+| gemini-live-1 | 131K | chat, audio | USD 0.75 / 4.50 |
+| gemini-live-duplex-1 | N/A | audio | USD 1.50 / 7.50 |
 | gemini-nano-banana-2.1 | 131K | image | USD 1.50 / 7.50 |
 | gemini-nano-banana-3 | 131K | image | USD 1.50 / 7.50 |
 | gemini-omni-1.2-flash | N/A | video | USD 1.50 / 9.00 |
 | gemini-robotics-er-2-preview | N/A | N/A | USD 1.00 / 5.00 |
 | gemini-robotics-er-2-streaming-preview | N/A | N/A | USD 1.00 / 5.00 |
+| gemini-transcribe-1 | N/A | audio | N/A |
+| gemini-transcribe-live-1 | N/A | audio | N/A |
+| genie-4 | N/A | video, audio | USD 1.50 / 9.00 |
 | lyria-3-clip-preview | N/A | music | N/A |
 | lyria-3-pro-preview | N/A | music | N/A |
 | lyria-3.5 | N/A | music | N/A |
+| lyria-4 | N/A | music | N/A |
 
 ### Kuaishou (kuaishou)
 
@@ -395,6 +404,7 @@ Generated: 2026-11-26
 | MiniMax-M3 | 1000K | chat, code | CNY 2.10 / 8.40 |
 | MiniMax-M3.1-Flash | 1000K | chat, code | CNY 1.00 / 4.00 |
 | MiniMax-M4 | 1000K | chat, code | CNY 5.00 / 20.00 |
+| MiniMax-M4-Highspeed | 1000K | chat, code | CNY 10.00 / 40.00 |
 | speech-02-hd | N/A | audio | N/A |
 | speech-02-turbo | N/A | audio | N/A |
 | speech-2.6-hd | N/A | audio | N/A |
@@ -423,6 +433,7 @@ Generated: 2026-11-26
 | MiniMax-M3 | 1000K | chat, code | USD 0.30 / 1.20 |
 | MiniMax-M3.1-Flash | 1000K | chat, code | USD 0.15 / 0.60 |
 | MiniMax-M4 | 1000K | chat, code | USD 0.80 / 3.10 |
+| MiniMax-M4-Highspeed | 1000K | chat, code | USD 1.60 / 6.20 |
 | speech-02-hd | N/A | audio | N/A |
 | speech-02-turbo | N/A | audio | N/A |
 | speech-2.6-hd | N/A | audio | N/A |
@@ -472,20 +483,29 @@ Generated: 2026-11-26
 | gpt-5.2-pro | 400K | chat, reasoning | USD 21.00 / 168.00 |
 | gpt-5.6-cyber | 400K | chat | USD 12.50 / 75.00 |
 | gpt-6-astra | 1050K | chat | USD 10.00 / 50.00 |
+| gpt-6-astra-healthcare | 1050K | chat | USD 10.00 / 50.00 |
 | gpt-6-astra-law | 1050K | chat | USD 10.00 / 50.00 |
 | gpt-6-cyber | 1050K | chat | USD 20.00 / 100.00 |
 | gpt-6-luna | 1050K | chat | USD 0.10 / 0.50 |
+| gpt-6-luna-healthcare | 1050K | chat | USD 0.10 / 0.50 |
 | gpt-6.1-sol | 1050K | chat | USD 2.00 / 10.00 |
+| gpt-6.1-sol-healthcare | 1050K | chat | USD 2.00 / 10.00 |
 | gpt-6.1-terra | 1050K | chat | USD 1.00 / 5.00 |
+| gpt-6.1-terra-healthcare | 1050K | chat | USD 1.00 / 5.00 |
 | gpt-6.2-astra | 1050K | chat | USD 8.00 / 40.00 |
+| gpt-6.2-astra-healthcare | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-astra-law | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-sol | 1050K | chat | USD 2.00 / 10.00 |
+| gpt-6.2-sol-healthcare | 1050K | chat | USD 2.00 / 10.00 |
+| gpt-6.3-astra | 1050K | chat | USD 8.00 / 40.00 |
+| gpt-6.3-astra-healthcare | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-audio-1.5 | 128K | audio, chat | USD 2.50 / 10.00 |
 | gpt-image-2.5-flare | N/A | image | N/A |
 | gpt-image-2.5-sunburst | N/A | image | N/A |
 | gpt-image-2.6-flare | N/A | image | N/A |
 | gpt-image-2.6-sunburst | N/A | image | N/A |
 | gpt-live-1.1 | N/A | audio, chat | N/A |
+| gpt-live-1.2 | N/A | audio, chat | N/A |
 | gpt-live-transcribe | N/A | audio | N/A |
 | gpt-realtime-1.5 | 32K | chat, audio | USD 4.00 / 16.00 |
 | gpt-realtime-2.1 | 128K | chat, audio | USD 4.00 / 24.00 |
@@ -529,6 +549,7 @@ Generated: 2026-11-26
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | act_two | N/A | video | N/A |
+| ad_localization | N/A | image | N/A |
 | aleph2 | N/A | video | N/A |
 | bria_fibo_1_5 | N/A | image | N/A |
 | bria_fibo_edit_1_5 | N/A | image | N/A |
@@ -539,6 +560,8 @@ Generated: 2026-11-26
 | eleven_v4 | N/A | audio | N/A |
 | eleven_v4_turbo | N/A | audio | N/A |
 | enhance_frame_rate | N/A | video | N/A |
+| fish_drama_3 | N/A | audio | N/A |
+| fish_s2_1_pro | N/A | audio | N/A |
 | gemini_2.5_flash | N/A | image | N/A |
 | gemini_image3_pro | N/A | image | N/A |
 | gemini_image3.1_flash | N/A | image | N/A |
@@ -568,6 +591,7 @@ Generated: 2026-11-26
 | ideogram_4_5 | N/A | image | N/A |
 | ideogram_vector | N/A | image | N/A |
 | kling_4 | N/A | video | N/A |
+| kling_4_5 | N/A | video | N/A |
 | kling_4_flash | N/A | video | N/A |
 | kling2.5_turbo_pro | N/A | video | N/A |
 | kling3.0_4k | N/A | video | N/A |
@@ -576,16 +600,29 @@ Generated: 2026-11-26
 | klingO3_4k | N/A | video | N/A |
 | klingO3_pro | N/A | video | N/A |
 | klingO3_standard | N/A | video | N/A |
+| krea_image_3 | N/A | image | N/A |
 | magnific_precision_upscaler_v2 | N/A | image | N/A |
+| marketing_stock_image | N/A | image | N/A |
 | minimax_h3_image | N/A | image | N/A |
 | mirelo_sfx_2_0 | N/A | sfx | N/A |
+| mirelo_sfx_2_1 | N/A | sfx | N/A |
+| multi_shot_video | N/A | video | N/A |
 | muse_image | N/A | image | N/A |
 | nano_banana_2.1 | N/A | image | N/A |
+| nano_banana_3 | N/A | image | N/A |
+| nano_banana_3_layers | N/A | image | N/A |
+| nano_banana_3_upscale | N/A | image | N/A |
+| pixverse_v7 | N/A | video | N/A |
+| product_ad | N/A | video | N/A |
+| product_campaign_image | N/A | image | N/A |
+| product_swap | N/A | video | N/A |
+| product_ugc | N/A | video | N/A |
 | ruby | N/A | video | N/A |
 | seed_audio | N/A | audio | N/A |
 | seedance2 | N/A | video | N/A |
 | seedance2_5 | N/A | video | N/A |
 | seedance2_5_flash | N/A | video | N/A |
+| seedance2_6 | N/A | video | N/A |
 | seedance2_fast | N/A | video | N/A |
 | seedance2_mini | N/A | video | N/A |
 | seedream5_flash | N/A | image | N/A |
@@ -770,7 +807,9 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| cogvideox-2 | N/A | video | N/A |
 | cogvideox-3 | N/A | video | N/A |
+| cogvideox-flash | N/A | video | N/A |
 | cogview-3-flash | N/A | image | N/A |
 | cogview-4-250304 | N/A | image | N/A |
 | embedding-2 | 8K | embedding | N/A |
@@ -791,6 +830,12 @@ Generated: 2026-11-26
 | glm-realtime-flash | N/A | audio, video, streaming | N/A |
 | glm-tts | N/A | audio | N/A |
 | glm-tts-clone | N/A | audio | N/A |
+| vidu2-image | N/A | video | N/A |
+| vidu2-reference | N/A | video | N/A |
+| vidu2-start-end | N/A | video | N/A |
+| viduq1-image | N/A | video | N/A |
+| viduq1-start-end | N/A | video | N/A |
+| viduq1-text | N/A | video | N/A |
 
 ## Statistics Summary
 
@@ -798,8 +843,8 @@ Generated: 2026-11-26
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 276 | 264 |
-| GLOBAL | 22 | 446 | 423 |
+| CN | 15 | 285 | 273 |
+| GLOBAL | 22 | 484 | 465 |
 
 ### Client API Support
 

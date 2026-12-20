@@ -1,0 +1,48 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "code"
+  ],
+  "catalogKey": "minimax/MiniMax-M4-Highspeed",
+  "codingVisible": true,
+  "colorToken": "#6366f1",
+  "contextTokens": 1000000,
+  "description": "MiniMax-M4-Highspeed 极速版语言模型，1M 上下文；输入 10 元/百万 tokens、输出 40 元/百万 tokens、缓存读取 0.60 元/百万 tokens。",
+  "displayName": "MiniMax-M4-Highspeed",
+  "familyCode": "minimax",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1000000,
+  "modelId": "MiniMax-M4-Highspeed",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "code",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+  },
+  "strengths": [
+    "Coding",
+    "Multimodal",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "minimax",
+  "vendorName": "MiniMax"
+}

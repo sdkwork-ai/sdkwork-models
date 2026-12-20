@@ -1,0 +1,53 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "google/gemini-helium",
+  "codingVisible": false,
+  "colorToken": "#0f766e",
+  "contextTokens": 1048576,
+  "description": "Gemini 4 Helium flagship model for high-volume workloads, parallel subagents and complex everyday tasks; 1M context and 64K/1M max output, GA with text, image, audio, video and document input.",
+  "displayName": "Gemini Helium",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1048576,
+  "maxOutputTokens": 65536,
+  "modelId": "gemini-helium",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Reasoning",
+    "Coding",
+    "Agents",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

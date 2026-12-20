@@ -1,0 +1,38 @@
+{
+  "catalogKey": "google/lyria-4",
+  "currency": "USD",
+  "modelId": "lyria-4",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-16T00:00:00Z",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "music.generate",
+      "priceBookCode": "models.google.global.official",
+      "priceId": "google-lyria-4-song",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.google.music",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bf2f2d0d16bd14906769077d5068c2e686e1bcf59da998253b5e054bf0641024",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      "unitPrice": "0.100000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "google"
+}

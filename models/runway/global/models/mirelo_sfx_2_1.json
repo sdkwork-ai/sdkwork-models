@@ -1,0 +1,36 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "sfx"
+  ],
+  "catalogKey": "runway/mirelo_sfx_2_1",
+  "codingVisible": false,
+  "description": "Mirelo SFX 2.1 audio model resold through the Runway Dev API.",
+  "displayName": "Mirelo SFX 2.1",
+  "familyCode": "runway-sfx",
+  "inputModalities": [
+    "text",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "mirelo_sfx_2_1",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "sfx",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway"
+}

@@ -1,0 +1,39 @@
+{
+  "catalogKey": "zhipu/viduq1-image",
+  "currency": "CNY",
+  "modelId": "viduq1-image",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-viduq1-image-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "535f8fe1d17b74934614b615b0b8b6386d58fedde07a836a49211f183a2d25e5",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "2.500000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
+}

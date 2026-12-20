@@ -1,0 +1,39 @@
+{
+  "catalogKey": "zhipu/vidu2-start-end",
+  "currency": "CNY",
+  "modelId": "vidu2-start-end",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official Zhipu BigModel pricing table per generation.",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.zhipu.cn.official",
+      "priceId": "zhipu-cn-vidu2-start-end-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.zhipu.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c2561e3355bd4c5047e5c08edacea44af50e117a0d3947f749cd6c51cfe4b645",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
+      "unitPrice": "1.250000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
+}

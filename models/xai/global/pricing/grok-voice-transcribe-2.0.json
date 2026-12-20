@@ -1,0 +1,82 @@
+{
+  "catalogKey": "xai/grok-voice-transcribe-2.0",
+  "currency": "USD",
+  "modelId": "grok-voice-transcribe-2.0",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "rest"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official speech-to-text REST price: $0.10 per hour.",
+      "meterCode": "stt_audio_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.transcribe",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-voice-transcribe-2.0-stt-rest-hour",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "50205222d60f0f469a4096eb0e119d43dabcbe4e56373739080132f1fe8a7b59",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "tierCode": "rest",
+      "unitPrice": "0.100000",
+      "unitSize": "60"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "streaming"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official speech-to-text streaming price: $0.20 per hour.",
+      "meterCode": "stt_audio_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.transcribe",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-voice-transcribe-2.0-stt-streaming-hour",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "eff050f9b4a6048860bc44af70c449928aceee33d501a26cb72298c91a6fa83e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.grok.com/developers/pricing"
+      },
+      "tierCode": "streaming",
+      "unitPrice": "0.200000",
+      "unitSize": "60"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "xai"
+}

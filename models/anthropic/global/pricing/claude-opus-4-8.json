@@ -161,80 +161,6 @@
       "billability": "chargeable",
       "calculationMode": "per_unit",
       "chargeTiming": "usage_reported",
-      "conditions": [
-        {
-          "dimensionCode": "tier_code",
-          "operator": "eq",
-          "value": "fast_mode"
-        }
-      ],
-      "currency": "USD",
-      "effectiveFrom": "2026-06-03T00:00:00Z",
-      "meterCode": "llm_input_token",
-      "minimumQuantity": "0",
-      "operationCode": "inference.generate",
-      "priceBookCode": "models.anthropic.global.official",
-      "priceId": "anthropic-claude-opus-4-8-fast-input",
-      "priceSide": "official",
-      "pricingScope": "plan",
-      "priority": 100,
-      "productCode": "models.anthropic.chat",
-      "quantityAggregation": "sum",
-      "quantityStep": "1",
-      "rateHash": "4a28e4063fe48e72a61c1eafa777acb983f117b309cf9bea07a4ba572d98a1d3",
-      "rateVariant": "standard",
-      "schedule": null,
-      "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
-        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
-      },
-      "tierCode": "fast_mode",
-      "unitPrice": "10.000000",
-      "unitSize": "1000000",
-      "effectiveTo": "2026-12-10T00:00:00Z",
-      "evidence": "2026-12-10 official fast-mode model list no longer includes Claude Opus 4.8; historical rate retained."
-    },
-    {
-      "billability": "chargeable",
-      "calculationMode": "per_unit",
-      "chargeTiming": "usage_reported",
-      "conditions": [
-        {
-          "dimensionCode": "tier_code",
-          "operator": "eq",
-          "value": "fast_mode"
-        }
-      ],
-      "currency": "USD",
-      "effectiveFrom": "2026-06-03T00:00:00Z",
-      "meterCode": "llm_output_token",
-      "minimumQuantity": "0",
-      "operationCode": "inference.generate",
-      "priceBookCode": "models.anthropic.global.official",
-      "priceId": "anthropic-claude-opus-4-8-fast-output",
-      "priceSide": "official",
-      "pricingScope": "plan",
-      "priority": 100,
-      "productCode": "models.anthropic.chat",
-      "quantityAggregation": "sum",
-      "quantityStep": "1",
-      "rateHash": "77527957ff11201281496a0f03007e39e02576c107e1ff997d5ee2d0dc4a01ba",
-      "rateVariant": "standard",
-      "schedule": null,
-      "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
-        "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
-      },
-      "tierCode": "fast_mode",
-      "unitPrice": "50.000000",
-      "unitSize": "1000000",
-      "effectiveTo": "2026-12-10T00:00:00Z",
-      "evidence": "2026-12-10 official fast-mode model list no longer includes Claude Opus 4.8; historical rate retained."
-    },
-    {
-      "billability": "chargeable",
-      "calculationMode": "per_unit",
-      "chargeTiming": "usage_reported",
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-10-19T00:00:00Z",
@@ -272,6 +198,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-06-03T00:00:00Z",
+      "evidence": "Batch: Claude Opus 4.8 | $2.50 / MTok",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -291,8 +218,7 @@
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/models/overview"
       },
       "unitPrice": "2.500000",
-      "unitSize": "1000000",
-      "evidence": "Batch: Claude Opus 4.8 | $2.50 / MTok"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -307,6 +233,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-06-03T00:00:00Z",
+      "evidence": "Batch: Claude Opus 4.8 | $12.50 / MTok",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -326,8 +253,7 @@
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/models/overview"
       },
       "unitPrice": "12.500000",
-      "unitSize": "1000000",
-      "evidence": "Batch: Claude Opus 4.8 | $12.50 / MTok"
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

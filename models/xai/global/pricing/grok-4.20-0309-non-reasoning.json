@@ -38,12 +38,13 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         }
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -55,17 +56,17 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "851bd672b17f4b2e56c18c60a7c41295e23339d46dff87520dfbf217956eefe7",
+      "rateHash": "4f6550fde08d60858352eb0dffbdf5b7490f7ef1869619a9a90036c31f6f001b",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
       "unitPrice": "2.500000",
-      "unitSize": "1000000",
-      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -102,12 +103,13 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         }
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -119,17 +121,17 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "b5d215a645ed19f34f64903cc0807b2b89f3b11084d5c3314393a26ad3a87a11",
+      "rateHash": "26b4e27ecb4706a43ea7087b73261d501cb471b693072cf788ffd475355fe69a",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
       "unitPrice": "0.400000",
-      "unitSize": "1000000",
-      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -166,12 +168,13 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         }
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -183,17 +186,17 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "ea229deb7664a0258ef6de442100cd182583337219d3afbf102397170d3a310f",
+      "rateHash": "cfa24cd1a710d137b27e5b2de16629c09a18c5ac5552c919de3475069edb79e8",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
       "unitPrice": "5.000000",
-      "unitSize": "1000000",
-      "evidence": "Official long-context threshold is >=200,000 tokens; operator corrected from gt to gte."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -208,6 +211,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -226,11 +231,9 @@
         "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
-      "unitPrice": "1.000000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+      "unitPrice": "1.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -239,7 +242,7 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         },
         {
@@ -250,6 +253,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -261,19 +266,18 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "5560593ddb69efb781906f341a578b86b9cc06338c1c9f55e28c3b40d249390a",
+      "rateHash": "840581cd4f871a23c3d3d8ee8596f04138a3eb759b364bf73981a3e80d689ed8",
       "rateVariant": "batch",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
-      "unitPrice": "2.000000",
-      "unitSize": "1000000",
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "tierCode": "batch",
-      "effectiveTo": null
+      "unitPrice": "2.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -288,6 +292,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -306,11 +312,9 @@
         "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
-      "unitPrice": "0.160000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+      "unitPrice": "0.160000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -319,7 +323,7 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         },
         {
@@ -330,6 +334,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -341,19 +347,18 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "33d9fc9104e749a565adb7ed15714d8ed641f294eaed0f260aaf2468905705bd",
+      "rateHash": "1fe6a66f45d8644603042e18c525e40f39692fa9e6592709d3ad372e38f57422",
       "rateVariant": "batch",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
-      "unitPrice": "0.320000",
-      "unitSize": "1000000",
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "tierCode": "batch",
-      "effectiveTo": null
+      "unitPrice": "0.320000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -368,6 +373,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -386,11 +393,9 @@
         "observedAt": "2026-12-10T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
-      "unitPrice": "2.000000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable."
+      "unitPrice": "2.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -399,7 +404,7 @@
       "conditions": [
         {
           "dimensionCode": "context_tokens",
-          "operator": "gt",
+          "operator": "gte",
           "value": "200000"
         },
         {
@@ -410,6 +415,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official long-context rate applies when the prompt reaches 200,000 tokens (>= 200k).",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -421,19 +428,18 @@
       "productCode": "models.xai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "24ac6ef4fadbfea781fa2ba1ca25cfec031c7aac59e0a5622b4954111db440bf",
+      "rateHash": "83a900b51bd54382f769a5d556551666b09044a5b9674956fc76b40926a8769a",
       "rateVariant": "batch",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-21T00:00:00Z",
         "sourceUrl": "https://docs.grok.com/developers/pricing"
       },
+      "thresholdOperator": "gte",
       "thresholdTokens": 200000,
-      "unitPrice": "4.000000",
-      "unitSize": "1000000",
-      "evidence": "Arithmetic 80% of the corresponding standard rate for the official xAI Batch API 20% discount; input/output/cache-read only. Existing context condition preserved with >=200000 where applicable.",
       "tierCode": "batch",
-      "effectiveTo": null
+      "unitPrice": "4.000000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

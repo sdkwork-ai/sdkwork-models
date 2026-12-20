@@ -8,7 +8,7 @@
       "sortOrder": 10
     },
     {
-      "defaultModel": "gpt-6.2-astra",
+      "defaultModel": "gpt-6.3-astra",
       "displayName": "GPT-6",
       "familyCode": "gpt-6",
       "familyType": "llm",

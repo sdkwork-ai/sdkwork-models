@@ -1,0 +1,36 @@
+{
+  "catalogKey": "zhipu/viduq1-start-end",
+  "modelId": "viduq1-start-end",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "zhipu/viduq1-start-end/start_end_1080p",
+      "displayName": "Start-End Frame · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": true,
+      "maxDurationSeconds": 10,
+      "minDurationSeconds": 5,
+      "outputAudio": false,
+      "profileCode": "start_end_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "resolution": "1080p"
+      }
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+  },
+  "vendorCode": "zhipu"
+}

@@ -1,0 +1,43 @@
+{
+  "apiFormat": "google_gemini",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "google/gemini-live-duplex-1",
+  "codingVisible": false,
+  "description": "Full-duplex audio-visual peer model released on v1beta; listens, sees 1 FPS video and speaks simultaneously with backchannels and barge-in. Billed per second for session time plus thinking tokens.",
+  "displayName": "Gemini Live Duplex 1",
+  "familyCode": "gemini",
+  "inputModalities": [
+    "text",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "preview",
+  "modelId": "gemini-live-duplex-1",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "strengths": [
+    "Realtime",
+    "Full-duplex",
+    "Audio-visual"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [],
+  "vendorCode": "google",
+  "vendorName": "Google"
+}

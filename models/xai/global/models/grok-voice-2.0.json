@@ -1,0 +1,50 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "streaming"
+  ],
+  "catalogKey": "xai/grok-voice-2.0",
+  "codingVisible": false,
+  "colorToken": "#111827",
+  "contextTokens": null,
+  "description": "Previous-generation Grok speech-to-speech voice model, officially marked deprecated; same $0.08/min ($4.80/hr) speech-to-speech rate and $0.004 per 1K text input tokens as Grok Voice 3.0.",
+  "displayName": "Grok Voice 2.0",
+  "familyCode": "grok",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "lifecycle": "deprecated",
+  "maxInputTokens": null,
+  "maxOutputTokens": null,
+  "modelId": "grok-voice-2.0",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "deprecated",
+  "replacementModel": "grok-voice-3.0",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-21T00:00:00Z",
+    "sourceUrl": "https://docs.grok.com/developers/pricing"
+  },
+  "strengths": [
+    "Reasoning",
+    "Realtime knowledge",
+    "Vision"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [
+    "agent"
+  ],
+  "vendorCode": "xai",
+  "vendorName": "xAI"
+}

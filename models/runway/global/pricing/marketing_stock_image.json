@@ -1,0 +1,147 @@
+{
+  "catalogKey": "runway/marketing_stock_image",
+  "currency": "USD",
+  "modelId": "marketing_stock_image",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "request_accepted",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway marketing stock image recipe; 8 credits ($0.08) per call for prompt processing plus 1/5/20 credits per image by low/medium/high quality multiplied by outputCount.",
+      "meterCode": "api_request",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-marketing_stock_image-request",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.image",
+      "quantityAggregation": "distinct_invocation",
+      "quantityStep": "1",
+      "rateHash": "f7808a641950832ea562f2fbecdb93f6e6e5706c61adb74e99abab337da84323",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.080000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "low"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway marketing stock image recipe; 8 credits ($0.08) per call for prompt processing plus 1/5/20 credits per image by low/medium/high quality multiplied by outputCount.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-marketing_stock_image-image-low",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.image",
+      "quality": "low",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "57c259a54a351af7e7f2c2a58a450c55a63a46053f3720ea7701829fca89d3ab",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.010000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "medium"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway marketing stock image recipe; 8 credits ($0.08) per call for prompt processing plus 1/5/20 credits per image by low/medium/high quality multiplied by outputCount.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-marketing_stock_image-image-medium",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.image",
+      "quality": "medium",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "2662d84a9b1ea204d6463d53136fe77055e656f1d23664b694336ecd85fb2dd8",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.050000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "quality",
+          "operator": "eq",
+          "value": "high"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Runway marketing stock image recipe; 8 credits ($0.08) per call for prompt processing plus 1/5/20 credits per image by low/medium/high quality multiplied by outputCount.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-marketing_stock_image-image-high",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.image",
+      "quality": "high",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "20158a4d9643d47b7e910100c473a80eac0c59a44e675d527fdef1a6732d3dcd",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-21T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.200000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
+}
