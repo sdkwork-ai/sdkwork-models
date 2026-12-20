@@ -106,14 +106,8 @@ async fn deactivate_removed_catalog_rows(
         &keys.price_uuids,
     )
     .await?;
-    deactivate_postgres_rows_not_in(
-        conn,
-        "ai_resource",
-        &keys.vendor_codes,
-        "resource_code",
-        &keys.ai_resource_codes,
-    )
-    .await?;
+    deactivate_catalog_model_resources_not_in(conn, &keys.vendor_codes, &keys.ai_resource_codes)
+        .await?;
     deactivate_postgres_rows_not_in(
         conn,
         "ai_model_api_endpoint",
@@ -214,6 +208,62 @@ async fn deactivate_postgres_rows_not_in(
         .execute(&mut *conn)
         .await?;
     Ok(())
+}
+
+/// Resource kinds whose lifecycle is one-to-one with the model catalog's active
+/// model list and may therefore be retired by a catalog refresh.
+///
+/// `api_endpoint` is intentionally excluded. Protocol surfaces such as
+/// `api.deepseek.anthropic_messages` and `api.deepseek.chat_completions` are
+/// declared by the routing resource seed, not by `model_endpoint_descriptor`:
+/// one model can be reachable through several vendor protocols while a
+/// `ModelInfo` names only its default wire shape. A DeepSeek vendor refresh
+/// (vendorCodes=["deepseek"]) must update models and prices without disabling
+/// those protocol resources, which would strip the default account group of
+/// its API scope and make every `/anthropic/v1/messages` request fail closed.
+/// Vendor and modality resources are likewise shared routing declarations
+/// maintained outside a per-model projection.
+const CATALOG_MODEL_RESOURCE_TYPES: &[&str] = &["model_api"];
+
+async fn deactivate_catalog_model_resources_not_in(
+    conn: &mut PgConnection,
+    vendor_codes: &[String],
+    active_resource_codes: &[String],
+) -> Result<(), sqlx::Error> {
+    sqlx::query(
+        r#"
+        UPDATE ai_resource
+        SET status = 0, updated_at = CURRENT_TIMESTAMP
+        WHERE tenant_id = 0
+          AND organization_id = 0
+          AND vendor_code = ANY($1)
+          AND status = 1
+          AND resource_type::text = ANY($3::text[])
+          AND ($2::text[] = '{}' OR NOT (resource_code = ANY($2)))
+        "#,
+    )
+    .bind(vendor_codes)
+    .bind(active_resource_codes)
+    .bind(CATALOG_MODEL_RESOURCE_TYPES)
+    .execute(&mut *conn)
+    .await?;
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::CATALOG_MODEL_RESOURCE_TYPES;
+
+    #[test]
+    fn catalog_refresh_retires_only_model_scoped_resources() {
+        assert_eq!(CATALOG_MODEL_RESOURCE_TYPES, ["model_api"]);
+        for shared_routing_resource in ["vendor", "modality", "api_endpoint"] {
+            assert!(
+                !CATALOG_MODEL_RESOURCE_TYPES.contains(&shared_routing_resource),
+                "{shared_routing_resource} is a shared routing declaration and must survive vendor-scoped model sync"
+            );
+        }
+    }
 }
 
 /// Whether `table_name` carries the catalog routing flags in the current
