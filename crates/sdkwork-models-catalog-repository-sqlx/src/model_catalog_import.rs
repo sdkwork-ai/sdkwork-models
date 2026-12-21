@@ -2181,6 +2181,12 @@ fn endpoint_modality_code(endpoint_code: &str) -> Option<String> {
         | "vidu.text_to_audio"
         | "vidu.timing_to_audio" => Some("audio"),
         "kling.audio_task_query" => Some("network"),
+        "anthropic.files"
+        | "anthropic.message_batches"
+        | "anthropic.count_tokens"
+        | "gemini.files"
+        | "gemini.cached_contents"
+        | "gemini.count_tokens" => Some("network"),
         // Gemini's live/translate session surface is audio-in/audio-out.
         "gemini.live" => Some("audio"),
         "gemini.generate_content"
@@ -3254,6 +3260,9 @@ mod tests {
         const DECLARED_VENDOR_NATIVE_ENDPOINTS: &[(&str, &str)] = &[
             ("alibaba.anthropic_messages", "/v1/messages"),
             ("anthropic.claude_code", "/v1/claude-code/sessions"),
+            ("anthropic.count_tokens", "/v1/messages/count_tokens"),
+            ("anthropic.files", "/v1/files"),
+            ("anthropic.message_batches", "/v1/messages/batches"),
             ("anthropic.messages", "/v1/messages"),
             ("black_forest_labs.image_generation", "/v1/flux-{model}"),
             ("black_forest_labs.task_query", "/v1/get_result"),
@@ -3271,6 +3280,9 @@ mod tests {
                 "gemini.batch_embed_contents",
                 "/v1beta/models/{model}:batchEmbedContents",
             ),
+            ("gemini.cached_contents", "/v1beta/cachedcontents"),
+            ("gemini.count_tokens", "/v1beta/models/{model}:countTokens"),
+            ("gemini.files", "/v1beta/files"),
             (
                 "gemini.generate_content",
                 "/v1beta/models/{model}:generateContent",
