@@ -3294,7 +3294,7 @@ mod tests {
             ("gemini.live", "/v1beta/live/sessions"),
             (
                 "gemini.nano_banana.image_generation",
-                "/v1beta/models/nano-banana:generateImages",
+            "/v1beta/models/nano-banana:predict",
             ),
             (
                 "gemini.stream_generate_content",
