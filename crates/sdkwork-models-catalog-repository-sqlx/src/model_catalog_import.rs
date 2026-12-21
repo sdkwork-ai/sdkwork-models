@@ -1838,7 +1838,7 @@ fn model_sfx_endpoint_descriptor(model: &ModelInfo) -> EndpointDescriptor {
 /// `elevenlabs`, `google`, `mureka`, `stability_ai` and `bytedance`.
 ///
 /// The one vendor with a declared native music endpoint is `minimax`
-/// (`minimax.music_generation`, `/v1/music/generations`, granted by
+/// (`minimax.music_generation`, `/v1/music_generation`, granted by
 /// `official.minimax.music`) — and it had **zero** models bound. `suno` itself
 /// is deliberately parked in the catalog (`lifecycle = catalog_only` /
 /// `deprecated`, `shelfState = hidden`, `routingState = catalog_only`), so its
@@ -1862,7 +1862,7 @@ fn model_music_endpoint_descriptor(model: &ModelInfo) -> EndpointDescriptor {
             protocol_code: "vendor_native",
             display_name: "MiniMax Music Generation",
             method: "POST",
-            path_template: "/v1/music/generations",
+            path_template: "/v1/music_generation",
             streaming_supported: false,
             sort_order: 425,
         };
@@ -3322,14 +3322,14 @@ mod tests {
             ("jimeng.image_generation", "/v1/images/generations"),
             ("jimeng.task_query", "/v1/tasks/{taskId}"),
             ("jimeng.video_generation", "/v1/videos/generations"),
-            ("kling.avatar", "/v1/videos/avatar"),
+            ("kling.avatar", "/v1/videos/avatar/image2video"),
             ("kling.image_generation", "/v1/images/generations"),
             ("kling.image_to_video", "/v1/videos/image2video"),
             ("kling.motion_control", "/v1/videos/motion-control"),
-            ("kling.task_query", "/v1/videos/generations/{taskId}"),
+            ("kling.task_query", "/v1/videos/text2video/{taskId}"),
             ("kling.text_to_video", "/v1/videos/text2video"),
             ("meituan.anthropic_messages", "/v1/messages"),
-            ("minimax.music_generation", "/v1/music/generations"),
+            ("minimax.music_generation", "/v1/music_generation"),
             ("moonshot.anthropic_messages", "/v1/messages"),
             ("runway.image_generation", "/v1/text_to_image"),
             ("runway.image_to_video", "/v1/image_to_video"),
