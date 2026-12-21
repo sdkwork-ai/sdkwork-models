@@ -3529,6 +3529,12 @@ mod tests {
         const NOT_BOUND_BY_DESCRIPTOR: &[&str] = &[
             "anthropic.claude_code",
             "anthropic.messages",
+            "anthropic.files",
+            "anthropic.message_batches",
+            "anthropic.count_tokens",
+            "gemini.files",
+            "gemini.cached_contents",
+            "gemini.count_tokens",
             // Anthropic Messages as served by vendors other than Anthropic.
             // A caller selects the protocol by pointing its client at the
             // gateway's `/anthropic/` namespace, not by any model's
