@@ -39,6 +39,14 @@
       "familyType": "music",
       "primaryModality": "music",
       "sortOrder": 50
+    },
+    {
+      "defaultModel": "doubao-embedding-vision-251215",
+      "displayName": "Doubao Embedding",
+      "familyCode": "doubao-embedding",
+      "familyType": "embedding",
+      "primaryModality": "text",
+      "sortOrder": 40
     }
   ],
   "regionCode": "cn",

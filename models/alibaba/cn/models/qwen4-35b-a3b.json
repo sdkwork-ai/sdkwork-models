@@ -1,0 +1,54 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "alibaba/qwen4-35b-a3b",
+  "codingVisible": true,
+  "colorToken": "#2563eb",
+  "contextTokens": 1000000,
+  "description": "Qwen4-35B-A3B 是通义千问 Qwen4 系列的轻量 MoE 模型，支持思考与非思考模式、上下文缓存，0<Token≤1M 输入 0.4 元/百万 Token、输出 2.4 元/百万 Token。",
+  "displayName": "Qwen4 35B A3B",
+  "familyCode": "qwen",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "latencyP50Ms": 700,
+  "latencyP95Ms": 2300,
+  "lifecycle": "active",
+  "maxInputTokens": 991808,
+  "maxOutputTokens": 131072,
+  "modelId": "qwen4-35b-a3b",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/billing"
+  },
+  "strengths": [
+    "Native multimodal",
+    "Long context",
+    "Agents",
+    "Coding",
+    "Chinese"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

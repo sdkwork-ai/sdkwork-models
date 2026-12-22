@@ -74,6 +74,39 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "vendorName": "OpenAI"
   },
   {
+    "catalogKey": "openai/gpt-6.2-cyber",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1050000,
+    "description": "GPT-6.2 Cyber is OpenAI's latest cybersecurity specialist model (Cyber — Trusted Access: Daybreak), priced at $40 input / $200 output per 1M short-context tokens ($80 / $300 long context) with $2 cached input and prompt cache writes at $50 (30m) / $100 (12h).",
+    "displayName": "GPT-6.2 Cyber",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 128000,
+    "modelId": "gpt-6.2-cyber",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 1290,
+    "releaseStage": "active",
+    "searchTerms": [
+      "gpt-6",
+      "Cybersecurity",
+      "Reasoning",
+      "Agents"
+    ],
+    "sortOrder": 2,
+    "sourceObservedAt": "2026-12-22T00:00:00Z",
+    "supportedProviderIds": [
+      "codex"
+    ],
+    "supportsTools": true,
+    "vendorCode": "openai",
+    "vendorName": "OpenAI"
+  },
+  {
     "catalogKey": "openai/gpt-6.2-sol",
     "catalogVersion": "2026.11.26.3",
     "contextTokens": 1050000,
@@ -98,7 +131,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Computer use"
     ],
-    "sortOrder": 2,
+    "sortOrder": 3,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -132,7 +165,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 3,
+    "sortOrder": 4,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -165,7 +198,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Agents"
     ],
-    "sortOrder": 4,
+    "sortOrder": 5,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -198,7 +231,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 5,
+    "sortOrder": 6,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -231,7 +264,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 6,
+    "sortOrder": 7,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -265,7 +298,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Computer use"
     ],
-    "sortOrder": 7,
+    "sortOrder": 8,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -298,7 +331,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Low cost",
       "High volume"
     ],
-    "sortOrder": 8,
+    "sortOrder": 9,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -332,7 +365,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Vision"
     ],
-    "sortOrder": 9,
+    "sortOrder": 10,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -362,7 +395,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "searchTerms": [
       "gpt-5"
     ],
-    "sortOrder": 10,
+    "sortOrder": 11,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -395,7 +428,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 11,
+    "sortOrder": 12,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -428,7 +461,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 12,
+    "sortOrder": 13,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -461,7 +494,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 13,
+    "sortOrder": 14,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -495,7 +528,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Writing",
       "Agents"
     ],
-    "sortOrder": 14,
+    "sortOrder": 15,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -528,7 +561,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 15,
+    "sortOrder": 16,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -561,7 +594,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 16,
+    "sortOrder": 17,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -594,7 +627,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 17,
+    "sortOrder": 18,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -627,7 +660,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Long context"
     ],
-    "sortOrder": 18,
+    "sortOrder": 19,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "codex"
@@ -662,7 +695,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 19,
+    "sortOrder": 20,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -697,7 +730,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 20,
+    "sortOrder": 21,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -732,7 +765,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 21,
+    "sortOrder": 22,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -767,7 +800,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 22,
+    "sortOrder": 23,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -801,7 +834,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Tool use"
     ],
-    "sortOrder": 23,
+    "sortOrder": 24,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -836,7 +869,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Adaptive thinking"
     ],
-    "sortOrder": 24,
+    "sortOrder": 25,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -870,7 +903,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Long context"
     ],
-    "sortOrder": 25,
+    "sortOrder": 26,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code"
@@ -906,7 +939,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Multimodal",
       "Long context"
     ],
-    "sortOrder": 26,
+    "sortOrder": 27,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -942,7 +975,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Multimodal",
       "High throughput"
     ],
-    "sortOrder": 27,
+    "sortOrder": 28,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -978,7 +1011,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 28,
+    "sortOrder": 29,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -1014,7 +1047,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 29,
+    "sortOrder": 30,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -1050,7 +1083,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long context"
     ],
-    "sortOrder": 30,
+    "sortOrder": 31,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "gemini"
@@ -1083,7 +1116,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agentic tool calling",
       "Long-trajectory reliability"
     ],
-    "sortOrder": 31,
+    "sortOrder": 32,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1113,7 +1146,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Speed",
       "Vision"
     ],
-    "sortOrder": 32,
+    "sortOrder": 33,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1146,7 +1179,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Coding"
     ],
-    "sortOrder": 33,
+    "sortOrder": 34,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1184,7 +1217,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Coding"
     ],
-    "sortOrder": 34,
+    "sortOrder": 35,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1219,7 +1252,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Coding"
     ],
-    "sortOrder": 35,
+    "sortOrder": 36,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1257,7 +1290,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Audio understanding",
       "Video understanding"
     ],
-    "sortOrder": 36,
+    "sortOrder": 37,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1293,7 +1326,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Chinese"
     ],
-    "sortOrder": 37,
+    "sortOrder": 38,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1326,8 +1359,123 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
     "searchTerms": [
       "qwen"
     ],
-    "sortOrder": 38,
+    "sortOrder": 39,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "supportedProviderIds": [
+      "claude-code",
+      "codex",
+      "gemini"
+    ],
+    "supportsTools": true,
+    "vendorCode": "alibaba",
+    "vendorName": "Alibaba Cloud"
+  },
+  {
+    "catalogKey": "alibaba/qwen3.8-27b",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1000000,
+    "description": "Qwen3.8-27B 是通义千问 Qwen3.8 系列 27B 模型，支持思考与非思考模式、上下文缓存，0<Token≤1M 输入 3 元/百万 Token、输出 12 元/百万 Token。",
+    "displayName": "Qwen3.8 27B",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 131072,
+    "modelId": "qwen3.8-27b",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "qwen",
+      "Native multimodal",
+      "Long context",
+      "Agents",
+      "Coding",
+      "Chinese"
+    ],
+    "sortOrder": 40,
+    "sourceObservedAt": "2026-12-22T00:00:00Z",
+    "supportedProviderIds": [
+      "claude-code",
+      "codex",
+      "gemini"
+    ],
+    "supportsTools": true,
+    "vendorCode": "alibaba",
+    "vendorName": "Alibaba Cloud"
+  },
+  {
+    "catalogKey": "alibaba/qwen3.8-omni-flash-realtime",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1000000,
+    "description": "Qwen3.8-Omni-Flash-Realtime 实时全模态模型，支持文本/图片/视频与音频输入及文本/音频输出；输入文本/图片/视频 1.5 元、音频输入 6 元、输出文本 4.5 元、输出音频 12 元每百万 Token。",
+    "displayName": "Qwen3.8 Omni Flash Realtime",
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 131072,
+    "modelId": "qwen3.8-omni-flash-realtime",
+    "outputModalities": [
+      "text",
+      "audio"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "qwen-omni",
+      "Native omni-modal",
+      "1M context",
+      "Audio understanding",
+      "Video understanding"
+    ],
+    "sortOrder": 41,
+    "sourceObservedAt": "2026-12-22T00:00:00Z",
+    "supportedProviderIds": [
+      "claude-code",
+      "codex",
+      "gemini"
+    ],
+    "supportsTools": true,
+    "vendorCode": "alibaba",
+    "vendorName": "Alibaba Cloud"
+  },
+  {
+    "catalogKey": "alibaba/qwen4-35b-a3b",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1000000,
+    "description": "Qwen4-35B-A3B 是通义千问 Qwen4 系列的轻量 MoE 模型，支持思考与非思考模式、上下文缓存，0<Token≤1M 输入 0.4 元/百万 Token、输出 2.4 元/百万 Token。",
+    "displayName": "Qwen4 35B A3B",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 131072,
+    "modelId": "qwen4-35b-a3b",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "qwen",
+      "Native multimodal",
+      "Long context",
+      "Agents",
+      "Coding",
+      "Chinese"
+    ],
+    "sortOrder": 42,
+    "sourceObservedAt": "2026-12-22T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
       "codex",
@@ -1360,7 +1508,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Cost efficient"
     ],
-    "sortOrder": 39,
+    "sortOrder": 43,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1396,7 +1544,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision understanding",
       "Coding"
     ],
-    "sortOrder": 40,
+    "sortOrder": 44,
     "sourceObservedAt": "2026-12-21T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -1434,7 +1582,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Multilingual"
     ],
-    "sortOrder": 41,
+    "sortOrder": 45,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1468,7 +1616,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Reasoning",
       "Multilingual"
     ],
-    "sortOrder": 42,
+    "sortOrder": 46,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1499,7 +1647,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 43,
+    "sortOrder": 47,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1533,7 +1681,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Chinese"
     ],
-    "sortOrder": 44,
+    "sortOrder": 48,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1564,7 +1712,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 45,
+    "sortOrder": 49,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1595,7 +1743,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 46,
+    "sortOrder": 50,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1626,7 +1774,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Reasoning"
     ],
-    "sortOrder": 47,
+    "sortOrder": 51,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1660,7 +1808,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Long context"
     ],
-    "sortOrder": 48,
+    "sortOrder": 52,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1693,7 +1841,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Visual understanding"
     ],
-    "sortOrder": 49,
+    "sortOrder": 53,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1725,7 +1873,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Visual understanding",
       "Agents"
     ],
-    "sortOrder": 50,
+    "sortOrder": 54,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1755,7 +1903,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Knowledge",
       "Search"
     ],
-    "sortOrder": 51,
+    "sortOrder": 55,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1788,7 +1936,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Long context"
     ],
-    "sortOrder": 52,
+    "sortOrder": 56,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1821,7 +1969,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Vision",
       "Long context"
     ],
-    "sortOrder": 53,
+    "sortOrder": 57,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1854,7 +2002,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Structured output"
     ],
-    "sortOrder": 54,
+    "sortOrder": 58,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1887,7 +2035,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Structured output"
     ],
-    "sortOrder": 55,
+    "sortOrder": 59,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1920,8 +2068,43 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Tool use",
       "Long context"
     ],
-    "sortOrder": 56,
+    "sortOrder": 60,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
+    "supportedProviderIds": [],
+    "supportsTools": true,
+    "vendorCode": "bytedance",
+    "vendorName": "ByteDance"
+  },
+  {
+    "catalogKey": "bytedance/doubao-seed-2-2-turbo-261215",
+    "catalogVersion": "2026.11.26.3",
+    "contextTokens": 1048576,
+    "description": "Doubao Seed 2.2 Turbo on Volcengine Ark: deep thinking, text generation and multimodal understanding; input 3.00 CNY, cached input 0.15 CNY and output 15.00 CNY per 1M tokens.",
+    "displayName": "Doubao Seed 2.2 Turbo (261215)",
+    "inputModalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "lifecycle": "active",
+    "maxOutputTokens": 262144,
+    "modelId": "doubao-seed-2-2-turbo-261215",
+    "outputModalities": [
+      "text"
+    ],
+    "rankScore": 0,
+    "releaseStage": "active",
+    "searchTerms": [
+      "doubao-seed",
+      "Deep thinking",
+      "Multimodal understanding",
+      "GUI tasks",
+      "Tool use",
+      "Long context"
+    ],
+    "sortOrder": 61,
+    "sourceObservedAt": "2026-12-22T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
     "vendorCode": "bytedance",
@@ -1953,7 +2136,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "GUI tasks",
       "Tool use"
     ],
-    "sortOrder": 57,
+    "sortOrder": 62,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -1986,7 +2169,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Reasoning"
     ],
-    "sortOrder": 58,
+    "sortOrder": 63,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -2019,7 +2202,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Agents"
     ],
-    "sortOrder": 59,
+    "sortOrder": 64,
     "sourceObservedAt": "2026-12-10T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -2052,7 +2235,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Agents"
     ],
-    "sortOrder": 60,
+    "sortOrder": 65,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -2086,7 +2269,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Long context",
       "Multimodal understanding"
     ],
-    "sortOrder": 61,
+    "sortOrder": 66,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [],
     "supportsTools": true,
@@ -2120,7 +2303,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Coding",
       "Agents"
     ],
-    "sortOrder": 62,
+    "sortOrder": 67,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -2158,7 +2341,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long Context"
     ],
-    "sortOrder": 63,
+    "sortOrder": 68,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",
@@ -2197,7 +2380,7 @@ export const SDKWORK_MAINSTREAM_AGENT_MODEL_CATALOG: readonly MainstreamAgentMod
       "Agents",
       "Long Context"
     ],
-    "sortOrder": 64,
+    "sortOrder": 69,
     "sourceObservedAt": "2026-11-26T00:00:00Z",
     "supportedProviderIds": [
       "claude-code",

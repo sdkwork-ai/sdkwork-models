@@ -7,7 +7,7 @@ or merging tiers - a product decision, so nothing here is auto-applied.
 
 | reason | count |
 |---|---|
-| dimension_never_populated | 855 |
+| dimension_never_populated | 861 |
 
 `dimension_never_populated`: the runtime has no producer for the dimension at all.
 `time_window_tier_redundant`: a `time_window` rate conditioned on `tier_code`; the
@@ -593,6 +593,12 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | openai/global/pricing/gpt-6.2-astra.json | openai-gpt-6.2-astra-output-batch | llm_output_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | openai/global/pricing/gpt-6.2-astra.json | openai-gpt-6.2-astra-output-long-context | llm_output_token | 60.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.2-astra.json | openai-gpt-6.2-astra-output-long-context-batch | llm_output_token | 30.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch_long_context | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-cache-read-long-context | llm_cache_read_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-cache-write-12h | llm_cache_write_token | 100.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-cache-write-12h-long-context | llm_cache_write_token | 200.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h_long_context | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-cache-write-long-context | llm_cache_write_token | 100.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-input-long-context | llm_input_token | 80.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.2-cyber.json | openai-gpt-6.2-cyber-output-long-context | llm_output_token | 300.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.2-sol-healthcare.json | openai-gpt-6.2-sol-healthcare-cache-read-long-context | llm_cache_read_token | 0.200000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.2-sol-healthcare.json | openai-gpt-6.2-sol-healthcare-cache-write-12h | llm_cache_write_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h | - |
 | openai/global/pricing/gpt-6.2-sol-healthcare.json | openai-gpt-6.2-sol-healthcare-cache-write-12h-long-context | llm_cache_write_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h_long_context | - |

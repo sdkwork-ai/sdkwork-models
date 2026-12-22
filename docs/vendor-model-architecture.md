@@ -77,9 +77,13 @@ Generated: 2026-11-26
 | qwen3.7-text-embedding | N/A | N/A | N/A |
 | qwen3.7-text-embedding-flash | N/A | N/A | N/A |
 | qwen3.8-2.4t-a95b | 1000K | chat | CNY 12.00 / 36.00 |
+| qwen3.8-27b | 1000K | chat | CNY 3.00 / 12.00 |
 | qwen3.8-flash | 1000K | chat | CNY 0.80 / 2.70 |
+| qwen3.8-livetranslate-flash-realtime | 1000K | audio, chat | N/A |
 | qwen3.8-max | 1000K | chat | CNY 12.00 / 36.00 |
 | qwen3.8-omni-flash | 1000K | chat | CNY 0.80 / 2.70 |
+| qwen3.8-omni-flash-realtime | 1000K | chat | CNY 1.50 / 4.50 |
+| qwen4-35b-a3b | 1000K | chat | CNY 0.40 / 2.40 |
 | qwen4-max | 1000K | chat | CNY 10.00 / 30.00 |
 | sambert-zhichu-v1 | N/A | audio | N/A |
 | text-embedding-v4 | N/A | embedding | N/A |
@@ -191,10 +195,12 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| doubao-embedding-vision-251215 | N/A | embedding | N/A |
 | doubao-seed-2-1-lite-260915 | 1048K | chat, reasoning | CNY 0.80 / 2.70 |
 | doubao-seed-2-1-pro-260628 | 256K | chat, reasoning | CNY 6.00 / 30.00 |
 | doubao-seed-2-1-pro-260915 | 1048K | chat, reasoning | CNY 6.00 / 30.00 |
 | doubao-seed-2-1-turbo-260628 | 256K | chat, reasoning | CNY 3.00 / 15.00 |
+| doubao-seed-2-2-turbo-261215 | 1048K | chat, reasoning | CNY 3.00 / 15.00 |
 | doubao-seed-audio-1-5-261128 | N/A | audio, sfx, music | N/A |
 | doubao-seed-character-251128 | 131K | chat | CNY 0.80 / 2.00 |
 | doubao-seed-character-260628 | 131K | chat, reasoning | CNY 0.80 / 2.00 |
@@ -205,6 +211,8 @@ Generated: 2026-11-26
 | doubao-seedance-2-0-mini-260615 | N/A | video | N/A |
 | doubao-seedance-2-5-260628 | N/A | video | N/A |
 | doubao-seedance-2-5-flash-261115 | N/A | video | N/A |
+| doubao-seedance-2-6-261215 | N/A | video | N/A |
+| doubao-seedream-4-0-260415 | N/A | image | N/A |
 | doubao-seedream-5-0-flash-260915 | N/A | image | N/A |
 | doubao-seedream-5-0-pro-260628 | N/A | image | N/A |
 | doubao-seedream-5-5-261028 | N/A | image | N/A |
@@ -495,6 +503,7 @@ Generated: 2026-11-26
 | gpt-6.2-astra | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-astra-healthcare | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.2-astra-law | 1050K | chat | USD 8.00 / 40.00 |
+| gpt-6.2-cyber | 1050K | chat | USD 40.00 / 200.00 |
 | gpt-6.2-sol | 1050K | chat | USD 2.00 / 10.00 |
 | gpt-6.2-sol-healthcare | 1050K | chat | USD 2.00 / 10.00 |
 | gpt-6.3-astra | 1050K | chat | USD 8.00 / 40.00 |
@@ -708,6 +717,7 @@ Generated: 2026-11-26
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| hunyuan-role-latest | N/A | chat | CNY 2.40 / 9.60 |
 | hy-image-v3.5-preview | N/A | image | N/A |
 | hy-mt2-lite | 8K | chat | CNY 0.30 / 1.20 |
 | hy-mt2-plus | 8K | chat | CNY 0.50 / 2.00 |
@@ -843,8 +853,8 @@ Generated: 2026-11-26
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 285 | 273 |
-| GLOBAL | 22 | 484 | 465 |
+| CN | 15 | 294 | 282 |
+| GLOBAL | 22 | 488 | 469 |
 
 ### Client API Support
 

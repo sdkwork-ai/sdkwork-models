@@ -95,6 +95,14 @@
       "familyType": "audio",
       "primaryModality": "audio",
       "sortOrder": 100
+    },
+    {
+      "defaultModel": "qwen3.8-livetranslate-flash-realtime",
+      "displayName": "Qwen LiveTranslate",
+      "familyCode": "qwen-livetranslate",
+      "familyType": "audio",
+      "primaryModality": "audio",
+      "sortOrder": 55
     }
   ],
   "regionCode": "cn",

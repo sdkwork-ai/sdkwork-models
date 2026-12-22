@@ -1,0 +1,54 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "bytedance/doubao-seed-2-2-turbo-261215",
+  "codingVisible": true,
+  "colorToken": "#b91c1c",
+  "contextTokens": 1048576,
+  "description": "Doubao Seed 2.2 Turbo on Volcengine Ark: deep thinking, text generation and multimodal understanding; input 3.00 CNY, cached input 0.15 CNY and output 15.00 CNY per 1M tokens.",
+  "displayName": "Doubao Seed 2.2 Turbo (261215)",
+  "familyCode": "doubao-seed",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1048576,
+  "maxOutputTokens": 262144,
+  "modelId": "doubao-seed-2-2-turbo-261215",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://www.volcengine.com/docs/82379/1330310"
+  },
+  "strengths": [
+    "Deep thinking",
+    "Multimodal understanding",
+    "GUI tasks",
+    "Tool use",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "bytedance",
+  "vendorName": "ByteDance"
+}

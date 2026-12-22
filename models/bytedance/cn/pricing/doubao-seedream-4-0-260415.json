@@ -1,0 +1,39 @@
+{
+  "catalogKey": "bytedance/doubao-seedream-4-0-260415",
+  "currency": "CNY",
+  "modelId": "doubao-seedream-4-0-260415",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-22T00:00:00Z",
+      "evidence": "官方定价 0.20 元/张（输入图片免费）。",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.bytedance.cn.official",
+      "priceId": "bytedance-cn-doubao-seedream-4-0-260415-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.bytedance.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b10c16fb529a0ab84306d8250167a67cee7340601246deedd23d5ad65e7d7fee",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-22T00:00:00Z",
+        "sourceUrl": "https://www.volcengine.com/docs/82379/1544106"
+      },
+      "unitPrice": "0.200000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "bytedance"
+}

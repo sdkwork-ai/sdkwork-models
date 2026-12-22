@@ -1,0 +1,53 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-audio-mini",
+  "codingVisible": false,
+  "colorToken": "#6366f1",
+  "contextTokens": 128000,
+  "description": "GPT Audio Mini legacy audio model, officially deprecated with API shutdown on January 20, 2027 (notice 2026-07-20). Replacement: gpt-audio-1.5. Official prices: text input $0.6 / output $2.4 per 1M; audio input $10 / output $20 per 1M.",
+  "displayName": "GPT Audio Mini",
+  "familyCode": "gpt-tts",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "latencyP50Ms": 450,
+  "latencyP95Ms": 1500,
+  "lifecycle": "deprecated",
+  "maxOutputTokens": 16384,
+  "modelId": "gpt-audio-mini",
+  "officialDeprecationDate": "2026-07-20",
+  "officialRetirementDate": "2027-01-20",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "deprecated",
+  "replacementModel": "gpt-audio-1.5",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
+  },
+  "strengths": [
+    "Text to speech",
+    "Voice instructions",
+    "Low latency"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "trendScore": "0.940000",
+  "usageScopes": [],
+  "vendorCode": "openai",
+  "vendorName": "OpenAI",
+  "winRate": "0.900000"
+}

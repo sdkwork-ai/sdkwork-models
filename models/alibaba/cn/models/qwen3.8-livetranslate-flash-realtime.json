@@ -1,0 +1,51 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "chat"
+  ],
+  "catalogKey": "alibaba/qwen3.8-livetranslate-flash-realtime",
+  "colorToken": "#2563eb",
+  "contextTokens": 1000000,
+  "description": "Qwen3.8-LiveTranslate-Flash-Realtime 实时语音翻译模型；输入音频 40 元、输入图片 3.3 元、输出文本 100 元、输出音频 160 元每百万 Token。",
+  "displayName": "Qwen3.8 LiveTranslate Flash Realtime",
+  "familyCode": "qwen-livetranslate",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio"
+  ],
+  "latencyP50Ms": 800,
+  "latencyP95Ms": 2600,
+  "lifecycle": "active",
+  "maxInputTokens": 991808,
+  "maxOutputTokens": 131072,
+  "modelId": "qwen3.8-livetranslate-flash-realtime",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/billing"
+  },
+  "strengths": [
+    "Native omni-modal",
+    "1M context",
+    "Audio understanding",
+    "Video understanding"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "codingVisible": false
+}

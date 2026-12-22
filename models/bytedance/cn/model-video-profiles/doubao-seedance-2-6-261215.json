@@ -1,0 +1,229 @@
+{
+  "catalogKey": "bytedance/doubao-seedance-2-6-261215",
+  "modelId": "doubao-seedance-2-6-261215",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/t2v_range_720p",
+      "displayName": "Text to Video · 4-30 s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": true,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "t2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/t2v_range_1080p",
+      "displayName": "Text to Video · 4-30 s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "t2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 20,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/i2v_range_720p",
+      "displayName": "Image to Video · 4-30 s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "i2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 40,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/i2v_range_1080p",
+      "displayName": "Image to Video · 4-30 s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "i2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 50,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/r2v_range_720p",
+      "displayName": "Reference to Video · 4-30 s · 720p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "r2v_range_720p",
+      "resolution": "720p",
+      "resolutionTierCode": "res_720p",
+      "sortOrder": 70,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "720p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/r2v_range_1080p",
+      "displayName": "Reference to Video · 4-30 s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "r2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 80,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/t2v_range_4k",
+      "displayName": "Text to Video · 4-30 s · 4k",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "t2v_range_4k",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 100,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "4k"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/i2v_range_4k",
+      "displayName": "Image to Video · 4-30 s · 4k",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "i2v_range_4k",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 110,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "4k"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "bytedance/doubao-seedance-2-6-261215/r2v_range_4k",
+      "displayName": "Reference to Video · 4-30 s · 4k",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 30,
+      "minDurationSeconds": 4,
+      "outputAudio": true,
+      "profileCode": "r2v_range_4k",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 120,
+      "wireParameters": {
+        "duration": "4-30",
+        "resolution": "4k"
+      }
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://www.volcengine.com/docs/82379/1330310"
+  },
+  "vendorCode": "bytedance"
+}

@@ -8,7 +8,7 @@
     "warnings": []
   },
   "generatedAt": "2026-11-26T00:00:00Z",
-  "indexSha256": "9c12cb84961999fc69f57a1c8bd6d0e67e2a68d60cf694fd0f45cf0621ad6767",
+  "indexSha256": "e7badc6f954b0fd224d19e6139ff48dff16921c2b0d7175e976775dd13583fd5",
   "schemaVersion": "1.1.0",
   "sourceAudit": {
     "errorCount": 0,
@@ -49,7 +49,7 @@
       "zhipu/cn": "e478e95639c9795426d7df95e27cb59ad5f2448814d3df1249e6bed0fc328d7b"
     },
     "officialVerificationPolicy": "476c7c209c6dff2c9bc21ac13e2bdad080d9111567e9d19dc0f930b7f3384b72",
-    "vendorSources": "9cc05e24d7b44ccebc6794391bc84ac0d26083f17d5065e81a0835653ce7c36a"
+    "vendorSources": "31d9bf4f6fcfe22894a7b3c968604391f59e92a8385472d0cec21720cd9dfd51"
   },
   "validation": {
     "issueCount": 28,
@@ -57,10 +57,10 @@
   },
   "vendorChanges": [
     {
-      "modelCount": 55,
-      "pricingFileCount": 55,
+      "modelCount": 59,
+      "pricingFileCount": 59,
       "regionCode": "cn",
-      "sha256": "cc5279f85902ea0af15841193afdb00e70bfbc9de43dd1abb646e47a2070c3ec",
+      "sha256": "6ae5e4124606d2899a943fa18a556f04767570d4f8279d15a8261f366a73b342",
       "vendorCode": "alibaba"
     },
     {
@@ -92,10 +92,10 @@
       "vendorCode": "black_forest_labs"
     },
     {
-      "modelCount": 34,
-      "pricingFileCount": 32,
+      "modelCount": 38,
+      "pricingFileCount": 36,
       "regionCode": "cn",
-      "sha256": "fb63d6f98b3e8aaa72511a766bfa4d1b997a37be4234c5122937f9b1fb210d2c",
+      "sha256": "6ecbb0e6fa0929a47821e79df5ff3d9d3d71aff80f430b1308b6684b3bb00568",
       "vendorCode": "bytedance"
     },
     {
@@ -197,10 +197,10 @@
       "vendorCode": "mureka"
     },
     {
-      "modelCount": 68,
-      "pricingFileCount": 68,
+      "modelCount": 72,
+      "pricingFileCount": 72,
       "regionCode": "global",
-      "sha256": "52d5c0ff8f6fae7f2cb3c0d949d241831e8d304b5a76da50dfd59dfa8531d7d0",
+      "sha256": "ad53c0f186ee3c8b1519c6cd35fee382f21ff889ac8cb8fef20ded2a34d864e1",
       "vendorCode": "openai"
     },
     {
@@ -260,10 +260,10 @@
       "vendorCode": "suno"
     },
     {
-      "modelCount": 18,
-      "pricingFileCount": 18,
+      "modelCount": 19,
+      "pricingFileCount": 19,
       "regionCode": "cn",
-      "sha256": "913880fa44dbfb4edecd1c5ed989e8463ca17ccb5bc294ec2016e6419578a2ec",
+      "sha256": "313904e9c55fbad767f98117fcb2cb723a00ea1383aad5bf8b693d9634c519f7",
       "vendorCode": "tencent"
     },
     {

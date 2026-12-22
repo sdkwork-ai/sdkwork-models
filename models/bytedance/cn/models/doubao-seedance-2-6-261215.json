@@ -1,0 +1,48 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "bytedance/doubao-seedance-2-6-261215",
+  "codingVisible": false,
+  "colorToken": "#dc2626",
+  "description": "Doubao Seedance 2.6 on Volcengine Ark: multimodal reference-to-video, video editing and video extension, 4–30 seconds at 720p/1080p/4K, 24 fps. Official token prices 70/77/31 CNY per 1M output tokens for 720p/1080p/4K.",
+  "displayName": "Doubao Seedance 2.6 (261215)",
+  "familyCode": "seedance",
+  "inputModalities": [
+    "text",
+    "image",
+    "video",
+    "audio"
+  ],
+  "lifecycle": "active",
+  "maxOutputSeconds": 30,
+  "modelId": "doubao-seedance-2-6-261215",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://www.volcengine.com/docs/82379/1330310"
+  },
+  "strengths": [
+    "Multimodal reference-to-video",
+    "Video editing",
+    "Video extension",
+    "First/last frame to video",
+    "Text to video"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "bytedance",
+  "vendorName": "ByteDance"
+}

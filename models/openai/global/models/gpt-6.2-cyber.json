@@ -1,0 +1,53 @@
+{
+  "apiFormat": "openai_responses",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-6.2-cyber",
+  "codingVisible": true,
+  "colorToken": "#1e3a8a",
+  "contextTokens": 1050000,
+  "description": "GPT-6.2 Cyber is OpenAI's latest cybersecurity specialist model (Cyber — Trusted Access: Daybreak), priced at $40 input / $200 output per 1M short-context tokens ($80 / $300 long context) with $2 cached input and prompt cache writes at $50 (30m) / $100 (12h).",
+  "displayName": "GPT-6.2 Cyber",
+  "familyCode": "gpt-6",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 1150,
+  "latencyP95Ms": 4200,
+  "lifecycle": "active",
+  "maxInputTokens": 922000,
+  "maxOutputTokens": 128000,
+  "modelId": "gpt-6.2-cyber",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "rankScore": "1290.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber"
+  },
+  "strengths": [
+    "Cybersecurity",
+    "Reasoning",
+    "Agents"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "trendScore": "1.000000",
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "openai",
+  "winRate": "0.996000"
+}

@@ -1,0 +1,36 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "tencent/hunyuan-role-latest",
+  "codingVisible": false,
+  "colorToken": "#0052d9",
+  "description": "Tencent Hunyuan role-play model listed as Hy-Role-Latest in the Tencent Cloud TokenHub price table; input 2.4 CNY and output 9.6 CNY per 1M tokens.",
+  "displayName": "Hunyuan Role Latest",
+  "familyCode": "hunyuan",
+  "inputModalities": [
+    "text"
+  ],
+  "lifecycle": "active",
+  "modelId": "hunyuan-role-latest",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "tencent",
+  "vendorName": "Tencent Cloud"
+}

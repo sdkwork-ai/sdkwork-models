@@ -1,0 +1,46 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "openai/tts-1",
+  "codingVisible": false,
+  "colorToken": "#6366f1",
+  "description": "Standard text-to-speech model at $15 per 1M characters. Officially deprecated with API shutdown on January 6, 2027 (notice 2026-10-01); official replacement: gpt-realtime-2.1-mini.",
+  "displayName": "TTS-1",
+  "familyCode": "gpt-tts",
+  "inputModalities": [
+    "text"
+  ],
+  "latencyP50Ms": 800,
+  "latencyP95Ms": 2500,
+  "lifecycle": "deprecated",
+  "modelId": "tts-1",
+  "officialRetirementDate": "2027-01-06",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "regionCode": "global",
+  "releaseStage": "deprecated",
+  "replacementModel": "gpt-realtime-2.1-mini",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
+  },
+  "strengths": [
+    "Text to speech",
+    "High fidelity"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "trendScore": "0.850000",
+  "usageScopes": [],
+  "vendorCode": "openai",
+  "vendorName": "OpenAI",
+  "winRate": "0.860000"
+}

@@ -100,28 +100,34 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "sortOrder": 33
       },
       {
+        "catalogKey": "openai/gpt-6.2-cyber",
+        "model": "gpt-6.2-cyber",
+        "displayName": "GPT-6.2 Cyber",
+        "sortOrder": 34
+      },
+      {
         "catalogKey": "openai/gpt-6.2-sol-healthcare",
         "model": "gpt-6.2-sol-healthcare",
         "displayName": "GPT-6.2 Sol Healthcare",
-        "sortOrder": 34
+        "sortOrder": 35
       },
       {
         "catalogKey": "openai/gpt-6.2-sol",
         "model": "gpt-6.2-sol",
         "displayName": "GPT-6.2 Sol",
-        "sortOrder": 35
+        "sortOrder": 36
       },
       {
         "catalogKey": "openai/gpt-6.3-astra-healthcare",
         "model": "gpt-6.3-astra-healthcare",
         "displayName": "GPT-6.3 Astra Healthcare",
-        "sortOrder": 36
+        "sortOrder": 37
       },
       {
         "catalogKey": "openai/gpt-6.3-astra",
         "model": "gpt-6.3-astra",
         "displayName": "GPT-6.3 Astra",
-        "sortOrder": 37
+        "sortOrder": 38
       }
     ],
     "sortOrder": 0,
@@ -415,13 +421,13 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "catalogKey": "tencent/hy4-flash",
         "model": "hy4-flash",
         "displayName": "Hy4 flash",
-        "sortOrder": 13
+        "sortOrder": 14
       },
       {
         "catalogKey": "tencent/hy4",
         "model": "hy4",
         "displayName": "Hy4",
-        "sortOrder": 15
+        "sortOrder": 16
       }
     ],
     "sortOrder": 13,

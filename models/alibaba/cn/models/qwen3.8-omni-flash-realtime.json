@@ -1,0 +1,54 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "alibaba/qwen3.8-omni-flash-realtime",
+  "codingVisible": true,
+  "colorToken": "#2563eb",
+  "contextTokens": 1000000,
+  "description": "Qwen3.8-Omni-Flash-Realtime 实时全模态模型，支持文本/图片/视频与音频输入及文本/音频输出；输入文本/图片/视频 1.5 元、音频输入 6 元、输出文本 4.5 元、输出音频 12 元每百万 Token。",
+  "displayName": "Qwen3.8 Omni Flash Realtime",
+  "familyCode": "qwen-omni",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+  ],
+  "latencyP50Ms": 800,
+  "latencyP95Ms": 2600,
+  "lifecycle": "active",
+  "maxInputTokens": 991808,
+  "maxOutputTokens": 131072,
+  "modelId": "qwen3.8-omni-flash-realtime",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/billing"
+  },
+  "strengths": [
+    "Native omni-modal",
+    "1M context",
+    "Audio understanding",
+    "Video understanding"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

@@ -1,0 +1,38 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "embedding"
+  ],
+  "catalogKey": "bytedance/doubao-embedding-vision-251215",
+  "codingVisible": false,
+  "colorToken": "#dc2626",
+  "description": "Doubao Embedding Vision on Volcengine Ark for video, text and image embedding; text input 0.70 CNY per 1M tokens and image input 1.80 CNY per 1M tokens (max 1,312 tokens per image).",
+  "displayName": "Doubao Embedding Vision (251215)",
+  "familyCode": "doubao-embedding",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "modelId": "doubao-embedding-vision-251215",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "embedding",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-22T00:00:00Z",
+    "sourceUrl": "https://www.volcengine.com/docs/82379/1330310"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "bytedance",
+  "vendorName": "ByteDance"
+}
