@@ -1157,7 +1157,7 @@ struct EndpointDescriptor {
 /// was planned on an OpenAI-compatible endpoint even though the catalog declares
 /// `google_gemini` and the cloud router's classifier
 /// (`provider_native_classifier.rs`) would replay it to
-/// `/v1beta/models/{model}:generateImages`.
+/// `/v1beta/models/{model}:predict`.
 ///
 /// Keys are the *catalog* `vendorCode` (the model's own `vendorCode`), which is
 /// not always the account-side/endpoint-side vendor name — `google` publishes
@@ -1178,7 +1178,7 @@ fn vendor_native_image_descriptor(vendor_code: &str) -> Option<EndpointDescripto
             protocol_code: "vendor_native",
             display_name: "Gemini Image Generation",
             method: "POST",
-            path_template: "/v1beta/models/{model}:generateImages",
+            path_template: "/v1beta/models/{model}:predict",
             streaming_supported: false,
             sort_order: 440,
         },
@@ -1290,7 +1290,7 @@ fn model_image_endpoint_descriptor(model: &ModelInfo) -> EndpointDescriptor {
             protocol_code: "vendor_native",
             display_name: "Gemini Image Generation",
             method: "POST",
-            path_template: "/v1beta/models/{model}:generateImages",
+            path_template: "/v1beta/models/{model}:predict",
             streaming_supported: false,
             sort_order: 440,
         });
@@ -1343,7 +1343,7 @@ fn vendor_native_video_descriptor(vendor_code: &str) -> Option<EndpointDescripto
             protocol_code: "vendor_native",
             display_name: "Gemini Video Generation",
             method: "POST",
-            path_template: "/v1beta/models/{model}:generateVideos",
+            path_template: "/v1beta/models/{model}:predictLongRunning",
             streaming_supported: false,
             sort_order: 460,
         },
@@ -1443,7 +1443,7 @@ fn vendor_native_video_descriptor(vendor_code: &str) -> Option<EndpointDescripto
             protocol_code: "vendor_native",
             display_name: "Luma Video Generation",
             method: "POST",
-            path_template: "/dream-machine/v1/generations",
+            path_template: "/dream-machine/v1/generations/video",
             streaming_supported: false,
             sort_order: 640,
         },
@@ -1546,7 +1546,7 @@ fn model_video_endpoint_descriptor(model: &ModelInfo) -> EndpointDescriptor {
             protocol_code: "vendor_native",
             display_name: "Gemini Video Generation",
             method: "POST",
-            path_template: "/v1beta/models/{model}:generateVideos",
+            path_template: "/v1beta/models/{model}:predictLongRunning",
             streaming_supported: false,
             sort_order: 460,
         });
@@ -3017,7 +3017,7 @@ mod tests {
     /// `model_endpoint_descriptor`, so a `google/gemini-3-pro-image` request was
     /// planned against an OpenAI-compatible route while the cloud router's
     /// classifier would have replayed it to
-    /// `/v1beta/models/{model}:generateImages`. The two halves of the chain
+    /// `/v1beta/models/{model}:predict`. The two halves of the chain
     /// disagreed about which `api_code` an image request carries.
     #[test]
     fn image_models_bind_to_their_vendor_native_endpoint() {
@@ -3289,7 +3289,7 @@ mod tests {
             ),
             (
                 "gemini.image_generation",
-                "/v1beta/models/{model}:generateImages",
+                "/v1beta/models/{model}:predict",
             ),
             ("gemini.live", "/v1beta/live/sessions"),
             (
@@ -3302,7 +3302,7 @@ mod tests {
             ),
             (
                 "gemini.video_generation",
-                "/v1beta/models/{model}:generateVideos",
+                "/v1beta/models/{model}:predictLongRunning",
             ),
             (
                 "gemini.video_task_query",
@@ -3325,7 +3325,7 @@ mod tests {
             ("kling.avatar", "/v1/videos/avatar/image2video"),
             ("kling.image_generation", "/v1/images/generations"),
             ("kling.image_to_video", "/v1/videos/image2video"),
-            ("kling.motion_control", "/v1/videos/motion-control"),
+            ("kling.motion_control", "/motion-control/kling-2.6"),
             ("kling.task_query", "/v1/videos/text2video/{taskId}"),
             ("kling.text_to_video", "/v1/videos/text2video"),
             ("meituan.anthropic_messages", "/v1/messages"),
@@ -3403,13 +3403,13 @@ mod tests {
             ),
             (
                 "alibaba.speech",
-                "/api/v1/services/audio/tts/speechsynthesizer",
+                "/api/v1/services/aigc/multimodal-generation/generation",
             ),
             ("minimax.text_to_speech", "/v1/t2a_v2"),
             ("bytedance.speech", "/api/v3/tts/unidirectional"),
             ("baidu.chat_completions", "/v2/chat/completions"),
             ("deepseek.chat_completions", "/v1/chat/completions"),
-            ("luma_ai.video_generation", "/dream-machine/v1/generations"),
+            ("luma_ai.video_generation", "/dream-machine/v1/generations/video"),
             (
                 "luma_ai.video_generation_task_query",
                 "/dream-machine/v1/generations/{id}",
@@ -3424,7 +3424,7 @@ mod tests {
             // MiniMax's media surface: a synchronous image endpoint, the video
             // task submit, and the two retrieval steps that turn the query's
             // `file_id` into a download URL.
-            ("minimax.image_generation", "/v1/image_generation"),
+            ("minimax.image_generation", "/v1/images/generations"),
             ("minimax.video_generation", "/v1/video_generation"),
             (
                 "minimax.video_generation_task_query",
