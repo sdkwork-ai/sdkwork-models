@@ -3259,6 +3259,7 @@ mod tests {
     fn every_capability_binds_only_to_a_declared_vendor_native_endpoint() {
         const DECLARED_VENDOR_NATIVE_ENDPOINTS: &[(&str, &str)] = &[
             ("alibaba.anthropic_messages", "/v1/messages"),
+            ("baidu.anthropic_messages", "/v1/messages"),
             ("anthropic.claude_code", "/v1/claude-code/sessions"),
             ("anthropic.count_tokens", "/v1/messages/count_tokens"),
             ("anthropic.files", "/v1/files"),
@@ -3310,6 +3311,7 @@ mod tests {
             ),
             // ByteDance's catalog surface (Volcengine Ark), separate from
             // `jimeng` — see the split note on `vendor_native_video_descriptor`.
+            ("bytedance.anthropic_messages", "/v1/messages"),
             ("bytedance.image_generation", "/api/v3/images/generations"),
             (
                 "bytedance.task_query",
@@ -3329,6 +3331,7 @@ mod tests {
             ("kling.task_query", "/v1/videos/text2video/{taskId}"),
             ("kling.text_to_video", "/v1/videos/text2video"),
             ("meituan.anthropic_messages", "/v1/messages"),
+            ("minimax.anthropic_messages", "/v1/messages"),
             ("minimax.music_generation", "/v1/music_generation"),
             ("moonshot.anthropic_messages", "/v1/messages"),
             ("runway.image_generation", "/v1/text_to_image"),
@@ -3544,8 +3547,11 @@ mod tests {
             // classifier, not bound. Same shape as `anthropic.messages` and
             // `anthropic.claude_code` above.
             "alibaba.anthropic_messages",
+            "baidu.anthropic_messages",
+            "bytedance.anthropic_messages",
             "deepseek.anthropic_messages",
             "meituan.anthropic_messages",
+            "minimax.anthropic_messages",
             "moonshot.anthropic_messages",
             "stepfun.anthropic_messages",
             "tencent.anthropic_messages",
@@ -3648,6 +3654,12 @@ mod tests {
             // catalog carries no Alibaba audio model yet, so no model binds to
             // it; it is an explicit-entry surface.
             "alibaba.speech",
+            // Instant voice cloning (`POST /v1/voices/add`) is a real upstream
+            // action that no model's `primaryCapability` selects: a catalog
+            // model describes a generation surface, while cloning is driven
+            // explicitly by api code. It therefore stays an explicit-entry
+            // surface and must be told to the closure guard.
+            "elevenlabs.voices_add",
             "deepseek.chat_completions",
             "meituan.chat_completions",
             "moonshot.chat_completions",
