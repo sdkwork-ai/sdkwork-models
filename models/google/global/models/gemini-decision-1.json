@@ -1,5 +1,5 @@
 {
-  "apiFormat": "google_gemini",
+  "apiFormat": "openai_compatible",
   "capabilities": [
     "decision"
   ],

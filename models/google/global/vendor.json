@@ -18,7 +18,8 @@
     "image",
     "music",
     "reasoning",
-    "video"
+    "video",
+    "decision"
   ],
   "clientApiCompatibility": {
     "claude_code": {

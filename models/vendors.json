@@ -284,6 +284,7 @@
       "capabilities": [
         "audio",
         "chat",
+        "decision",
         "embedding",
         "image",
         "music",
@@ -351,7 +352,8 @@
             "image",
             "music",
             "reasoning",
-            "video"
+            "video",
+            "decision"
           ],
           "clientApiCompatibility": {
             "claude_code": {

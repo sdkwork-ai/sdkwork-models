@@ -1065,6 +1065,7 @@ async fn import_model_api_endpoints(
         .bind(item.provider_native_model)
         .bind(item.default_parameters)
         .bind(item.supports_streaming)
+        .bind(item.supported)
         .bind(item.sort_order)
         .bind(row_id)
         .execute(&mut *conn)

@@ -715,6 +715,7 @@ pub(crate) struct CatalogModelApiEndpointProjection {
     pub model: String,
     pub vendor_code: String,
     pub endpoint_code: String,
+    pub supported: bool,
     pub provider_native_model: String,
     pub default_parameters: String,
     pub supports_streaming: bool,
@@ -930,6 +931,7 @@ pub(crate) fn catalog_model_api_endpoint_projections(
                 model: model.model_id.clone(),
                 vendor_code: model.vendor_code.clone(),
                 endpoint_code: endpoint.endpoint_code.to_owned(),
+                supported: model_endpoint_supports_declared_protocol(model, &endpoint),
                 provider_native_model: model.model_id.clone(),
                 default_parameters: "{}".to_owned(),
                 supports_streaming: model.supports_streaming,
@@ -1976,8 +1978,33 @@ fn vendor_native_chat_descriptor(vendor_code: &str) -> Option<EndpointDescriptor
     Some(descriptor)
 }
 
+fn model_endpoint_supports_declared_protocol(
+    model: &ModelInfo,
+    endpoint: &EndpointDescriptor,
+) -> bool {
+    endpoint.protocol_code == model.api_format
+        && (endpoint.protocol_code != "vendor_native"
+            || model.primary_capability == "decision"
+                && model.vendor_code.trim() == "typesafe"
+                && endpoint.endpoint_code == "typesafe.systemone"
+            || model.primary_capability == "chat"
+                && model.vendor_code.trim() == "baidu"
+                && endpoint.endpoint_code == "baidu.chat_completions")
+}
+
 fn model_endpoint_descriptor(model: &ModelInfo) -> EndpointDescriptor {
     match model.primary_capability.as_str() {
+        "decision" if model.api_format == "vendor_native" => {
+            vendor_native_chat_descriptor(model.vendor_code.trim()).unwrap_or(EndpointDescriptor {
+                endpoint_code: "openai.chat_completions",
+                protocol_code: "openai_compatible",
+                display_name: "OpenAI Chat Completions",
+                method: "POST",
+                path_template: "/v1/chat/completions",
+                streaming_supported: model.supports_streaming,
+                sort_order: 10,
+            })
+        }
         "image" => model_image_endpoint_descriptor(model),
         "audio" => model_audio_endpoint_descriptor(model),
         "music" => model_music_endpoint_descriptor(model),
@@ -3514,9 +3541,8 @@ mod tests {
         const VENDOR_ALIASES: &[&str] = &["gemini", "kling", "jimeng"];
         const API_FORMATS: &[&str] = &["vendor_native", "google_gemini", "openai_compatible"];
         const NATIVE_CAPABILITIES: &[(&str, &[&str], &[&str])] = &[
-            // `chat` is swept only because `baidu` publishes a
-            // `vendor_native` chat surface; every other vendor stays generic.
             ("chat", &["text"], &["text"]),
+            ("decision", &["text"], &["text"]),
             ("image", &["text"], &["image"]),
             ("video", &["text"], &["video"]),
             ("audio", &["text"], &["audio"]),
@@ -3605,6 +3631,7 @@ mod tests {
             "luma_ai.video_generation_task_query",
             "mureka.music_generation_task_query",
             "pixverse.video_generation_task_query",
+            "typesafe.systemone",
             "zhipu.video_generation_task_query",
             // MiniMax's video read-back pair, plus its image door. The query and
             // the file retrieve are reached only by a caller holding a task id /
