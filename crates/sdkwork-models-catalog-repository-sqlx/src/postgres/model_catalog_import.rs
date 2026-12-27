@@ -252,7 +252,7 @@ async fn deactivate_catalog_model_resources_not_in(
 
 #[cfg(test)]
 mod tests {
-    use super::CATALOG_MODEL_RESOURCE_TYPES;
+    use super::{CATALOG_MODEL_RESOURCE_TYPES, MODEL_API_ENDPOINT_IMPORT_SQL};
 
     #[test]
     fn catalog_refresh_retires_only_model_scoped_resources() {
@@ -263,6 +263,22 @@ mod tests {
                 "{shared_routing_resource} is a shared routing declaration and must survive vendor-scoped model sync"
             );
         }
+    }
+
+    #[test]
+    fn model_api_endpoint_import_binds_streaming_supported_sort_order_and_id() {
+        let values_clause = MODEL_API_ENDPOINT_IMPORT_SQL
+            .split("VALUES")
+            .nth(1)
+            .and_then(|value| value.split("ON CONFLICT").next())
+            .expect("model API endpoint import must contain a VALUES clause");
+        let values_clause = values_clause
+            .split_whitespace()
+            .collect::<Vec<_>>()
+            .join(" ");
+
+        assert!(values_clause.contains("$14::jsonb, $15, $16, $17, $18)"));
+        assert!(!values_clause.contains(", true, $16"));
     }
 }
 
@@ -1024,28 +1040,7 @@ async fn import_model_api_endpoints(
             "sdk-model-endpoint",
             &[&item.catalog_key, &item.endpoint_code],
         );
-        sqlx::query(
-            r#"
-            INSERT INTO ai_model_api_endpoint
-                (uuid, tenant_id, organization_id, data_scope, status, metadata, model_id, catalog_key, model, vendor_code, api_endpoint_id, endpoint_code, provider_native_model, default_parameters, supports_streaming, supported, sort_order, id)
-            VALUES
-                ($1, $2, $3, $4, $5, $6::jsonb, $7, $8, $9, $10, $11, $12, $13, $14::jsonb, $15, true, $16, $17)
-            ON CONFLICT(tenant_id, organization_id, catalog_key, endpoint_code) DO UPDATE SET
-                model_id = excluded.model_id,
-                model = excluded.model,
-                vendor_code = excluded.vendor_code,
-                api_endpoint_id = excluded.api_endpoint_id,
-                provider_native_model = excluded.provider_native_model,
-                default_parameters = excluded.default_parameters,
-                supports_streaming = excluded.supports_streaming,
-                supported = excluded.supported,
-                sort_order = excluded.sort_order,
-                metadata = excluded.metadata,
-                deleted_at = NULL,
-                deleted_by = NULL,
-                status = excluded.status
-            "#,
-        )
+        sqlx::query(MODEL_API_ENDPOINT_IMPORT_SQL)
         .bind(item.uuid)
         .bind(SYSTEM_TENANT_ID)
         .bind(SYSTEM_ORGANIZATION_ID)
@@ -1073,6 +1068,27 @@ async fn import_model_api_endpoints(
     }
     Ok(())
 }
+
+const MODEL_API_ENDPOINT_IMPORT_SQL: &str = r#"
+            INSERT INTO ai_model_api_endpoint
+                (uuid, tenant_id, organization_id, data_scope, status, metadata, model_id, catalog_key, model, vendor_code, api_endpoint_id, endpoint_code, provider_native_model, default_parameters, supports_streaming, supported, sort_order, id)
+            VALUES
+                ($1, $2, $3, $4, $5, $6::jsonb, $7, $8, $9, $10, $11, $12, $13, $14::jsonb, $15, $16, $17, $18)
+            ON CONFLICT(tenant_id, organization_id, catalog_key, endpoint_code) DO UPDATE SET
+                model_id = excluded.model_id,
+                model = excluded.model,
+                vendor_code = excluded.vendor_code,
+                api_endpoint_id = excluded.api_endpoint_id,
+                provider_native_model = excluded.provider_native_model,
+                default_parameters = excluded.default_parameters,
+                supports_streaming = excluded.supports_streaming,
+                supported = excluded.supported,
+                sort_order = excluded.sort_order,
+                metadata = excluded.metadata,
+                deleted_at = NULL,
+                deleted_by = NULL,
+                status = excluded.status
+            "#;
 
 async fn import_ai_resources(
     conn: &mut PgConnection,
