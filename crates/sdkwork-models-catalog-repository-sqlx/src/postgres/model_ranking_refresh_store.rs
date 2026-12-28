@@ -90,7 +90,25 @@ async fn refresh_model_rankings(
         .begin()
         .await
         .map_err(|error| store_error("failed to begin model ranking refresh transaction", error))?;
+    // The ranking aggregate is a bounded batch read; JIT compilation costs
+    // more than the scan itself and previously pushed the legacy usage branch
+    // past the 30-second pool statement guard.
+    sqlx::query("SET LOCAL jit = off")
+        .execute(&mut *tx)
+        .await
+        .map_err(|error| store_error("model ranking refresh transaction configuration", error))?;
+    // The planner otherwise picks a nested loop that rescans the usage append
+    // once per catalog model; hash joins keep this bounded aggregate near one
+    // second instead of tripping the 30-second statement guard.
+    sqlx::query("SET LOCAL enable_nestloop = off")
+        .execute(&mut *tx)
+        .await
+        .map_err(|error| store_error("model ranking refresh transaction configuration", error))?;
     let rows = load_ranking_aggregates(&mut tx, &command, snapshot_period_code, limit).await?;
+    sqlx::query("SET LOCAL enable_nestloop = on")
+        .execute(&mut *tx)
+        .await
+        .map_err(|error| store_error("model ranking refresh transaction configuration", error))?;
     if rows.is_empty() {
         tx.commit().await.map_err(|error| {
             store_error(
@@ -333,6 +351,10 @@ async fn load_ranking_aggregates(
               AND d.status = 1
               AND d.decision_status = 'rated'
               AND d.billability = 'chargeable'
+              AND ($1 <= 0 OR c.tenant_id = $1)
+              AND ($2 <= 0 OR c.organization_id = $2)
+              AND c.charged_at >= $6::timestamp AT TIME ZONE 'UTC'
+              AND c.charged_at < $7::timestamp AT TIME ZONE 'UTC'
             UNION ALL
             SELECT
                 legacy.id,
@@ -349,6 +371,10 @@ async fn load_ranking_aggregates(
             FROM ai_metering_usage legacy
             WHERE legacy.status = 1
               AND COALESCE(legacy.customer_charge_amount, 0) > 0
+              AND ($1 <= 0 OR legacy.tenant_id = $1)
+              AND ($2 <= 0 OR legacy.organization_id = $2)
+              AND legacy.occurred_at >= $6::timestamp AT TIME ZONE 'UTC'
+              AND legacy.occurred_at < $7::timestamp AT TIME ZONE 'UTC'
               AND NOT EXISTS (
                   SELECT 1
                   FROM cloudrouter_rating_decision current_decision
