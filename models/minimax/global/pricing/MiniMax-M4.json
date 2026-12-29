@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "minimax",
-  "regionCode": "global",
   "catalogKey": "minimax/MiniMax-M4",
-  "modelId": "MiniMax-M4",
   "currency": "USD",
+  "modelId": "MiniMax-M4",
   "prices": [
     {
       "billability": "chargeable",
@@ -28,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "0.800000",
@@ -56,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "3.100000",
@@ -84,11 +81,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "0.050000",
       "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "minimax"
 }

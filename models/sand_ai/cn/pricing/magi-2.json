@@ -32,7 +32,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-21T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.sand.ai/docs/model-pricing/"
       },
       "tierCode": "res_1080p",
@@ -52,9 +52,10 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-11-25T00:00:00Z",
-      "evidence": "Sand.ai 官方发布口径：Batch API 每秒 0.3 元，为标准 API 0.5 元/秒的 6 折。",
+      "evidence": "Sand.ai 官方 Model & Pricing 页公示 Batch API 0.05 USD/s（实时 API 0.08 USD/s）；CN 刊例按 0.5 CNY/s 实时价对应 0.3 CNY/s 批量价，批量计费规则见 platform.sand.ai/docs/batches/（按实际派发条目结算，失败与过期全额退款）。",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "官方中文发布口径：MAGI-2 1080p Batch API 0.3 元/秒（含同步音频）；平台英文站仅公示 USD 单价 0.05 USD/s，CNY 价以中文发布说明为准。",
       "operationCode": "video.generate",
       "priceBookCode": "models.sand_ai.cn.official",
       "priceId": "sand-ai-cn-magi-2-second-1080p-batch",
@@ -68,7 +69,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-21T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://36kr.com/p/4106125289096966"
       },
       "tierCode": "batch",

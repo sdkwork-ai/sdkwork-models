@@ -1,6 +1,13 @@
 {
   "catalogKey": "black_forest_labs/flux-2-klein-9b",
   "currency": "USD",
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "imageEditFromUsdPerMegapixel": "0.017",
+    "materialization": "Only image.generate is materialized; image.edit operationCode is unverified.",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing#flux2-models",
+    "textToImageFromUsdPerMegapixel": "0.015"
+  },
   "modelId": "flux-2-klein-9b",
   "prices": [
     {
@@ -22,43 +29,36 @@
       "productCode": "models.black_forest_labs.image",
       "quantityAggregation": "sum",
       "quantityStep": "0.001",
-      "rateHash": "26b605afd9452ff52bb8150fe23984dfad366fedc9581182b599689f6d2d5af0",
+      "rateHash": "299cd127a6b0c9804362046501c3f39b41479a73e9894093d4bfbc89b3d484d7",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
       },
-      "unitPrice": "0.015000",
-      "unitSize": "1",
       "tiers": [
         {
-          "tierCode": "first_megapixel",
+          "flatAmount": "0",
           "lowerBound": "0",
-          "upperBound": "1",
-          "unitSize": "1",
+          "tierCode": "first_megapixel",
           "unitPrice": "0.015000",
-          "flatAmount": "0"
+          "unitSize": "1",
+          "upperBound": "1"
         },
         {
-          "tierCode": "additional_megapixel",
+          "flatAmount": "0",
           "lowerBound": "1",
-          "upperBound": null,
-          "unitSize": "1",
+          "tierCode": "additional_megapixel",
           "unitPrice": "0.002000",
-          "flatAmount": "0"
+          "unitSize": "1",
+          "upperBound": null
         }
-      ]
+      ],
+      "unitPrice": "0.015000",
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",
   "schemaVersion": "2.0.0",
-  "vendorCode": "black_forest_labs",
-  "evidence": {
-    "checkedAt": "2026-12-10T00:00:00Z",
-    "textToImageFromUsdPerMegapixel": "0.015",
-    "imageEditFromUsdPerMegapixel": "0.017",
-    "materialization": "Only image.generate is materialized; image.edit operationCode is unverified.",
-    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing#flux2-models"
-  }
+  "vendorCode": "black_forest_labs"
 }

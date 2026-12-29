@@ -21,15 +21,15 @@
       "productCode": "models.alibaba.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "6a939e8ab58b49d1ea53ced7b8974e3fcd445f242452d5483dadbaedbd4d846f",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-recognition/"
       },
       "unitPrice": "6.000000",
-      "unitSize": "1000000",
-      "rateHash": "6a939e8ab58b49d1ea53ced7b8974e3fcd445f242452d5483dadbaedbd4d846f"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -49,15 +49,15 @@
       "productCode": "models.alibaba.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "5b09f67f7afb5b42f0abdb3d37caa873c914568998f84a863bdaa6b4221f6d3a",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-recognition/"
       },
       "unitPrice": "4.500000",
-      "unitSize": "1000000",
-      "rateHash": "5b09f67f7afb5b42f0abdb3d37caa873c914568998f84a863bdaa6b4221f6d3a"
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "cn",

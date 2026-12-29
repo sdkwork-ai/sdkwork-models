@@ -16,7 +16,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -41,7 +41,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -66,7 +66,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -91,7 +91,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -116,7 +116,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -141,7 +141,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -166,7 +166,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -180,6 +180,7 @@
     },
     {
       "catalogKey": "zhipu/_catalog_dynamic",
+      "description": "GLM-TTS-Clone 克隆音色在运行时通过官方声音复刻接口解析。",
       "displayName": "GLM-TTS Cloned Voice Library",
       "gender": "unspecified",
       "lifecycle": "active",
@@ -191,7 +192,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/"
       },
       "supportedLocales": [
@@ -201,8 +202,7 @@
       "vendorCode": "zhipu",
       "voiceId": "_catalog_dynamic",
       "voiceKind": "cloned",
-      "wireParameter": "voice",
-      "description": "GLM-TTS-Clone 克隆音色在运行时通过官方声音复刻接口解析。"
+      "wireParameter": "voice"
     }
   ]
 }

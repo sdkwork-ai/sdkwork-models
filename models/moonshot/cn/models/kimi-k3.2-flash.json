@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "moonshot/kimi-k3.2-flash",
+  "codingVisible": true,
+  "colorToken": "#334155",
+  "contextTokens": 1048576,
+  "description": "Kimi K3.2 Flash：Kimi 首个 Flash 模型，支持 100 万 token 上下文与原生图片、视频输入，面向文档处理、信息抽取等高频任务及实时助手、浏览器操作等低延迟场景。官方定价 CNY 2.00 输入 / 8.00 输出 / 0.04 缓存命中 / 2.00 缓存写入 5min / 4.00 缓存写入 1h（每百万 Tokens）。官方批量推理（60% 标准价）仅适用于 kimi-k3.1-pro 与 kimi-k3，不含本模型。",
+  "displayName": "Kimi K3.2 Flash",
+  "familyCode": "kimi",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1048576,
+  "maxOutputTokens": 131072,
+  "modelId": "kimi-k3.2-flash",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://platform.kimi.com/docs/models"
+  },
+  "strengths": [
+    "Flash latency",
+    "Native multimodal",
+    "1M context",
+    "Document extraction",
+    "Real-time assistants"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "moonshot",
+  "vendorName": "Moonshot Kimi"
+}

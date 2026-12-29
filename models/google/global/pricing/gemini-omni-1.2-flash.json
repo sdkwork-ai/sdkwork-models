@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "1.500000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "9.000000",
@@ -81,7 +81,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "0.070000",
@@ -100,9 +100,12 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Omni 1.2 Flash video output price: $12 per 1M tokens; text output remains $9.",
       "meterCode": "video_output_token",
       "minimumQuantity": "0",
       "operationCode": "video.generate",
+      "outputType": "video",
       "priceBookCode": "models.google.global.official",
       "priceId": "google-gemini-omni-1.2-flash-video-output",
       "priceSide": "official",
@@ -115,14 +118,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "12.000000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "outputType": "video",
-      "evidence": "Official Omni 1.2 Flash video output price: $12 per 1M tokens; text output remains $9."
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

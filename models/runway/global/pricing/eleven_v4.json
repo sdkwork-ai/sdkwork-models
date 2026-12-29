@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "runway",
-  "regionCode": "global",
   "catalogKey": "runway/eleven_v4",
-  "modelId": "eleven_v4",
   "currency": "USD",
+  "modelId": "eleven_v4",
   "prices": [
     {
       "billability": "chargeable",
@@ -16,6 +13,7 @@
       "effectiveTo": null,
       "meterCode": "tts_input_character",
       "minimumQuantity": "0",
+      "notes": "5 credits per 1,000 characters after 2026-10-12 PT; minimum 1 credit/request.",
       "operationCode": "speech.synthesize",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-eleven_v4-character",
@@ -29,12 +27,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
       "unitPrice": "0.050000",
-      "unitSize": "1000",
-      "notes": "5 credits per 1,000 characters after 2026-10-12 PT; minimum 1 credit/request."
+      "unitSize": "1000"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
 }

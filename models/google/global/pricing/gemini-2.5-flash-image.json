@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "0.300000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "0.039000",
@@ -66,6 +66,8 @@
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official text output price $2.50 per 1M tokens. Existing image_result $0.039 per image is retained and not duplicated.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -81,13 +83,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "2.500000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official text output price $2.50 per 1M tokens. Existing image_result $0.039 per image is retained and not duplicated."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -102,6 +102,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-07-02T00:00:00Z",
+      "evidence": "Official Google Batch API rate per official pricing page.",
       "meterCode": "image_result",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -117,13 +118,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
-      "unitPrice": "0.019500",
-      "unitSize": "1",
       "tierCode": "batch",
-      "evidence": "Official Google Batch API rate per official pricing page."
+      "unitPrice": "0.019500",
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -138,6 +138,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Google Batch API rate per official pricing page.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -153,14 +155,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
+      "tierCode": "batch",
       "unitPrice": "1.250000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official Google Batch API rate per official pricing page.",
-      "tierCode": "batch"
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

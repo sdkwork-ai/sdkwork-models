@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "zhipu",
-  "regionCode": "cn",
   "catalogKey": "zhipu/glm-4.7-flash",
-  "modelId": "glm-4.7-flash",
   "currency": "CNY",
+  "modelId": "glm-4.7-flash",
   "prices": [
     {
       "billability": "unknown",
@@ -15,6 +12,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
+      "notes": "Official price table: input, output and cache hit are free.",
       "operationCode": "inference.generate",
       "priceBookCode": "models.zhipu.cn.official",
       "priceId": "zhipu-cn-glm-4.7-flash-input",
@@ -28,12 +26,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
       },
       "unitPrice": "0.000000",
-      "unitSize": "1000000",
-      "notes": "Official price table: input, output and cache hit are free."
+      "unitSize": "1000000"
     },
     {
       "billability": "unknown",
@@ -44,6 +41,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
+      "notes": "Official price table: input, output and cache hit are free.",
       "operationCode": "inference.generate",
       "priceBookCode": "models.zhipu.cn.official",
       "priceId": "zhipu-cn-glm-4.7-flash-output",
@@ -57,12 +55,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
       },
       "unitPrice": "0.000000",
-      "unitSize": "1000000",
-      "notes": "Official price table: input, output and cache hit are free."
+      "unitSize": "1000000"
     },
     {
       "billability": "unknown",
@@ -73,6 +70,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
+      "notes": "Official price table: input, output and cache hit are free.",
       "operationCode": "inference.generate",
       "priceBookCode": "models.zhipu.cn.official",
       "priceId": "zhipu-cn-glm-4.7-flash-cache-read",
@@ -86,12 +84,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing"
       },
       "unitPrice": "0.000000",
-      "unitSize": "1000000",
-      "notes": "Official price table: input, output and cache hit are free."
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "zhipu"
 }

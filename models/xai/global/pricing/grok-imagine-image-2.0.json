@@ -31,12 +31,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "low_1k",
       "unitPrice": "0.040000",
-      "unitSize": "1",
-      "tierCode": "low_1k"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -66,12 +66,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "medium_1k",
       "unitPrice": "0.060000",
-      "unitSize": "1",
-      "tierCode": "medium_1k"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -102,12 +102,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "low_1_5k",
       "unitPrice": "0.050000",
-      "unitSize": "1",
-      "tierCode": "low_1_5k"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -138,12 +138,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "medium_1_5k",
       "unitPrice": "0.070000",
-      "unitSize": "1",
-      "tierCode": "medium_1_5k"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -173,12 +173,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "low_2k",
       "unitPrice": "0.060000",
-      "unitSize": "1",
-      "tierCode": "low_2k"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -208,12 +208,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "medium_2k",
       "unitPrice": "0.080000",
-      "unitSize": "1",
-      "tierCode": "medium_2k"
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",

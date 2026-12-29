@@ -1,0 +1,45 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "decision"
+  ],
+  "catalogKey": "typesafe/jev-1.16.0",
+  "codingVisible": false,
+  "contextTokens": 65536,
+  "description": "Jev 1.16 (`jev-1.16.0`) is TypeSafe's first LTSafe model, launched December 16, 2026 with a guaranteed 24-month lifespan through at least December 16, 2028 and at least 12 months' retirement notice. Served via `POST https://api.typesafe.ai/v1/systemone`; typed questions Choice / Score / Noul / Box, text + PNG/JPEG image input, default 64k per-request / 32k per-question context (262k with TypeSafe-Danger-Zone-Long-Context header). Input tokens $0.021 / Mtok introductory rate through December 31, 2026 UTC (50% off), then $0.042 / Mtok standard rate from January 1, 2027 00:00 UTC; output tokens free. US-only endpoint api.us.typesafe.ai costs 1.1x.",
+  "displayName": "Jev 1.16",
+  "familyCode": "jev",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 32768,
+  "modelId": "jev-1.16.0",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "decision",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://docs.typesafe.ai/models"
+  },
+  "strengths": [
+    "LTSafe 24-month support",
+    "Improved long-context handling",
+    "Typed decisions",
+    "Calibrated confidence",
+    "Parallel questions"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "typesafe",
+  "vendorName": "TypeSafe AI"
+}

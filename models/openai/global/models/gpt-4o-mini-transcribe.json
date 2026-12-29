@@ -14,7 +14,9 @@
     "audio"
   ],
   "lifecycle": "deprecated",
+  "maxOutputTokens": 2000,
   "modelId": "gpt-4o-mini-transcribe",
+  "officialRetirementDate": "2027-02-26",
   "outputModalities": [
     "text"
   ],
@@ -26,7 +28,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
@@ -38,7 +40,5 @@
   "supportsTools": false,
   "usageScopes": [],
   "vendorCode": "openai",
-  "vendorName": "OpenAI",
-  "officialRetirementDate": "2027-02-26",
-  "maxOutputTokens": 2000
+  "vendorName": "OpenAI"
 }

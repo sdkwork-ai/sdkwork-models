@@ -13,7 +13,7 @@
       "protocolCodes": [],
       "resourceCodes": [],
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://sdkwork.cloud/standards/sdkwork-models/client-api-compatibility"
       },
       "supportStatus": "unsupported"
@@ -26,7 +26,7 @@
       "protocolCodes": [],
       "resourceCodes": [],
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://sdkwork.cloud/standards/sdkwork-models/client-api-compatibility"
       },
       "supportStatus": "unsupported"
@@ -39,7 +39,7 @@
       "protocolCodes": [],
       "resourceCodes": [],
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://sdkwork.cloud/standards/sdkwork-models/client-api-compatibility"
       },
       "supportStatus": "unsupported"
@@ -48,7 +48,7 @@
   "countryRegion": "US",
   "description": "Suno music model vendor.",
   "displayName": "Suno",
-  "docsUrl": "https://suno.com/api",
+  "docsUrl": "https://suno.com/docs",
   "legalName": "Suno",
   "marketScope": "global",
   "modelFamilies": [
@@ -62,8 +62,8 @@
   "schemaVersion": "1.0.0",
   "sortOrder": 160,
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
-    "sourceUrl": "https://suno.com/api"
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://suno.com/docs"
   },
   "supportedProtocols": [
     "vendor_native"

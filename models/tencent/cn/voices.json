@@ -5,6 +5,7 @@
   "voices": [
     {
       "catalogKey": "tencent/_catalog_dynamic",
+      "description": "腾讯云 TokenHub Tenlai TTS 音色在运行时按官方语音类型列表解析。",
       "displayName": "Tencent TenLai TTS Voice Library",
       "gender": "unspecified",
       "lifecycle": "active",
@@ -16,7 +17,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.tencent.com/document/product/1823/130051"
       },
       "supportedLocales": [
@@ -26,8 +27,7 @@
       "vendorCode": "tencent",
       "voiceId": "_catalog_dynamic",
       "voiceKind": "neural",
-      "wireParameter": "voice_type",
-      "description": "腾讯云 TokenHub Tenlai TTS 音色在运行时按官方语音类型列表解析。"
+      "wireParameter": "voice_type"
     }
   ]
 }

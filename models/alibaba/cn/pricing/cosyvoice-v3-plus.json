@@ -21,15 +21,15 @@
       "productCode": "models.alibaba.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "5a4c51f38f018a0115000dfd87d8341c00b4dbf598b2e1d3f8e5248bd187f88c",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-synthesis/"
       },
       "unitPrice": "0.200000",
-      "unitSize": "1000",
-      "rateHash": "5a4c51f38f018a0115000dfd87d8341c00b4dbf598b2e1d3f8e5248bd187f88c"
+      "unitSize": "1000"
     }
   ],
   "regionCode": "cn",

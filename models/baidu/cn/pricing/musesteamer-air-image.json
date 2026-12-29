@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "baidu",
-  "regionCode": "cn",
   "catalogKey": "baidu/musesteamer-air-image",
-  "modelId": "musesteamer-air-image",
   "currency": "CNY",
+  "modelId": "musesteamer-air-image",
   "prices": [
     {
       "billability": "chargeable",
@@ -15,6 +12,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "image_result",
       "minimumQuantity": "0",
+      "notes": "Official image generation price: CNY 0.05/image for 1024x1024.",
       "operationCode": "image.generate",
       "priceBookCode": "models.baidu.cn.official",
       "priceId": "baidu-cn-musesteamer-air-image-result-1024x1024",
@@ -28,12 +26,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.baidu.com/doc/qianfan-docs/s/Jm8r1826a"
       },
       "unitPrice": "0.050000",
-      "unitSize": "1",
-      "notes": "Official image generation price: CNY 0.05/image for 1024x1024."
+      "unitSize": "1"
     }
-  ]
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "baidu"
 }

@@ -1,10 +1,21 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "luma_ai",
-  "regionCode": "global",
   "catalogKey": "luma_ai/uni-1-max",
-  "modelId": "uni-1-max",
   "currency": "USD",
+  "evidence": {
+    "creditPrice": "34 credits/image (text to image, 2048px)",
+    "editAndReferenceCredits": {
+      "eachAdditionalReference": "+1 credit over one-reference price",
+      "eightReferences": 42,
+      "oneReference": 35,
+      "task": "Image Edit / 1 image reference",
+      "twoReferences": 36
+    },
+    "referenceConversion": "1 credit=$0.003",
+    "skipped": "edit/reference-count conditions lack a verified runtime dimension",
+    "sourceUrl": "https://lumalabs.ai/api",
+    "usdCaveat": "Reference conversion only (1 credit=$0.003); account overage_rate may differ."
+  },
+  "modelId": "uni-1-max",
   "prices": [
     {
       "billability": "chargeable",
@@ -16,6 +27,7 @@
       "effectiveTo": null,
       "meterCode": "image_result",
       "minimumQuantity": "0",
+      "notes": "Official 34 credits/image text-to-image. Reference conversion 1 credit=$0.003 gives $0.102000/image; this is not an official fixed USD price and account overage_rate may differ. Edit/reference tiers (1-8 refs: 35-42 credits) documented in evidence but not routed.",
       "operationCode": "image.generate",
       "priceBookCode": "models.luma_ai.global.reference",
       "priceId": "luma-ai-global-uni-1-max-image-t2i",
@@ -29,24 +41,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
       },
       "unitPrice": "0.102000",
-      "unitSize": "1",
-      "notes": "Official 34 credits/image text-to-image. Reference conversion 1 credit=$0.003 gives $0.102000/image; this is not an official fixed USD price and account overage_rate may differ. Edit/reference tiers are documented in model description but not routed."
+      "unitSize": "1"
     }
   ],
-  "evidence": {
-    "creditPrice": "34 credits/image",
-    "referenceConversion": "1 credit=$0.003",
-    "usdCaveat": "Reference conversion only; Luma Usage docs state that account overage_rate may differ and say not to assume a default rate.",
-    "editAndReferenceCredits": {
-      "oneReference": 35,
-      "nineReferences": 43,
-      "eachAdditionalReference": "+1 credit over one-reference price"
-    },
-    "skipped": "edit/reference-count conditions lack a verified runtime dimension",
-    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
-  }
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "luma_ai"
 }

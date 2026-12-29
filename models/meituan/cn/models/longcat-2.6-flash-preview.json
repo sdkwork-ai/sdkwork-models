@@ -1,0 +1,53 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "meituan/longcat-2.6-flash-preview",
+  "codingVisible": true,
+  "colorToken": "#0284c7",
+  "contextTokens": 1048576,
+  "description": "LongCat-2.6-Flash-Preview launched December 18, 2026 on the LongCat API platform (OpenAI/Anthropic formats, 1M context, 256K max output), optimized for flagship performance at Flash speed and Claude Code / Hermes / OpenClaw / OpenCode / Kilo Code integration. Official pricing page still lists LongCat-2.5 as the only pay-as-you-go supported model, so this preview entry is catalog-only until an official rate is published.",
+  "displayName": "LongCat-2.6-Flash-Preview",
+  "familyCode": "longcat",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "preview",
+  "maxInputTokens": 1048576,
+  "maxOutputTokens": 262144,
+  "modelId": "longcat-2.6-flash-preview",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "cn",
+  "releaseStage": "preview",
+  "routingState": "catalog_only",
+  "schemaVersion": "1.0.0",
+  "shelfState": "hidden",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://longcat.chat/platform/docs/zh/change-log"
+  },
+  "strengths": [
+    "Chinese",
+    "Coding",
+    "Agentic",
+    "Long context",
+    "Multimodal understanding"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "meituan",
+  "vendorName": "Meituan"
+}

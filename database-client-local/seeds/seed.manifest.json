@@ -1,11 +1,48 @@
 {
   "schemaVersion": 1,
   "kind": "sdkwork.database.seed",
+  "i18nVersion": "1.0.0",
   "defaultLocale": "zh-CN",
-  "supportedLocales": ["zh-CN", "en-US"],
-  "activeLocales": ["zh-CN"],
+  "fallbackLocale": "zh-CN",
+  "supportedLocales": [
+    "zh-CN",
+    "en-US"
+  ],
+  "activeLocales": [
+    "zh-CN"
+  ],
+  "localeSets": {
+    "zh-CN": {
+      "version": "1.0.0",
+      "required": true,
+      "checksum": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": []
+    }
+  },
+  "oems": {
+    "aidaxuesheng": {
+      "version": "1.0.0",
+      "checksum": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": []
+    },
+    "birdcoder": {
+      "version": "1.0.0",
+      "checksum": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": []
+    }
+  },
   "profiles": {
-    "minimal": { "common": [], "locales": { "zh-CN": [] } },
-    "standard": { "common": [], "locales": { "zh-CN": [] } }
+    "minimal": {
+      "common": [],
+      "locales": {
+        "zh-CN": []
+      }
+    },
+    "standard": {
+      "common": [],
+      "locales": {
+        "zh-CN": []
+      }
+    }
   }
 }

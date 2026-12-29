@@ -22,6 +22,7 @@
   "maxInputTokens": 1048576,
   "maxOutputTokens": 65535,
   "modelId": "gemini-3.1-flash-lite",
+  "officialRetirementDate": "2027-05-07",
   "outputModalities": [
     "text"
   ],
@@ -29,11 +30,12 @@
   "rankScore": "930.000000",
   "regionCode": "global",
   "releaseStage": "active",
+  "replacementModel": "gemini-3.5-flash-lite",
   "routingState": "enabled",
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
@@ -51,7 +53,5 @@
   ],
   "vendorCode": "google",
   "vendorName": "Google",
-  "winRate": "0.880000",
-  "replacementModel": "gemini-3.5-flash-lite",
-  "officialRetirementDate": "2027-05-07"
+  "winRate": "0.880000"
 }

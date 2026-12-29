@@ -19,6 +19,7 @@
   "maxInputTokens": 32768,
   "maxOutputTokens": 8192,
   "modelId": "gemini-3.1-flash-tts-preview",
+  "officialRetirementDate": "2026-12-18",
   "outputModalities": [
     "audio"
   ],
@@ -31,7 +32,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
@@ -45,6 +46,5 @@
   "usageScopes": [],
   "vendorCode": "google",
   "vendorName": "Google",
-  "winRate": "0.850000",
-  "officialRetirementDate": "2026-12-18"
+  "winRate": "0.850000"
 }

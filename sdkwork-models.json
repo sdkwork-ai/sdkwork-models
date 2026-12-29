@@ -1,7 +1,7 @@
 {
-  "catalogVersion": "2026.11.26.3",
+  "catalogVersion": "2026.12.29.1",
   "defaultLocale": "en-US",
-  "generatedAt": "2026-11-26T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "license": "MIT",
   "modelsRoot": "models",
   "name": "sdkwork-models",

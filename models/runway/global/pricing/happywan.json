@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "runway",
-  "regionCode": "global",
   "catalogKey": "runway/happywan",
-  "modelId": "happywan",
   "currency": "USD",
+  "modelId": "happywan",
   "prices": [
     {
       "billability": "chargeable",
@@ -22,6 +19,7 @@
       "effectiveTo": null,
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 480p: official output rate $0.05/s; input video charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-second-480p",
@@ -35,13 +33,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_480p",
       "unitPrice": "0.05",
-      "unitSize": "1",
-      "notes": "HappyWan 480p: official output rate $0.05/s; input video charged separately.",
-      "tierCode": "res_480p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -59,6 +56,7 @@
       "effectiveTo": null,
       "meterCode": "video_input_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 480p: official input/reference video rate $0.05/s; output charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-input-second-480p",
@@ -72,13 +70,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_480p",
       "unitPrice": "0.05",
-      "unitSize": "1",
-      "notes": "HappyWan 480p: official input/reference video rate $0.05/s; output charged separately.",
-      "tierCode": "res_480p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -96,6 +93,7 @@
       "effectiveTo": null,
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 720p: official output rate $0.10/s; input video charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-second-720p",
@@ -109,13 +107,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_720p",
       "unitPrice": "0.10",
-      "unitSize": "1",
-      "notes": "HappyWan 720p: official output rate $0.10/s; input video charged separately.",
-      "tierCode": "res_720p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -133,6 +130,7 @@
       "effectiveTo": null,
       "meterCode": "video_input_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 720p: official input/reference video rate $0.10/s; output charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-input-second-720p",
@@ -146,13 +144,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_720p",
       "unitPrice": "0.10",
-      "unitSize": "1",
-      "notes": "HappyWan 720p: official input/reference video rate $0.10/s; output charged separately.",
-      "tierCode": "res_720p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -170,6 +167,7 @@
       "effectiveTo": null,
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 1080p: official output rate $0.20/s; input video charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-second-1080p",
@@ -183,13 +181,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_1080p",
       "unitPrice": "0.20",
-      "unitSize": "1",
-      "notes": "HappyWan 1080p: official output rate $0.20/s; input video charged separately.",
-      "tierCode": "res_1080p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -207,6 +204,7 @@
       "effectiveTo": null,
       "meterCode": "video_input_second",
       "minimumQuantity": "0",
+      "notes": "HappyWan 1080p: official input/reference video rate $0.20/s; output charged separately.",
       "operationCode": "video.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-happywan-input-second-1080p",
@@ -220,13 +218,15 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
+      "tierCode": "res_1080p",
       "unitPrice": "0.20",
-      "unitSize": "1",
-      "notes": "HappyWan 1080p: official input/reference video rate $0.20/s; output charged separately.",
-      "tierCode": "res_1080p"
+      "unitSize": "1"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
 }

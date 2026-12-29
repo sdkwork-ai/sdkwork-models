@@ -1,6 +1,13 @@
 {
   "catalogKey": "black_forest_labs/flux-2-flex",
   "currency": "USD",
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "imageEditFromUsdPerMegapixel": "0.10",
+    "materialization": "Only image.generate is materialized; image.edit operationCode is unverified.",
+    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing#flux2-models",
+    "textToImageFromUsdPerMegapixel": "0.05"
+  },
   "modelId": "flux-2-flex",
   "prices": [
     {
@@ -26,7 +33,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.bfl.ai/quick_start/pricing"
       },
       "unitPrice": "0.050000",
@@ -35,12 +42,5 @@
   ],
   "regionCode": "global",
   "schemaVersion": "2.0.0",
-  "vendorCode": "black_forest_labs",
-  "evidence": {
-    "checkedAt": "2026-12-10T00:00:00Z",
-    "textToImageFromUsdPerMegapixel": "0.05",
-    "imageEditFromUsdPerMegapixel": "0.10",
-    "materialization": "Only image.generate is materialized; image.edit operationCode is unverified.",
-    "sourceUrl": "https://docs.bfl.ai/quick_start/pricing#flux2-models"
-  }
+  "vendorCode": "black_forest_labs"
 }

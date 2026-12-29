@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "runway",
-  "regionCode": "global",
   "catalogKey": "runway/eleven_text_to_sound_v2",
-  "modelId": "eleven_text_to_sound_v2",
   "currency": "USD",
+  "modelId": "eleven_text_to_sound_v2",
   "prices": [
     {
       "billability": "chargeable",
@@ -16,6 +13,7 @@
       "effectiveTo": null,
       "meterCode": "audio_output_second",
       "minimumQuantity": "0",
+      "notes": "Provided duration: 1 credit per second of audio = $0.01/s.",
       "operationCode": "sound.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-eleven_text_to_sound_v2-second",
@@ -29,12 +27,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
       "unitPrice": "0.010000",
-      "unitSize": "1",
-      "notes": "Provided duration: 1 credit per second of audio = $0.01/s."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -46,6 +43,7 @@
       "effectiveTo": null,
       "meterCode": "api_request",
       "minimumQuantity": "0",
+      "notes": "No duration supplied: 2 credits = $0.02 per request; separate from the per-second provided-duration meter.",
       "operationCode": "sound.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-eleven_text_to_sound_v2-request-no-duration",
@@ -59,12 +57,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
       "unitPrice": "0.020000",
-      "unitSize": "1",
-      "notes": "No duration supplied: 2 credits = $0.02 per request; separate from the per-second provided-duration meter."
+      "unitSize": "1"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
 }

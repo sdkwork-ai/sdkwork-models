@@ -8,6 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 WORKDIR /app
 COPY --from=builder /src/target/release/sdkwork-api-models-standalone-gateway /usr/local/bin/sdkwork-api-models-standalone-gateway
 COPY --from=builder /src/database /app/database
+COPY --from=builder /src/etc/oem /app/etc/oem
 ENV SDKWORK_MODELS_APPLICATION_PUBLIC_INGRESS_BIND=0.0.0.0:8080
 EXPOSE 8080
 CMD ["sdkwork-api-models-standalone-gateway"]

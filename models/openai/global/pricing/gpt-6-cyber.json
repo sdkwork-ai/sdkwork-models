@@ -21,15 +21,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "96886ec0e005b1f7609d7101e2c7ce1b8679a85949373f93beed093f50ddceb3",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "20.000000",
-      "unitSize": "1000000",
-      "rateHash": "96886ec0e005b1f7609d7101e2c7ce1b8679a85949373f93beed093f50ddceb3"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -49,15 +49,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "379fa48bf5f126593e40fc2cdf893d8582f9cbb4d0eef40b705e1c3327628d39",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "2.000000",
-      "unitSize": "1000000",
-      "rateHash": "379fa48bf5f126593e40fc2cdf893d8582f9cbb4d0eef40b705e1c3327628d39"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -77,15 +77,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "7f3871a2ed9a7fb614f46127b94f83a399510cf53da5362e45c4544ca10bb41b",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "25.000000",
-      "unitSize": "1000000",
-      "rateHash": "7f3871a2ed9a7fb614f46127b94f83a399510cf53da5362e45c4544ca10bb41b"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -105,15 +105,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "fb0ac226cbb7f41bc8575b281d6f7ab9c31a0aacb65a0b1722375251abef6acd",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "100.000000",
-      "unitSize": "1000000",
-      "rateHash": "fb0ac226cbb7f41bc8575b281d6f7ab9c31a0aacb65a0b1722375251abef6acd"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -133,15 +133,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "d571afb4070800c5301705ac42b85cb6f29e5b362aad1cc9bd1101f991075540",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "10.000000",
-      "unitSize": "1000",
-      "rateHash": "d571afb4070800c5301705ac42b85cb6f29e5b362aad1cc9bd1101f991075540"
+      "unitSize": "1000"
     },
     {
       "billability": "chargeable",
@@ -161,15 +161,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "9a2dc117366bc7d1e3879aeea44bc1bef30537aa7eb2c5568642fe6ad89f383b",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "2.500000",
-      "unitSize": "1000",
-      "rateHash": "9a2dc117366bc7d1e3879aeea44bc1bef30537aa7eb2c5568642fe6ad89f383b"
+      "unitSize": "1000"
     },
     {
       "billability": "chargeable",
@@ -189,15 +189,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "9b6f5bb380475889bd875350cbd5d96f966d7d5ee0a5f17b37ddffb6ca76fe4d",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "0.030000",
-      "unitSize": "1",
-      "rateHash": "9b6f5bb380475889bd875350cbd5d96f966d7d5ee0a5f17b37ddffb6ca76fe4d"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -227,7 +227,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "tierCode": "long_context",
@@ -262,7 +262,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "tierCode": "long_context",
@@ -297,7 +297,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "tierCode": "long_context",
@@ -317,6 +317,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "evidence": "Official 12h cache write rate: $50 per 1M tokens.",
       "meterCode": "llm_cache_write_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -328,17 +329,16 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "0e00fb6f721e893e589276948ff977f6001ec437be338d44398e4728b0b29be3",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "50.000000",
-      "unitSize": "1000000",
-      "rateHash": "0e00fb6f721e893e589276948ff977f6001ec437be338d44398e4728b0b29be3",
       "tierCode": "cache_write_12h",
-      "evidence": "Official 12h cache write rate: $50 per 1M tokens."
+      "unitPrice": "50.000000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

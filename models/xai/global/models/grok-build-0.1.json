@@ -26,11 +26,12 @@
   "rankScore": "800.000000",
   "regionCode": "global",
   "releaseStage": "retired",
+  "replacementModel": "grok-4.7",
   "routingState": "disabled",
   "schemaVersion": "1.0.0",
   "shelfState": "archived",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://docs.x.ai/docs/models"
   },
   "strengths": [
@@ -47,6 +48,5 @@
   ],
   "vendorCode": "xai",
   "vendorName": "xAI",
-  "winRate": "0.780000",
-  "replacementModel": "grok-4.7"
+  "winRate": "0.780000"
 }

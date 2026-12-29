@@ -7,6 +7,7 @@
   "catalogKey": "openai/gpt-realtime-1.5",
   "codingVisible": true,
   "colorToken": "#6366f1",
+  "contextTokens": 32000,
   "description": "Current OpenAI realtime speech-to-speech and multimodal conversation model.",
   "displayName": "GPT Realtime 1.5",
   "familyCode": "gpt-realtime",
@@ -18,6 +19,7 @@
   "latencyP50Ms": 180,
   "latencyP95Ms": 700,
   "lifecycle": "active",
+  "maxOutputTokens": 4096,
   "modelId": "gpt-realtime-1.5",
   "outputModalities": [
     "text",
@@ -31,7 +33,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-1.5"
   },
   "strengths": [
@@ -49,7 +51,5 @@
   ],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.920000",
-  "contextTokens": 32000,
-  "maxOutputTokens": 4096
+  "winRate": "0.920000"
 }

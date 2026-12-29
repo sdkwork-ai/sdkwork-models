@@ -25,11 +25,12 @@
   "primaryCapability": "chat",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "gemini-4-carbon",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [
@@ -46,6 +47,5 @@
     "chat",
     "agent"
   ],
-  "vendorCode": "google",
-  "replacementModel": "gemini-4-carbon"
+  "vendorCode": "google"
 }

@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "2.000000",
@@ -49,15 +49,15 @@
       "productCode": "models.google.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "d3d74312a0011f8eac224588104b94c2c25238bb871c200cbfee7db4254d3a53",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
       },
       "unitPrice": "12.000000",
-      "unitSize": "1000000",
-      "rateHash": "d3d74312a0011f8eac224588104b94c2c25238bb871c200cbfee7db4254d3a53"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -88,7 +88,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "120.000000",

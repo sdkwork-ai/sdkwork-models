@@ -21,15 +21,15 @@
       "productCode": "models.elevenlabs.audio",
       "quantityAggregation": "sum",
       "quantityStep": "0.001",
+      "rateHash": "a53056e7e7bc8650cc303d5dc3633bca11cac46bcd0cef00f78605cfddb1c9ce",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://elevenlabs.io/pricing/api"
       },
       "unitPrice": "0.003333",
-      "unitSize": "1",
-      "rateHash": "a53056e7e7bc8650cc303d5dc3633bca11cac46bcd0cef00f78605cfddb1c9ce"
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",

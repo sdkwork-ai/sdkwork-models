@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "tencent",
-  "regionCode": "cn",
   "catalogKey": "tencent/hy-mt3-lite",
-  "modelId": "hy-mt3-lite",
   "currency": "CNY",
+  "modelId": "hy-mt3-lite",
   "prices": [
     {
       "billability": "chargeable",
@@ -28,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
       },
       "unitPrice": "0.300000",
@@ -56,11 +53,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
       },
       "unitPrice": "1.200000",
       "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "tencent"
 }

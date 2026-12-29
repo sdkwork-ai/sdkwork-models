@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "openai",
-  "regionCode": "global",
-  "modelId": "omni-moderation-latest",
   "catalogKey": "openai/omni-moderation-latest",
   "currency": "USD",
+  "modelId": "omni-moderation-latest",
   "prices": [
     {
       "billability": "unknown",
@@ -14,6 +11,7 @@
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "effectiveTo": null,
+      "evidence": "Official pricing page lists omni-moderation-latest as Free; one moderation API request represented by api_request with zero unit price.",
       "meterCode": "api_request",
       "minimumQuantity": "0",
       "operationCode": "model.invoke",
@@ -29,12 +27,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "0.000000",
-      "unitSize": "1",
-      "evidence": "Official pricing page lists omni-moderation-latest as Free; one moderation API request represented by api_request with zero unit price."
+      "unitSize": "1"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "openai"
 }

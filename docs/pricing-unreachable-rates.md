@@ -7,7 +7,7 @@ or merging tiers - a product decision, so nothing here is auto-applied.
 
 | reason | count |
 |---|---|
-| dimension_never_populated | 861 |
+| dimension_never_populated | 877 |
 
 `dimension_never_populated`: the runtime has no producer for the dimension at all.
 `time_window_tier_redundant`: a `time_window` rate conditioned on `tier_code`; the
@@ -128,6 +128,12 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | anthropic/global/pricing/claude-opus-5-5.json | anthropic-claude-opus-5-5-fast-output | llm_output_token | 40.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
 | anthropic/global/pricing/claude-opus-5-5.json | anthropic-claude-opus-5-5-input-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-opus-5-5.json | anthropic-claude-opus-5-5-output-batch | llm_output_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-cache-write | llm_cache_write_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-cache-write-1h | llm_cache_write_token | 8.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-fast-input | llm_input_token | 8.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-fast-output | llm_output_token | 40.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-input-batch | llm_input_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-opus-5-6.json | anthropic-claude-opus-5-6-output-batch | llm_output_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-opus-5.json | anthropic-claude-opus-5-cache-write | llm_cache_write_token | 6.250000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | anthropic/global/pricing/claude-opus-5.json | anthropic-claude-opus-5-cache-write-1h | llm_cache_write_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-opus-5.json | anthropic-claude-opus-5-fast-mode-input | llm_input_token | 10.000000 | USD | 1000000 | tier_code | dimension_never_populated | fast_mode | - |
@@ -144,6 +150,10 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-cache-write-1h | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5-5.json | anthropic-claude-sonnet-5-5-output-batch | llm_output_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-sonnet-5-6.json | anthropic-claude-sonnet-5-6-cache-write | llm_cache_write_token | 2.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
+| anthropic/global/pricing/claude-sonnet-5-6.json | anthropic-claude-sonnet-5-6-cache-write-1h | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| anthropic/global/pricing/claude-sonnet-5-6.json | anthropic-claude-sonnet-5-6-input-batch | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| anthropic/global/pricing/claude-sonnet-5-6.json | anthropic-claude-sonnet-5-6-output-batch | llm_output_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-batch-input | llm_input_token | 1.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-batch-output | llm_output_token | 5.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | anthropic/global/pricing/claude-sonnet-5.json | anthropic-claude-sonnet-5-cache-write | llm_cache_write_token | 2.500000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
@@ -349,24 +359,24 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | kuaishou/global/pricing/kling-v2-1.json | kuaishou-global-kling-v2-1-result-t2i | image_result | 0.014000 | USD | 1 | tier_code | dimension_never_populated | t2i_1k_2k | - |
 | moonshot/cn/pricing/kimi-k3.1-pro-highspeed.json | moonshot-cn-kimi-k3.1-pro-highspeed-cache-write-1h | llm_cache_write_token | 52.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/cn/pricing/kimi-k3.1-pro-highspeed.json | moonshot-cn-kimi-k3.1-pro-highspeed-cache-write-5m | llm_cache_write_token | 26.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
-| moonshot/cn/pricing/kimi-k3.1-pro-highspeed.json | moonshot-cn-kimi-k3.1-pro-highspeed-input-batch | llm_input_token | 15.600000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
-| moonshot/cn/pricing/kimi-k3.1-pro-highspeed.json | moonshot-cn-kimi-k3.1-pro-highspeed-output-batch | llm_output_token | 81.600000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/cn/pricing/kimi-k3.1-pro.json | moonshot-cn-kimi-k3.1-pro-cache-write-1h | llm_cache_write_token | 26.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/cn/pricing/kimi-k3.1-pro.json | moonshot-cn-kimi-k3.1-pro-cache-write-5m | llm_cache_write_token | 13.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/cn/pricing/kimi-k3.1-pro.json | moonshot-cn-kimi-k3.1-pro-input-batch | llm_input_token | 7.800000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/cn/pricing/kimi-k3.1-pro.json | moonshot-cn-kimi-k3.1-pro-output-batch | llm_output_token | 40.800000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
+| moonshot/cn/pricing/kimi-k3.2-flash.json | moonshot-cn-kimi-k3.2-flash-cache-write-1h | llm_cache_write_token | 4.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| moonshot/cn/pricing/kimi-k3.2-flash.json | moonshot-cn-kimi-k3.2-flash-cache-write-5m | llm_cache_write_token | 2.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/cn/pricing/kimi-k3.json | moonshot-cn-kimi-k3-cache-write-1h | llm_cache_write_token | 40.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/cn/pricing/kimi-k3.json | moonshot-cn-kimi-k3-cache-write-5m | llm_cache_write_token | 20.000000 | CNY | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/cn/pricing/kimi-k3.json | moonshot-cn-kimi-k3-input-batch | llm_input_token | 12.000000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/cn/pricing/kimi-k3.json | moonshot-cn-kimi-k3-output-batch | llm_output_token | 60.000000 | CNY | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/global/pricing/kimi-k3.1-pro-highspeed.json | moonshot-global-kimi-k3.1-pro-highspeed-cache-write-1h | llm_cache_write_token | 8.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/global/pricing/kimi-k3.1-pro-highspeed.json | moonshot-global-kimi-k3.1-pro-highspeed-cache-write-5m | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
-| moonshot/global/pricing/kimi-k3.1-pro-highspeed.json | moonshot-global-kimi-k3.1-pro-highspeed-input-batch | llm_input_token | 2.400000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
-| moonshot/global/pricing/kimi-k3.1-pro-highspeed.json | moonshot-global-kimi-k3.1-pro-highspeed-output-batch | llm_output_token | 12.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/global/pricing/kimi-k3.1-pro.json | moonshot-global-kimi-k3.1-pro-cache-write-1h | llm_cache_write_token | 4.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/global/pricing/kimi-k3.1-pro.json | moonshot-global-kimi-k3.1-pro-cache-write-5m | llm_cache_write_token | 2.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/global/pricing/kimi-k3.1-pro.json | moonshot-global-kimi-k3.1-pro-input-batch | llm_input_token | 1.200000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | moonshot/global/pricing/kimi-k3.1-pro.json | moonshot-global-kimi-k3.1-pro-output-batch | llm_output_token | 6.000000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
+| moonshot/global/pricing/kimi-k3.2-flash.json | moonshot-global-kimi-k3.2-flash-cache-write-1h | llm_cache_write_token | 0.600000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
+| moonshot/global/pricing/kimi-k3.2-flash.json | moonshot-global-kimi-k3.2-flash-cache-write-5m | llm_cache_write_token | 0.300000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/global/pricing/kimi-k3.json | moonshot-global-kimi-k3-cache-write-1h | llm_cache_write_token | 6.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_1h | - |
 | moonshot/global/pricing/kimi-k3.json | moonshot-global-kimi-k3-cache-write-5m | llm_cache_write_token | 3.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_5m | - |
 | moonshot/global/pricing/kimi-k3.json | moonshot-global-kimi-k3-input-batch | llm_input_token | 1.800000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
@@ -627,6 +637,12 @@ the rate unselectable. See `ROUTING_PRICING_SPEC.md` section 5.4.
 | openai/global/pricing/gpt-6.3-astra-healthcare.json | openai-gpt-6.3-astra-healthcare-cache-write-long-context | llm_cache_write_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.3-astra-healthcare.json | openai-gpt-6.3-astra-healthcare-input-long-context | llm_input_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.3-astra-healthcare.json | openai-gpt-6.3-astra-healthcare-output-long-context | llm_output_token | 60.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-cache-read-long-context | llm_cache_read_token | 0.800000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-cache-write-12h | llm_cache_write_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-cache-write-12h-long-context | llm_cache_write_token | 40.000000 | USD | 1000000 | tier_code | dimension_never_populated | cache_write_12h_long_context | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-cache-write-long-context | llm_cache_write_token | 20.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-input-long-context | llm_input_token | 16.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
+| openai/global/pricing/gpt-6.3-astra-law.json | openai-gpt-6.3-astra-law-output-long-context | llm_output_token | 60.000000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.3-astra.json | openai-gpt-6.3-astra-cache-read-batch | llm_cache_read_token | 0.200000 | USD | 1000000 | tier_code | dimension_never_populated | batch | - |
 | openai/global/pricing/gpt-6.3-astra.json | openai-gpt-6.3-astra-cache-read-long-context | llm_cache_read_token | 0.800000 | USD | 1000000 | tier_code | dimension_never_populated | long_context | - |
 | openai/global/pricing/gpt-6.3-astra.json | openai-gpt-6.3-astra-cache-read-long-context-batch | llm_cache_read_token | 0.400000 | USD | 1000000 | tier_code | dimension_never_populated | batch_long_context | - |

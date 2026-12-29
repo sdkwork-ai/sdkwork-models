@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "8.000000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "40.000000",
@@ -87,12 +87,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
+      "tierCode": "cache_write_5m",
       "unitPrice": "10.000000",
-      "unitSize": "1000000",
-      "tierCode": "cache_write_5m"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -122,12 +122,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
+      "tierCode": "cache_write_1h",
       "unitPrice": "16.000000",
-      "unitSize": "1000000",
-      "tierCode": "cache_write_1h"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -151,7 +151,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "0.200000",
@@ -179,7 +179,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "10.000000",
@@ -198,6 +198,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-09T00:00:00Z",
+      "evidence": "Batch: Claude Mythos 5.2 | 50% discount on input",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -213,12 +214,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "4.000000",
-      "unitSize": "1000000",
-      "evidence": "Batch: Claude Mythos 5.2 | 50% discount on input"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -233,6 +233,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-09T00:00:00Z",
+      "evidence": "Batch: Claude Mythos 5.2 | 50% discount on output",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -248,12 +249,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
       },
       "unitPrice": "20.000000",
-      "unitSize": "1000000",
-      "evidence": "Batch: Claude Mythos 5.2 | 50% discount on output"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -268,6 +268,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -283,14 +285,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
-      "unitPrice": "16.000000",
-      "unitSize": "1000000",
       "tierCode": "fast_mode",
-      "effectiveTo": null,
-      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output."
+      "unitPrice": "16.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -305,6 +305,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -320,14 +322,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
-      "unitPrice": "80.000000",
-      "unitSize": "1000000",
       "tierCode": "fast_mode",
-      "effectiveTo": null,
-      "evidence": "Official fast mode pricing: $16 / MTok input and $80 / MTok output."
+      "unitPrice": "80.000000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

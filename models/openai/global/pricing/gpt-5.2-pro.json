@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "openai",
-  "regionCode": "global",
-  "modelId": "gpt-5.2-pro",
   "catalogKey": "openai/gpt-5.2-pro",
   "currency": "USD",
+  "modelId": "gpt-5.2-pro",
   "prices": [
     {
       "billability": "chargeable",
@@ -13,6 +10,8 @@
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -28,13 +27,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro"
       },
       "unitPrice": "21.000000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -43,6 +40,8 @@
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -58,13 +57,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro"
       },
       "unitPrice": "168.000000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official GPT-5.2 Pro standard price per 1M tokens; no cached-input price published."
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "openai"
 }

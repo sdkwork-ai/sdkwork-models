@@ -31,7 +31,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "tierCode": "res_768p",
@@ -53,6 +53,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "video_input_second",
       "minimumQuantity": "0",
+      "notes": "Input video billed at the 768P output-resolution rate; distinct from output generation tier res_768p.",
       "operationCode": "video.generate",
       "priceBookCode": "models.minimax.cn.official",
       "priceId": "minimax-cn-minimax-h3-highspeed-input-second-768p",
@@ -66,13 +67,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "tierCode": "res_768p",
       "unitPrice": "0.400000",
-      "unitSize": "1",
-      "notes": "Input video billed at the 768P output-resolution rate; distinct from output generation tier res_768p."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -89,6 +89,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "video_input_second",
       "minimumQuantity": "0",
+      "notes": "Input video billed at the 480P output-resolution rate.",
       "operationCode": "video.generate",
       "priceBookCode": "models.minimax.cn.official",
       "priceId": "minimax-cn-minimax-h3-highspeed-input-second-480p",
@@ -102,13 +103,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "tierCode": "res_480p",
       "unitPrice": "0.260000",
-      "unitSize": "1",
-      "notes": "Input video billed at the 480P output-resolution rate."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -123,6 +123,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official MiniMax H3 Highspeed 480P output rate: 0.26 CNY per second.",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "operationCode": "video.generate",
@@ -138,13 +139,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "tierCode": "res_480p",
       "unitPrice": "0.260000",
-      "unitSize": "1",
-      "evidence": "Official MiniMax H3 Highspeed 480P output rate: 0.26 CNY per second."
+      "unitSize": "1"
     }
   ],
   "regionCode": "cn",

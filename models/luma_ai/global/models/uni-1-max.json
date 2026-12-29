@@ -5,7 +5,7 @@
   ],
   "catalogKey": "luma_ai/uni-1-max",
   "codingVisible": false,
-  "description": "Uni 1 Max image generation and editing model through the Luma Agents API. Official Pay-as-you-go: 34 credits per text-to-image; 35 credits for image edit with one reference; 1-9 reference-image prices rise from 35 to 43 credits per image (each extra reference adds 1 credit over the one-reference price). Only the text-to-image starting rate is materialized because a runtime-produced reference-count condition was not verified. The stored USD value is a reference conversion at 1 credit=$0.003, not an official fixed USD price; account overage_rate may differ.",
+  "description": "Uni 1 Max image generation and editing model through the Luma Agents API. Official Pay-as-you-go: 34 credits per text-to-image; 35 credits for image edit with one reference; 1-9 reference-image prices rise from 35 to 43 credits per image (each extra reference adds 1 credit over the one-reference price). Only the 2048px text-to-image starting rate is materialized because a runtime-produced reference-count condition was not verified. The stored USD value is a reference conversion at 1 credit=$0.003, not an official fixed USD price; account overage_rate may differ.",
   "displayName": "Uni 1 Max",
   "familyCode": "luma-image",
   "inputModalities": [
@@ -24,8 +24,8 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
-    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://lumalabs.ai/api"
   },
   "supportsJsonSchema": false,
   "supportsStreaming": false,

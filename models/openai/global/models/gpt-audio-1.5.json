@@ -7,6 +7,7 @@
   "catalogKey": "openai/gpt-audio-1.5",
   "codingVisible": false,
   "colorToken": "#6366f1",
+  "contextTokens": 128000,
   "description": "OpenAI next-generation audio understanding model successor to the GPT-4o audio family for transcription and audio reasoning.",
   "displayName": "GPT Audio 1.5",
   "familyCode": "gpt-tts",
@@ -17,6 +18,7 @@
   "latencyP50Ms": 450,
   "latencyP95Ms": 1500,
   "lifecycle": "active",
+  "maxOutputTokens": 16384,
   "modelId": "gpt-audio-1.5",
   "outputModalities": [
     "text",
@@ -30,7 +32,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-audio-1.5"
   },
   "strengths": [
@@ -45,7 +47,5 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.900000",
-  "contextTokens": 128000,
-  "maxOutputTokens": 16384
+  "winRate": "0.900000"
 }

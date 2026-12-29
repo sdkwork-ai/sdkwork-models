@@ -5,6 +5,7 @@
   "voices": [
     {
       "catalogKey": "deepseek/_catalog_dynamic",
+      "description": "DeepSeek TTS 官方音色库在运行时通过语音列表接口解析。",
       "displayName": "DeepSeek TTS Voice Library",
       "gender": "unspecified",
       "lifecycle": "active",
@@ -16,7 +17,7 @@
       "schemaVersion": "1.0.0",
       "shelfState": "listed",
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://api-docs.deepseek.com/guides/tts"
       },
       "supportedLocales": [
@@ -26,8 +27,7 @@
       "vendorCode": "deepseek",
       "voiceId": "_catalog_dynamic",
       "voiceKind": "neural",
-      "wireParameter": "voice",
-      "description": "DeepSeek TTS 官方音色库在运行时通过语音列表接口解析。"
+      "wireParameter": "voice"
     }
   ]
 }

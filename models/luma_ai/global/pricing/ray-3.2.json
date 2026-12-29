@@ -1,6 +1,13 @@
 {
   "catalogKey": "luma_ai/ray-3.2",
   "currency": "USD",
+  "evidence": {
+    "checkedAt": "2026-12-10T00:00:00Z",
+    "referenceConversion": "1 credit=$0.003",
+    "skipped": "HDR, HDR+EXR and single-keyframe extend rates were not added because a runtime-produced dynamic-range/request-type condition was not verified.",
+    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing",
+    "usdCaveat": "Reference conversion 1 credit=$0.003; account overage_rate may differ, so this is not an official fixed USD price."
+  },
   "modelId": "ray-3.2",
   "prices": [
     {
@@ -32,7 +39,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_540p_dur_5s",
@@ -68,7 +75,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_720p_dur_5s",
@@ -104,7 +111,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_1080p_dur_5s",
@@ -140,7 +147,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_540p_dur_10s",
@@ -176,7 +183,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_720p_dur_10s",
@@ -212,7 +219,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_1080p_dur_10s",
@@ -248,7 +255,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_360p_dur_5s",
@@ -284,7 +291,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_360p_dur_10s",
@@ -320,7 +327,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_360p_dur_5s",
@@ -356,7 +363,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_360p_dur_10s",
@@ -392,7 +399,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_540p_dur_5s",
@@ -428,7 +435,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_540p_dur_10s",
@@ -464,7 +471,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_720p_dur_5s",
@@ -500,7 +507,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_720p_dur_10s",
@@ -536,7 +543,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_1080p_dur_5s",
@@ -572,7 +579,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_1080p_dur_10s",
@@ -608,7 +615,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_360p",
@@ -644,7 +651,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_540p",
@@ -680,7 +687,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_720p",
@@ -716,7 +723,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_1080p",
@@ -726,12 +733,5 @@
   ],
   "regionCode": "global",
   "schemaVersion": "2.0.0",
-  "vendorCode": "luma_ai",
-  "evidence": {
-    "checkedAt": "2026-12-10T00:00:00Z",
-    "referenceConversion": "1 credit=$0.003",
-    "usdCaveat": "Reference conversion 1 credit=$0.003; account overage_rate may differ, so this is not an official fixed USD price.",
-    "skipped": "HDR, HDR+EXR and single-keyframe extend rates were not added because a runtime-produced dynamic-range/request-type condition was not verified.",
-    "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
-  }
+  "vendorCode": "luma_ai"
 }

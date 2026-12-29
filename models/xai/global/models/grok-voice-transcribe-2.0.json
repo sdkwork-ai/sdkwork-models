@@ -15,6 +15,7 @@
   ],
   "lifecycle": "active",
   "maxInputTokens": null,
+  "maxOutputTokens": null,
   "modelId": "grok-voice-transcribe-2.0",
   "outputModalities": [
     "text"
@@ -26,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
   },
   "strengths": [
@@ -39,6 +40,5 @@
   "supportsTools": false,
   "usageScopes": [],
   "vendorCode": "xai",
-  "vendorName": "xAI",
-  "maxOutputTokens": null
+  "vendorName": "xAI"
 }

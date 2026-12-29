@@ -14,6 +14,7 @@
     "audio"
   ],
   "lifecycle": "active",
+  "maxOutputTokens": 2000,
   "modelId": "gpt-realtime-translate",
   "outputModalities": [
     "audio"
@@ -25,7 +26,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-translate"
   },
   "strengths": [
@@ -37,6 +38,5 @@
   "supportsTools": false,
   "usageScopes": [],
   "vendorCode": "openai",
-  "vendorName": "OpenAI",
-  "maxOutputTokens": 2000
+  "vendorName": "OpenAI"
 }

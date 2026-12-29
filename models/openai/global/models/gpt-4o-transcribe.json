@@ -6,6 +6,7 @@
   "catalogKey": "openai/gpt-4o-transcribe",
   "codingVisible": false,
   "colorToken": "#6366f1",
+  "contextTokens": 16000,
   "description": "Speech-to-text model powered by GPT-4o. Officially deprecated on 2026-08-26, removal from the API on February 26, 2027; official replacement: gpt-live-transcribe or gpt-transcribe. Kept listed/enabled because it is the default model of the \"audio\" family. Official deprecation date: 2027-02-26; replacements: gpt-live-transcribe or gpt-transcribe.",
   "displayName": "GPT-4o transcribe",
   "familyCode": "audio",
@@ -15,7 +16,9 @@
   "latencyP50Ms": 700,
   "latencyP95Ms": 2400,
   "lifecycle": "deprecated",
+  "maxOutputTokens": 2000,
   "modelId": "gpt-4o-transcribe",
+  "officialRetirementDate": "2027-02-26",
   "outputModalities": [
     "text"
   ],
@@ -28,7 +31,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
@@ -43,8 +46,5 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.840000",
-  "officialRetirementDate": "2027-02-26",
-  "contextTokens": 16000,
-  "maxOutputTokens": 2000
+  "winRate": "0.840000"
 }

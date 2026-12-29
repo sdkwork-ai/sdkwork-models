@@ -124,10 +124,16 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "sortOrder": 37
       },
       {
+        "catalogKey": "openai/gpt-6.3-astra-law",
+        "model": "gpt-6.3-astra-law",
+        "displayName": "GPT-6.3 Astra for Law",
+        "sortOrder": 38
+      },
+      {
         "catalogKey": "openai/gpt-6.3-astra",
         "model": "gpt-6.3-astra",
         "displayName": "GPT-6.3 Astra",
-        "sortOrder": 38
+        "sortOrder": 39
       }
     ],
     "sortOrder": 0,
@@ -178,10 +184,22 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "sortOrder": 12
       },
       {
+        "catalogKey": "anthropic/claude-opus-5-6",
+        "model": "claude-opus-5-6",
+        "displayName": "Claude Opus 5.6",
+        "sortOrder": 13
+      },
+      {
         "catalogKey": "anthropic/claude-sonnet-5-5",
         "model": "claude-sonnet-5-5",
         "displayName": "Claude Sonnet 5.5",
-        "sortOrder": 16
+        "sortOrder": 17
+      },
+      {
+        "catalogKey": "anthropic/claude-sonnet-5-6",
+        "model": "claude-sonnet-5-6",
+        "displayName": "Claude Sonnet 5.6",
+        "sortOrder": 18
       }
     ],
     "sortOrder": 1,
@@ -374,6 +392,12 @@ export const SDKWORK_OFFICIAL_MODEL_VENDOR_PRESETS = [
         "model": "kimi-k3.1-pro",
         "displayName": "Kimi K3.1 Pro",
         "sortOrder": 6
+      },
+      {
+        "catalogKey": "moonshot/kimi-k3.2-flash",
+        "model": "kimi-k3.2-flash",
+        "displayName": "Kimi K3.2 Flash",
+        "sortOrder": 7
       }
     ],
     "sortOrder": 10,

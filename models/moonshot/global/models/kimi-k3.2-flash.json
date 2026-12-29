@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "moonshot/kimi-k3.2-flash",
+  "codingVisible": true,
+  "colorToken": "#334155",
+  "contextTokens": 1048576,
+  "description": "Kimi K3.2 Flash: Kimi's first Flash model, with a 1M-token context window and native image and video input, built for high-volume everyday tasks such as document processing and information extraction, and latency-sensitive applications such as real-time assistants and browser use. Official pricing USD 0.30 input / 1.20 output / 0.006 cache read / 0.30 5m cache write / 0.60 1h cache write per MTok. Batch API (60% of standard) applies only to kimi-k3.1-pro and kimi-k3, not this model.",
+  "displayName": "Kimi K3.2 Flash",
+  "familyCode": "kimi",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "active",
+  "maxInputTokens": 1048576,
+  "maxOutputTokens": 131072,
+  "modelId": "kimi-k3.2-flash",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://platform.kimi.ai/docs/models"
+  },
+  "strengths": [
+    "Flash latency",
+    "Native multimodal",
+    "1M context",
+    "Document extraction",
+    "Real-time assistants"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "moonshot",
+  "vendorName": "Moonshot Kimi"
+}

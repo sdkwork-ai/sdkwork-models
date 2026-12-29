@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "openai",
-  "regionCode": "global",
-  "modelId": "text-embedding-ada-002",
   "catalogKey": "openai/text-embedding-ada-002",
   "currency": "USD",
+  "modelId": "text-embedding-ada-002",
   "prices": [
     {
       "billability": "chargeable",
@@ -13,6 +10,8 @@
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official standard embedding price; Batch price not inferred.",
       "meterCode": "embedding_input_token",
       "minimumQuantity": "0",
       "operationCode": "embedding.create",
@@ -28,13 +27,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing.md"
       },
       "unitPrice": "0.100000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official standard embedding price; Batch price not inferred."
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "openai"
 }

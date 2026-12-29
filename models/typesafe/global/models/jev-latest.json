@@ -7,7 +7,7 @@
   "codingVisible": false,
   "colorToken": "#14b8a6",
   "contextTokens": 65536,
-  "description": "`jev-latest` is the alias TypeSafe's own client SDKs send when a caller names no model. As of the 2026-10-26 check it resolves upstream to `jev-1.14.0` (Jev 1.14, released 2026-10-14); the catalog publishes it as its own entry so an SDK-default request resolves to a price instead of answering 502 for a name the catalog does not carry. The alias moves when TypeSafe ships a release, so its answers can change without a change on this side; a workload that has tuned confidence thresholds should pin a versioned ID instead. TypeSafe also documents a `jev-preview` alias, which currently resolves to the same version as `jev-latest`; it is left unpublished so traffic stays on a stable release.",
+  "description": "`jev-latest` is the alias TypeSafe's own client SDKs send when a caller names no model. As of the 2026-10-26 check it resolves upstream to `jev-1.14.0` (Jev 1.14, released 2026-10-14); the catalog publishes it as its own entry so an SDK-default request resolves to a price instead of answering 502 for a name the catalog does not carry. The alias moves when TypeSafe ships a release, so its answers can change without a change on this side; a workload that has tuned confidence thresholds should pin a versioned ID instead. TypeSafe's `jev-preview` alias resolves to `jev-1.16.0` as of 2026-12-29 and is published separately.",
   "displayName": "Jev Latest",
   "familyCode": "jev",
   "inputModalities": [
@@ -27,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://docs.typesafe.ai/models"
   },
   "strengths": [

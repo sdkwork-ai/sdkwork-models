@@ -31,12 +31,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "res_480p",
       "unitPrice": "0.080000",
-      "unitSize": "1",
-      "tierCode": "res_480p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -66,12 +66,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "res_720p",
       "unitPrice": "0.140000",
-      "unitSize": "1",
-      "tierCode": "res_720p"
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -101,12 +101,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.x.ai/developers/pricing"
       },
+      "tierCode": "res_1080p",
       "unitPrice": "0.250000",
-      "unitSize": "1",
-      "tierCode": "res_1080p"
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",

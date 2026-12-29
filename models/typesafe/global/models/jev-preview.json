@@ -1,0 +1,45 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "decision"
+  ],
+  "catalogKey": "typesafe/jev-preview",
+  "codingVisible": false,
+  "colorToken": "#14b8a6",
+  "contextTokens": 65536,
+  "description": "`jev-preview` is TypeSafe's alias for the latest preview release; as of the 2026-12-29 official Models page it resolves to `jev-1.16.0` (Jev 1.16, launched 2026-12-16). Its response `model` field returns the resolved versioned ID. Introductory input rate $0.021 / Mtok through 2026-12-31 UTC, then $0.042 / Mtok from 2027-01-01 UTC; output tokens free. `jev-latest` continues to resolve to `jev-1.14.0`.",
+  "displayName": "Jev Preview",
+  "familyCode": "jev",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "lifecycle": "preview",
+  "maxInputTokens": 32768,
+  "modelId": "jev-preview",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "decision",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://docs.typesafe.ai/models"
+  },
+  "strengths": [
+    "SDK default alias",
+    "Always newest version",
+    "Typed decisions",
+    "Calibrated confidence"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "typesafe",
+  "vendorName": "TypeSafe AI"
+}

@@ -1,6 +1,6 @@
 {
-  "catalogVersion": "2026.11.26.3",
-  "observedAt": "2026-11-26T00:00:00Z",
+  "catalogVersion": "2026.12.29.1",
+  "observedAt": "2026-12-29T00:00:00Z",
   "schemaVersion": "1.1.0",
   "vendors": [
     {
@@ -24,13 +24,13 @@
           "modelId": "web_tools"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
         "https://api-docs.deepseek.com/zh-cn/updates/"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "9a47b2164edcda0392897c7bc4e3f5ef219ccf4a854412663a413b9695a34953",
+      "sourceSnapshotHash": "d3ac192520b82ac4a7daf895fa7993c9f867f22069a27abd55e8b2f60a1a0ea6",
       "vendorCode": "deepseek"
     },
     {
@@ -54,13 +54,13 @@
           "modelId": "web_tools"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://api-docs.deepseek.com/quick_start/pricing",
         "https://api-docs.deepseek.com/updates/"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "bba24a0d100326178e80036cee32410b82e6ccd05d4f5404f342f8f43760b48c",
+      "sourceSnapshotHash": "cccad2b542f3a61e7a1b59df32bbd5b1b8ea53b1ff50cd2dbccfb884b8164a2f",
       "vendorCode": "deepseek"
     },
     {
@@ -138,17 +138,17 @@
           "modelId": "speech-2.8-turbo"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://platform.minimaxi.com/docs/guides/models-intro",
         "https://platform.minimaxi.com/docs/guides/music-generation",
         "https://platform.minimaxi.com/docs/guides/pricing-paygo",
         "https://platform.minimaxi.com/docs/guides/speech-to-text",
-        "https://platform.minimaxi.com/docs/guides/text-chat",
+        "https://platform.minimax.cn/docs/guides/text-generation",
         "https://platform.minimaxi.com/docs/guides/text-generation"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "806b237d4a29c336af46391c7b2faeff2980a624b247836c70c31b9779dd54aa",
+      "sourceSnapshotHash": "43aa01c7496a3c3a77ed765b071b5120515b6bdb40ab7adb1ead43fd8b43e656",
       "vendorCode": "minimax"
     },
     {
@@ -226,7 +226,7 @@
           "modelId": "speech-2.8-turbo"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://platform.minimax.io/docs/api-reference/music-generation",
         "https://platform.minimax.io/docs/guides/image-generation",
@@ -235,12 +235,11 @@
         "https://platform.minimax.io/docs/guides/pricing-paygo",
         "https://platform.minimax.io/docs/guides/pricing-video",
         "https://platform.minimax.io/docs/guides/speech-to-text",
-        "https://platform.minimax.io/docs/guides/text-chat",
         "https://platform.minimax.io/docs/guides/text-generation",
         "https://www.minimax.io/blog/minimax-m3"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "f7a8dbfffaa4e2e9fe39dae31ecd2c338b79548eeeab7b921ea424fc71822b97",
+      "sourceSnapshotHash": "1791ee03527e37b45fffd5d83c0ba373de0f3c29d7d09af71626b938e64360b0",
       "vendorCode": "minimax"
     },
     {
@@ -262,18 +261,23 @@
         },
         {
           "modelId": "kimi-k3.1-pro-highspeed"
+        },
+        {
+          "modelId": "kimi-k3.2-flash"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://platform.kimi.com/",
         "https://platform.kimi.com/docs/pricing/chat-k25",
         "https://platform.kimi.com/docs/pricing/chat-k26",
         "https://platform.kimi.com/docs/pricing/chat-k27-code",
-        "https://www.kimi.com/blog/kimi-k3"
+        "https://www.kimi.com/blog/kimi-k3",
+        "https://platform.kimi.com/docs/models",
+        "https://platform.kimi.com/docs/pricing/chat"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "69583f539dd08d885deb7a3a3a357c502677711d1ec44752b1094d48d3cdfbb9",
+      "sourceSnapshotHash": "a63a49507b99f7daf350dcd64e9ffd83f740fa42c59f6711ac4021246b8a713e",
       "vendorCode": "moonshot"
     },
     {
@@ -295,18 +299,23 @@
         },
         {
           "modelId": "kimi-k3.1-pro-highspeed"
+        },
+        {
+          "modelId": "kimi-k3.2-flash"
         }
       ],
-      "observedAt": "2026-12-21T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://platform.kimi.ai/",
         "https://platform.kimi.ai/docs/pricing/chat-k25",
         "https://platform.kimi.ai/docs/pricing/chat-k26",
         "https://platform.kimi.ai/docs/pricing/chat-k27-code",
-        "https://www.kimi.com/blog/kimi-k3"
+        "https://www.kimi.com/blog/kimi-k3",
+        "https://platform.kimi.ai/docs/models",
+        "https://platform.kimi.ai/docs/pricing/chat"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "279d4165da6b5078de092390ec60ae500c45fab7e7af42a2bf60814337faf4af",
+      "sourceSnapshotHash": "a150b33a2c2395c4895b363f1a2b8f5705cfd8d3aebcd87c1cbcc56f865f51e4",
       "vendorCode": "moonshot"
     },
     {
@@ -333,14 +342,14 @@
           "modelId": "mimo-v2.6-pro-ultraspeed"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
         "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
         "https://platform.xiaomimimo.com"
       ],
       "regionCode": "global",
-      "sourceSnapshotHash": "08ecef0b09c957869d1f10fba986c4e139fd9523ee5a07c0393d1eff6a81d07c",
+      "sourceSnapshotHash": "7b3aea1c57d536af59be119a93d91e9bbe3fca3c66f3cd3917bfbcfd5781b7f5",
       "vendorCode": "xiaomi"
     },
     {
@@ -367,14 +376,14 @@
           "modelId": "mimo-v2.6-pro-ultraspeed"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
         "https://mimo.mi.com/docs/zh-CN/quick-start/summary/model",
         "https://platform.xiaomimimo.com"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "440fb1133ac4ea99372a8aeecc716b6596e9d2228b82d4f54b0823196a241a49",
+      "sourceSnapshotHash": "9b4b26e728f374b387e7840c5b664c32c56012fe441bb03e7932abe11b269b1d",
       "vendorCode": "xiaomi"
     },
     {
@@ -428,12 +437,12 @@
           "modelId": "glm-tts"
         }
       ],
-      "observedAt": "2026-11-26T00:00:00Z",
+      "observedAt": "2026-12-29T00:00:00Z",
       "officialUrls": [
         "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2"
       ],
       "regionCode": "cn",
-      "sourceSnapshotHash": "e478e95639c9795426d7df95e27cb59ad5f2448814d3df1249e6bed0fc328d7b",
+      "sourceSnapshotHash": "14dc55bf93f1e79bdc8b1beca292ae0aac25ca3eeeb65a925ef7c233eb96500b",
       "vendorCode": "zhipu"
     }
   ]

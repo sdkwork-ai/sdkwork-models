@@ -16,6 +16,7 @@
   "latencyP95Ms": 4000,
   "lifecycle": "deprecated",
   "modelId": "whisper-1",
+  "officialRetirementDate": "2027-02-26",
   "outputModalities": [
     "text"
   ],
@@ -28,7 +29,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
@@ -43,6 +44,5 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.800000",
-  "officialRetirementDate": "2027-02-26"
+  "winRate": "0.800000"
 }

@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "minimax",
-  "regionCode": "cn",
   "catalogKey": "minimax/MiniMax-H3-Image-Highspeed",
-  "modelId": "MiniMax-H3-Image-Highspeed",
   "currency": "CNY",
+  "modelId": "MiniMax-H3-Image-Highspeed",
   "prices": [
     {
       "billability": "chargeable",
@@ -19,6 +16,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "inputType": "text",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -34,12 +32,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "unitPrice": "15.000000",
-      "unitSize": "1000000",
-      "inputType": "text"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -54,6 +51,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "inputType": "image",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -69,12 +67,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "unitPrice": "20.000000",
-      "unitSize": "1000000",
-      "inputType": "image"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -92,6 +89,7 @@
       "meterCode": "image_output_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
+      "outputType": "image",
       "priceBookCode": "models.minimax.cn.official",
       "priceId": "minimax-cn-h3-image-highspeed-output",
       "priceSide": "official",
@@ -104,12 +102,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "unitPrice": "50.000000",
-      "unitSize": "1000000",
-      "outputType": "image"
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "minimax"
 }

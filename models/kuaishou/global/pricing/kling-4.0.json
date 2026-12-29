@@ -18,6 +18,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-no-input-res-720p",
@@ -31,13 +32,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "no_input_res_720p",
       "unitPrice": "0.140000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -54,6 +54,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-no-input-res-1080p",
@@ -67,13 +68,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "no_input_res_1080p",
       "unitPrice": "0.210000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -90,6 +90,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-le-output-res-720p",
@@ -103,13 +104,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_le_output_res_720p",
       "unitPrice": "0.084000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -126,6 +126,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-le-output-res-1080p",
@@ -139,13 +140,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_le_output_res_1080p",
       "unitPrice": "0.126000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -162,6 +162,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-gt-output-res-720p",
@@ -175,13 +176,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_gt_output_res_720p",
       "unitPrice": "0.084000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -198,6 +198,7 @@
       "effectiveFrom": "2026-11-01T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-gt-output-res-1080p",
@@ -211,13 +212,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_gt_output_res_1080p",
       "unitPrice": "0.126000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -234,6 +234,7 @@
       "effectiveFrom": "2026-11-23T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-no-input-res-4k",
@@ -247,13 +248,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "no_input_res_4k",
       "unitPrice": "0.490000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -270,6 +270,7 @@
       "effectiveFrom": "2026-11-23T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-le-output-res-4k",
@@ -283,13 +284,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_le_output_res_4k",
       "unitPrice": "0.294000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     },
     {
       "billability": "chargeable",
@@ -306,6 +306,7 @@
       "effectiveFrom": "2026-11-23T00:00:00Z",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
       "operationCode": "video.generate",
       "priceBookCode": "models.kuaishou.global.official",
       "priceId": "kuaishou-global-kling-4-0-second-input-gt-output-res-4k",
@@ -319,13 +320,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
       },
       "tierCode": "input_gt_output_res_4k",
       "unitPrice": "0.294000",
-      "unitSize": "1",
-      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed."
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",

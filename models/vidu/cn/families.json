@@ -17,11 +17,11 @@
       "sortOrder": 20
     },
     {
+      "defaultModel": "viduq2",
       "displayName": "Vidu Image",
       "familyCode": "vidu-image",
       "familyType": "image",
       "primaryModality": "image",
-      "defaultModel": "viduq2",
       "sortOrder": 25
     },
     {

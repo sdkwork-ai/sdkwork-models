@@ -1,6 +1,6 @@
 # SDKWork Models - Vendor & Model Architecture
 
-Generated: 2026-11-26
+Generated: 2026-12-29
 
 > 本文件由 `tools/generate-vendor-model-architecture-doc.mjs` 从模型目录生成，请勿手改。
 > 口径：模型表仅收录 `shelfState = listed` 的模型；`Context` = `contextTokens / 1000` 向下取整；
@@ -153,9 +153,11 @@ Generated: 2026-11-26
 | claude-opus-4-8 | 1000K | chat | USD 5.00 / 25.00 |
 | claude-opus-5 | 1000K | chat, reasoning | USD 5.00 / 25.00 |
 | claude-opus-5-5 | 1000K | chat, reasoning | USD 4.00 / 20.00 |
+| claude-opus-5-6 | 1000K | chat, reasoning | USD 4.00 / 20.00 |
 | claude-sonnet-4-6 | 1000K | chat | USD 3.00 / 15.00 |
 | claude-sonnet-5 | 1000K | chat | USD 2.00 / 10.00 |
 | claude-sonnet-5-5 | 1000K | chat | USD 2.00 / 10.00 |
+| claude-sonnet-5-6 | 1000K | chat | USD 2.00 / 10.00 |
 
 ### Baidu AI Cloud (baidu)
 
@@ -457,6 +459,7 @@ Generated: 2026-11-26
 |----------|---------|------------|------------------------|
 | kimi-k3.1-pro | 1048K | chat | CNY 13.00 / 68.00 |
 | kimi-k3.1-pro-highspeed | 1048K | chat | CNY 26.00 / 136.00 |
+| kimi-k3.2-flash | 1048K | chat | CNY 2.00 / 8.00 |
 
 **Region: GLOBAL** (USD)
 
@@ -464,6 +467,7 @@ Generated: 2026-11-26
 |----------|---------|------------|------------------------|
 | kimi-k3.1-pro | 1048K | chat | USD 2.00 / 10.00 |
 | kimi-k3.1-pro-highspeed | 1048K | chat | USD 4.00 / 20.00 |
+| kimi-k3.2-flash | 1048K | chat | USD 0.30 / 1.20 |
 
 ### Mureka (mureka)
 
@@ -508,6 +512,7 @@ Generated: 2026-11-26
 | gpt-6.2-sol-healthcare | 1050K | chat | USD 2.00 / 10.00 |
 | gpt-6.3-astra | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-6.3-astra-healthcare | 1050K | chat | USD 8.00 / 40.00 |
+| gpt-6.3-astra-law | 1050K | chat | USD 8.00 / 40.00 |
 | gpt-audio-1.5 | 128K | audio, chat | USD 2.50 / 10.00 |
 | gpt-image-2.5-flare | N/A | image | N/A |
 | gpt-image-2.5-sunburst | N/A | image | N/A |
@@ -740,7 +745,9 @@ Generated: 2026-11-26
 |----------|---------|------------|------------------------|
 | jev-1.13.0 | 65K | decision | N/A |
 | jev-1.14.0 | 65K | decision | N/A |
+| jev-1.16.0 | 65K | decision | N/A |
 | jev-latest | 65K | decision | N/A |
+| jev-preview | 65K | decision | N/A |
 
 ### Vidu (vidu)
 
@@ -853,8 +860,8 @@ Generated: 2026-11-26
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 294 | 282 |
-| GLOBAL | 22 | 488 | 469 |
+| CN | 15 | 296 | 283 |
+| GLOBAL | 22 | 494 | 475 |
 
 ### Client API Support
 
@@ -888,5 +895,5 @@ Generated: 2026-11-26
 | sfx | 4 |
 | streaming | 3 |
 | code | 2 |
+| decision | 2 |
 | tool | 2 |
-| decision | 1 |

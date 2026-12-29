@@ -21,15 +21,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "c454a7b9319aa254183b6e6444fdc9fb72836b1a9775f6aba296082c9269dcdc",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "5.000000",
-      "unitSize": "1000000",
-      "rateHash": "c454a7b9319aa254183b6e6444fdc9fb72836b1a9775f6aba296082c9269dcdc"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -49,15 +49,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "1e09823bd2f844392595fa4bed8c78e26feb9f923ce05113269d5318b0e19587",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "0.500000",
-      "unitSize": "1000000",
-      "rateHash": "1e09823bd2f844392595fa4bed8c78e26feb9f923ce05113269d5318b0e19587"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -77,15 +77,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "98a2075bbcff3f57fdd6132396594765040c5eb8f62efcc87b23fcbba4d9e9ab",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "30.000000",
-      "unitSize": "1000000",
-      "rateHash": "98a2075bbcff3f57fdd6132396594765040c5eb8f62efcc87b23fcbba4d9e9ab"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -105,15 +105,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "2e9052d5b66e841348e0a8b054c372d9a3687f7e0055f1c043efd60f9f41e140",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "10.000000",
-      "unitSize": "1000",
-      "rateHash": "2e9052d5b66e841348e0a8b054c372d9a3687f7e0055f1c043efd60f9f41e140"
+      "unitSize": "1000"
     },
     {
       "billability": "chargeable",
@@ -133,15 +133,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "2b01550347d83ceaf2359c29204389e61367f652d832f0d1d57e5de2c8c0ab7e",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "2.500000",
-      "unitSize": "1000",
-      "rateHash": "2b01550347d83ceaf2359c29204389e61367f652d832f0d1d57e5de2c8c0ab7e"
+      "unitSize": "1000"
     },
     {
       "billability": "chargeable",
@@ -161,15 +161,15 @@
       "productCode": "models.openai.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "07413fb71f7680613c58d820494f3ba625ea72dd647c8f833bcb55e8630e392e",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "0.030000",
-      "unitSize": "1",
-      "rateHash": "07413fb71f7680613c58d820494f3ba625ea72dd647c8f833bcb55e8630e392e"
+      "unitSize": "1"
     }
   ],
   "regionCode": "global",

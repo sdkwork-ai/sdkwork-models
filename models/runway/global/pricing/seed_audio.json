@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "runway",
-  "regionCode": "global",
   "catalogKey": "runway/seed_audio",
-  "modelId": "seed_audio",
   "currency": "USD",
+  "modelId": "seed_audio",
   "prices": [
     {
       "billability": "chargeable",
@@ -16,6 +13,7 @@
       "effectiveTo": null,
       "meterCode": "audio_output_second",
       "minimumQuantity": "0",
+      "notes": "0.25 credits per second = $0.0025/s; 5-credit ($0.05) minimum per generation.",
       "operationCode": "audio.generate",
       "priceBookCode": "models.runway.global.official",
       "priceId": "runway-global-seed_audio-second",
@@ -29,12 +27,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
       },
       "unitPrice": "0.002500",
-      "unitSize": "1",
-      "notes": "0.25 credits per second = $0.0025/s; 5-credit ($0.05) minimum per generation."
+      "unitSize": "1"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
 }

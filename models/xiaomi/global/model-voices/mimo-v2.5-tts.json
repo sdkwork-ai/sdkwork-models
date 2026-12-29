@@ -3,10 +3,10 @@
     {
       "compatibility": "full",
       "isDefault": true,
+      "notes": "Use any preset voice_id from the MiMo voice library.",
       "sortOrder": 10,
       "voiceId": "_catalog_dynamic",
-      "voiceKey": "xiaomi/_catalog_dynamic",
-      "notes": "Use any preset voice_id from the MiMo voice library."
+      "voiceKey": "xiaomi/_catalog_dynamic"
     }
   ],
   "catalogKey": "xiaomi/mimo-v2.5-tts",
@@ -14,7 +14,7 @@
   "regionCode": "global",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://mimo.mi.com/docs/en-US/quick-start/summary/model"
   },
   "vendorCode": "xiaomi"

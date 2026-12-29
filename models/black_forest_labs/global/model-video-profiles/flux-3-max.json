@@ -61,7 +61,7 @@
   "regionCode": "global",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://docs.bfl.ai/flux_3/flux3_video"
   },
   "vendorCode": "black_forest_labs"

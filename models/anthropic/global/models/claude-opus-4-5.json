@@ -7,7 +7,7 @@
   "codingVisible": true,
   "colorToken": "#c2410c",
   "contextTokens": 200000,
-  "description": "Legacy Claude Opus 4.5 (200K context, 64K max output); the official dedicated page recommends migrating to Claude Opus 5.5. Listed at $5 input / $25 output per MTok. Officially deprecated 2026-11-23; announced retirement 2027-01-22. Replacement: claude-opus-5-5.",
+  "description": "Legacy Claude Opus 4.5 (200K context, 64K max output); the official dedicated page recommends migrating to Claude Opus 5.5. Listed at $5 input / $25 output per MTok. Officially deprecated 2026-11-23; announced retirement 2027-01-22. Replacement: claude-opus-5-5. Anthropic 2026-11-23 retirement notice (Jan 22, 2027) recommends claude-opus-5-6, or claude-opus-5-5 if the data retention requirement cannot be met.",
   "displayName": "Claude Opus 4.5",
   "familyCode": "claude",
   "inputModalities": [
@@ -18,18 +18,19 @@
   "maxInputTokens": 200000,
   "maxOutputTokens": 64000,
   "modelId": "claude-opus-4-5",
+  "officialRetirementDate": "2027-01-22",
   "outputModalities": [
     "text"
   ],
   "primaryCapability": "chat",
   "regionCode": "global",
   "releaseStage": "deprecated",
-  "replacementModel": "claude-opus-5-5",
+  "replacementModel": "claude-opus-5-6",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
   },
   "supportsJsonSchema": false,
@@ -41,6 +42,5 @@
     "agent"
   ],
   "vendorCode": "anthropic",
-  "vendorName": "Anthropic",
-  "officialRetirementDate": "2027-01-22"
+  "vendorName": "Anthropic"
 }

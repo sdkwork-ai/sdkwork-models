@@ -1,0 +1,67 @@
+{
+  "catalogKey": "typesafe/jev-preview",
+  "currency": "USD",
+  "modelId": "jev-preview",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-16T00:00:00Z",
+      "effectiveTo": "2026-12-31T23:59:59Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "notes": "Jev 1.16 50% introductory rate $0.021 / Mtok through December 31, 2026 UTC; output tokens free; US-only endpoint is 1.1x.",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.typesafe.global.official",
+      "priceId": "typesafe-global-jev-preview-input-intro",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.typesafe.decision",
+      "quantityAggregation": "sum",
+      "rateHash": "11e8ac4ffde16888d95ff1e2b6d17398fd04fcf0c47f7c05a6a4486810855901",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-29T00:00:00Z",
+        "sourceUrl": "https://docs.typesafe.ai/models"
+      },
+      "unitPrice": "0.021000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-01T00:00:00Z",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "notes": "Jev 1.16 standard rate $0.042 / Mtok from January 1, 2027 00:00 UTC; output tokens free; US-only endpoint is 1.1x.",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.typesafe.global.official",
+      "priceId": "typesafe-global-jev-preview-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.typesafe.decision",
+      "quantityAggregation": "sum",
+      "rateHash": "7d0d9669a15d052a2c761f731e26a41ae6e64dc2e46247b475d4172032c4ecda",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-29T00:00:00Z",
+        "sourceUrl": "https://docs.typesafe.ai/models"
+      },
+      "unitPrice": "0.042000",
+      "unitSize": "1000000"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "typesafe"
+}

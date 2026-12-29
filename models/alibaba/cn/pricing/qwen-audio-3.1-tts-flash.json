@@ -21,15 +21,15 @@
       "productCode": "models.alibaba.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "8071253576620d0757b831e58de143543da5123b8c240e66e30cafb3e458d7c5",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-synthesis/"
       },
       "unitPrice": "1.500000",
-      "unitSize": "1000000",
-      "rateHash": "8071253576620d0757b831e58de143543da5123b8c240e66e30cafb3e458d7c5"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -49,15 +49,15 @@
       "productCode": "models.alibaba.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "d9703e9ba1e89d471b99c3bb0c62e4a1cdc3463045881e3bd15432a472b45534",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-synthesis/"
       },
       "unitPrice": "12.000000",
-      "unitSize": "1000000",
-      "rateHash": "d9703e9ba1e89d471b99c3bb0c62e4a1cdc3463045881e3bd15432a472b45534"
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "cn",

@@ -17,6 +17,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_1080p"
+      ],
       "profileCode": "t2v_range_1080p",
       "resolution": "1080p",
       "resolutionTierCode": "res_1080p",
@@ -25,10 +28,7 @@
         "duration": "3-15",
         "mode": "std",
         "resolution": "1080p"
-      },
-      "pricingTierCodes": [
-        "audio_res_1080p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -45,6 +45,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_4k"
+      ],
       "profileCode": "t2v_range_4k",
       "resolution": "4k",
       "resolutionTierCode": "res_4k",
@@ -53,10 +56,7 @@
         "duration": "3-15",
         "mode": "std",
         "resolution": "4k"
-      },
-      "pricingTierCodes": [
-        "audio_res_4k"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -73,6 +73,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_720p"
+      ],
       "profileCode": "t2v_range_720p",
       "resolution": "720p",
       "resolutionTierCode": "res_720p",
@@ -81,10 +84,7 @@
         "duration": "3-15",
         "mode": "std",
         "resolution": "720p"
-      },
-      "pricingTierCodes": [
-        "audio_res_720p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -100,6 +100,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_1080p"
+      ],
       "profileCode": "i2v_range_1080p",
       "resolution": "1080p",
       "resolutionTierCode": "res_1080p",
@@ -108,10 +111,7 @@
         "duration": "3-15",
         "mode": "pro",
         "resolution": "1080p"
-      },
-      "pricingTierCodes": [
-        "audio_res_1080p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -128,6 +128,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_4k"
+      ],
       "profileCode": "i2v_range_4k",
       "resolution": "4k",
       "resolutionTierCode": "res_4k",
@@ -136,10 +139,7 @@
         "duration": "3-15",
         "mode": "pro",
         "resolution": "4k"
-      },
-      "pricingTierCodes": [
-        "audio_res_4k"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -156,6 +156,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_720p"
+      ],
       "profileCode": "i2v_range_720p",
       "resolution": "720p",
       "resolutionTierCode": "res_720p",
@@ -164,10 +167,7 @@
         "duration": "3-15",
         "mode": "pro",
         "resolution": "720p"
-      },
-      "pricingTierCodes": [
-        "audio_res_720p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -183,6 +183,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_1080p"
+      ],
       "profileCode": "multi_shot_range_1080p",
       "resolution": "1080p",
       "resolutionTierCode": "res_1080p",
@@ -191,10 +194,7 @@
         "duration": "3-15",
         "mode": "multi_shot",
         "resolution": "1080p"
-      },
-      "pricingTierCodes": [
-        "audio_res_1080p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -211,6 +211,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_4k"
+      ],
       "profileCode": "multi_shot_range_4k",
       "resolution": "4k",
       "resolutionTierCode": "res_4k",
@@ -219,10 +222,7 @@
         "duration": "3-15",
         "mode": "multi_shot",
         "resolution": "4k"
-      },
-      "pricingTierCodes": [
-        "audio_res_4k"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -239,6 +239,9 @@
       "maxDurationSeconds": 15,
       "minDurationSeconds": 3,
       "outputAudio": true,
+      "pricingTierCodes": [
+        "audio_res_720p"
+      ],
       "profileCode": "multi_shot_range_720p",
       "resolution": "720p",
       "resolutionTierCode": "res_720p",
@@ -247,10 +250,7 @@
         "duration": "3-15",
         "mode": "multi_shot",
         "resolution": "720p"
-      },
-      "pricingTierCodes": [
-        "audio_res_720p"
-      ]
+      }
     },
     {
       "aspectRatios": [
@@ -364,7 +364,7 @@
   "regionCode": "global",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
   },
   "vendorCode": "kuaishou"

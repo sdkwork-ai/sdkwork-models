@@ -1,15 +1,21 @@
 {
   "apiFormat": "vendor_native",
-  "capabilities": ["video"],
+  "capabilities": [
+    "video"
+  ],
   "catalogKey": "alibaba/happyhorse-1.1-t2v",
   "codingVisible": false,
   "description": "HappyHorse 1.1 text-to-video with improved semantic understanding, cinematic shot control and motion. Supports 480P/720P/1080P, default 1080P; duration 3-15 integer seconds, default 5; aspect ratios 16:9, 9:16, 1:1, 4:3, 3:4, 4:5, 5:4, 9:21 and 21:9, default 16:9.",
   "displayName": "HappyHorse 1.1 Text to Video",
   "familyCode": "wanx-video",
-  "inputModalities": ["text"],
+  "inputModalities": [
+    "text"
+  ],
   "lifecycle": "active",
   "modelId": "happyhorse-1.1-t2v",
-  "outputModalities": ["video"],
+  "outputModalities": [
+    "video"
+  ],
   "primaryCapability": "video",
   "regionCode": "cn",
   "releaseStage": "active",
@@ -17,7 +23,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v"
   },
   "supportsJsonSchema": false,

@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "google",
-  "regionCode": "global",
-  "modelId": "gemini-embedding-001",
   "catalogKey": "google/gemini-embedding-001",
   "currency": "USD",
+  "modelId": "gemini-embedding-001",
   "prices": [
     {
       "billability": "chargeable",
@@ -13,6 +10,8 @@
       "conditions": [],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Gemini Embedding standard input price per 1M tokens; Batch rate not materialized in this change.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "embedding.create",
@@ -28,13 +27,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "0.150000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official Gemini Embedding standard input price per 1M tokens; Batch rate not materialized in this change."
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -49,6 +46,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-12-10T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Google Batch API rate per official pricing page.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "embedding.create",
@@ -64,14 +63,15 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
+      "tierCode": "batch",
       "unitPrice": "0.075000",
-      "unitSize": "1000000",
-      "effectiveTo": null,
-      "evidence": "Official Google Batch API rate per official pricing page.",
-      "tierCode": "batch"
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "google"
 }

@@ -32,11 +32,47 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-21T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.sand.ai/docs/model-pricing/"
       },
       "tierCode": "res_1080p",
       "unitPrice": "0.080000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-25T00:00:00Z",
+      "evidence": "Sand AI Platform 官方 Model & Pricing 页：Batch API pricing | 0.05 USD/s（Real-time API pricing | 0.08 USD/s）。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方 Batch API 单价 0.05 USD/s；离线批处理按实际执行条目结算，未派发条目不计费，执行/审核失败、取消或超时全额退款。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.sand_ai.global.official",
+      "priceId": "sand-ai-global-magi-2-second-1080p-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.sand_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e71403de00c0a75dd471f0900ab92e32135cf5dec3acd2252654513f86fc1803",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2026-12-29T00:00:00Z",
+        "sourceUrl": "https://platform.sand.ai/docs/model-pricing/"
+      },
+      "unitPrice": "0.050000",
       "unitSize": "1"
     }
   ],

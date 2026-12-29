@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_responses",
+  "capabilities": [
+    "chat"
+  ],
+  "catalogKey": "openai/gpt-6.3-astra-law",
+  "codingVisible": true,
+  "colorToken": "#7c2d12",
+  "contextTokens": 1050000,
+  "description": "GPT-6.3 Astra for Law is a legal-domain configuration of GPT-6.3 Astra listed in OpenAI's official grouped pricing table. Short context $8 input / $40 output / $0.40 cached input / $10 30m cache write / $20 12h cache write per 1M tokens; long context (>272,000 input tokens) $16 input / $60 output / $0.80 cached input / $20 30m cache write / $40 12h cache write.",
+  "displayName": "GPT-6.3 Astra for Law",
+  "familyCode": "gpt-6",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 1050,
+  "latencyP95Ms": 3600,
+  "lifecycle": "active",
+  "maxInputTokens": 922000,
+  "maxOutputTokens": 128000,
+  "modelId": "gpt-6.3-astra-law",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "rankScore": "1230.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2026-12-29T00:00:00Z",
+    "sourceUrl": "https://developers.openai.com/api/docs/models"
+  },
+  "strengths": [
+    "Legal reasoning",
+    "Long context",
+    "Coding"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "trendScore": "1.000000",
+  "usageScopes": [
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "openai",
+  "winRate": "0.995000"
+}

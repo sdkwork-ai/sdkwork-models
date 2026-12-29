@@ -1,15 +1,22 @@
 {
   "apiFormat": "openai_compatible",
-  "capabilities": ["image"],
+  "capabilities": [
+    "image"
+  ],
   "catalogKey": "alibaba/qwen-image-2.1-pro",
   "codingVisible": false,
   "description": "Qwen-Image 2.1 Pro unified text-to-image generation and image editing with native RGBA transparency, subject extraction, local masks and up to 10 reference images. size uses width*height with total pixels from 512*512 to 2048*2048 and aspect ratios from 1:8 to 8:1; when omitted the model recommends a suitable size. Billed per generated image regardless of supported size.",
   "displayName": "Qwen-Image 2.1 Pro",
   "familyCode": "qwen-image",
-  "inputModalities": ["text", "image"],
+  "inputModalities": [
+    "text",
+    "image"
+  ],
   "lifecycle": "active",
   "modelId": "qwen-image-2.1-pro",
-  "outputModalities": ["image"],
+  "outputModalities": [
+    "image"
+  ],
   "primaryCapability": "image",
   "regionCode": "cn",
   "releaseStage": "active",
@@ -17,7 +24,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-2-1-pro"
   },
   "supportsJsonSchema": false,

@@ -1,10 +1,7 @@
 {
-  "schemaVersion": "2.0.0",
-  "vendorCode": "tencent",
-  "regionCode": "cn",
   "catalogKey": "tencent/hy-image-v3.5-preview",
-  "modelId": "hy-image-v3.5-preview",
   "currency": "CNY",
+  "modelId": "hy-image-v3.5-preview",
   "prices": [
     {
       "billability": "chargeable",
@@ -15,6 +12,7 @@
       "effectiveFrom": "2026-12-10T00:00:00Z",
       "meterCode": "image_output_token",
       "minimumQuantity": "0",
+      "notes": "Official TokenHub price: CNY 10 per 1M image output tokens. 1K/2K: 15,000 tokens/image = CNY 0.15/image equivalent; 4K: 20,000 tokens/image = CNY 0.20/image equivalent. Do not treat these equivalents as fixed per-image billing.",
       "operationCode": "image.generate",
       "priceBookCode": "models.tencent.cn.official",
       "priceId": "tencent-cn-hy-image-v3-5-preview-image-output-token",
@@ -28,12 +26,14 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
       },
       "unitPrice": "10.000000",
-      "unitSize": "1000000",
-      "notes": "Official TokenHub price: CNY 10 per 1M image output tokens. 1K/2K: 15,000 tokens/image = CNY 0.15/image equivalent; 4K: 20,000 tokens/image = CNY 0.20/image equivalent. Do not treat these equivalents as fixed per-image billing."
+      "unitSize": "1000000"
     }
-  ]
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "tencent"
 }

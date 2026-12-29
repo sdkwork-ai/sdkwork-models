@@ -21,6 +21,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "inputType": "text",
+      "mediaType": "text",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -32,17 +34,15 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "0cb0cb33552d14afbe66aa042c43efdf454138d17c005d40dfd09a78492a94ea",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "5.000000",
-      "unitSize": "1000000",
-      "mediaType": "text",
-      "inputType": "text",
-      "rateHash": "0cb0cb33552d14afbe66aa042c43efdf454138d17c005d40dfd09a78492a94ea"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -57,6 +57,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "mediaType": "text",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -68,16 +69,15 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "c0b3ebd17146cf9f4cbaa4ab58749fe4aff240610a011074ca490d00a9ed22bd",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "1.250000",
-      "unitSize": "1000000",
-      "mediaType": "text",
-      "rateHash": "c0b3ebd17146cf9f4cbaa4ab58749fe4aff240610a011074ca490d00a9ed22bd"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -97,6 +97,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "inputType": "image",
+      "mediaType": "image",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -108,17 +110,15 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "23b141945e5fe5a003040b470f9f85458703b8f037f7a85d6f4d09f7322ee772",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "8.000000",
-      "unitSize": "1000000",
-      "mediaType": "image",
-      "inputType": "image",
-      "rateHash": "23b141945e5fe5a003040b470f9f85458703b8f037f7a85d6f4d09f7322ee772"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -133,6 +133,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "mediaType": "image",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -144,16 +145,15 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "6bf16b2b08209388660d0b67b64b2d3a47a76cae84702b851dc82ea035a33b88",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "2.000000",
-      "unitSize": "1000000",
-      "mediaType": "image",
-      "rateHash": "6bf16b2b08209388660d0b67b64b2d3a47a76cae84702b851dc82ea035a33b88"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -173,15 +173,15 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "644cd9a6d96e45adc3f96d5a9f501aa668683b6d1f2c62d5f1aeacfd3d45bb94",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
       "unitPrice": "30.000000",
-      "unitSize": "1000000",
-      "rateHash": "644cd9a6d96e45adc3f96d5a9f501aa668683b6d1f2c62d5f1aeacfd3d45bb94"
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -206,6 +206,10 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
+      "inputType": "text",
+      "mediaType": "text",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -217,20 +221,16 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "e6843cf425b64f164145117eeb8c72aec4df013d7ad3146adf545552b997a07a",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "2.500000",
-      "unitSize": "1000000",
-      "mediaType": "text",
-      "inputType": "text",
-      "rateHash": "e6843cf425b64f164145117eeb8c72aec4df013d7ad3146adf545552b997a07a",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "2.500000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -250,6 +250,9 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
+      "mediaType": "text",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -261,19 +264,16 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "c3c3ce0352d6ec51adbf6a84540bf8ed5208a452037df49f78c1b0816f972594",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "0.625000",
-      "unitSize": "1000000",
-      "mediaType": "text",
-      "rateHash": "c3c3ce0352d6ec51adbf6a84540bf8ed5208a452037df49f78c1b0816f972594",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "0.625000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -298,6 +298,10 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
+      "inputType": "image",
+      "mediaType": "image",
       "meterCode": "image_input_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -309,20 +313,16 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "323433f03c80501f03dff01c240e1ec972eed60bab8c898789c840684e800ad6",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "4.000000",
-      "unitSize": "1000000",
-      "mediaType": "image",
-      "inputType": "image",
-      "rateHash": "323433f03c80501f03dff01c240e1ec972eed60bab8c898789c840684e800ad6",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "4.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -342,6 +342,9 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
+      "mediaType": "image",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -353,19 +356,16 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "b6826026df610fb6b5e7734c4132a18e2962e178cf2823a2d86f38febcf8a639",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "1.000000",
-      "unitSize": "1000000",
-      "mediaType": "image",
-      "rateHash": "b6826026df610fb6b5e7734c4132a18e2962e178cf2823a2d86f38febcf8a639",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "1.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -380,6 +380,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-19T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "image_output_token",
       "minimumQuantity": "0",
       "operationCode": "image.generate",
@@ -391,18 +393,16 @@
       "productCode": "models.openai.image",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "bb48857b544615463ae0f60f750fe2c92fdfdcc31da9db9981f46d3ce4b92e16",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://developers.openai.com/api/docs/pricing"
       },
-      "unitPrice": "15.000000",
-      "unitSize": "1000000",
-      "rateHash": "bb48857b544615463ae0f60f750fe2c92fdfdcc31da9db9981f46d3ce4b92e16",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "15.000000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

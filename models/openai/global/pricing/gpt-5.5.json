@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "5.000000",
@@ -59,7 +59,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -88,7 +88,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "0.500000",
@@ -122,7 +122,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -151,7 +151,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "30.000000",
@@ -185,7 +185,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -205,6 +205,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -220,14 +222,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
-      "unitPrice": "2.500000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "2.500000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -247,6 +247,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_input_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -262,15 +264,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
-      "unitPrice": "5.000000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "5.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -285,6 +285,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -300,14 +302,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
-      "unitPrice": "0.250000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "0.250000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -327,6 +327,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_cache_read_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -342,15 +344,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
-      "unitPrice": "0.500000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "0.500000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -365,6 +365,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -380,14 +382,12 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
-      "unitPrice": "15.000000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "15.000000",
+      "unitSize": "1000000"
     },
     {
       "billability": "chargeable",
@@ -407,6 +407,8 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": null,
+      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page.",
       "meterCode": "llm_output_token",
       "minimumQuantity": "0",
       "operationCode": "inference.generate",
@@ -422,15 +424,13 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
-      "unitPrice": "22.500000",
-      "unitSize": "1000000",
       "tierCode": "batch",
-      "effectiveTo": null,
-      "evidence": "Official Batch API rate (50% of the standard rate) per official pricing page."
+      "unitPrice": "22.500000",
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

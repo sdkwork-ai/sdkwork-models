@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "1.500000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "9.000000",
@@ -81,7 +81,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "0.100000",
@@ -100,9 +100,12 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-09-17T00:00:00Z",
+      "effectiveTo": "2026-12-03T00:00:00Z",
+      "evidence": "Historical Omni 1.1 video output rate $17.50 per 1M tokens before automatic routing to 1.2 on 2026-12-03; current routed usage is priced as 1.2.",
       "meterCode": "video_output_token",
       "minimumQuantity": "0",
       "operationCode": "video.generate",
+      "outputType": "video",
       "priceBookCode": "models.google.global.official",
       "priceId": "google-gemini-omni-1.1-flash-video-output-historical",
       "priceSide": "official",
@@ -115,14 +118,11 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-10T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       "unitPrice": "17.500000",
-      "unitSize": "1000000",
-      "effectiveTo": "2026-12-03T00:00:00Z",
-      "outputType": "video",
-      "evidence": "Historical Omni 1.1 video output rate $17.50 per 1M tokens before automatic routing to 1.2 on 2026-12-03; current routed usage is priced as 1.2."
+      "unitSize": "1000000"
     }
   ],
   "regionCode": "global",

@@ -7,8 +7,8 @@
   "catalogKey": "zhipu/glm-4-voice",
   "codingVisible": false,
   "colorToken": "#7c3aed",
-  "description": "Zhipu GLM-4-Voice end-to-end speech model that understands and generates Chinese and English audio for real-time voice conversations, with adjustable emotion, tone, speed, and dialect. 8K context, 4K max output. Official pricing is CNY 80 per 1M audio input or output tokens.",
   "contextTokens": 8192,
+  "description": "Zhipu GLM-4-Voice end-to-end speech model that understands and generates Chinese and English audio for real-time voice conversations, with adjustable emotion, tone, speed, and dialect. 8K context, 4K max output. Official pricing is CNY 80 per 1M audio input or output tokens.",
   "displayName": "GLM-4-Voice",
   "familyCode": "glm-voice",
   "inputModalities": [
@@ -28,7 +28,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-11-26T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-4-voice"
   },
   "strengths": [

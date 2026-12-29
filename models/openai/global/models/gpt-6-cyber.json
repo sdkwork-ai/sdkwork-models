@@ -6,6 +6,7 @@
   "catalogKey": "openai/gpt-6-cyber",
   "codingVisible": true,
   "colorToken": "#1e3a8a",
+  "contextTokens": 1050000,
   "description": "GPT-6 Cyber is OpenAI’s cybersecurity specialist model for defensive security workflows, priced at $20 input / $100 output per 1M tokens with $2 cached input and prompt cache writes at $25 (30m) / $50 (12h).",
   "displayName": "GPT-6 Cyber",
   "familyCode": "gpt-6",
@@ -30,7 +31,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6-cyber"
   },
   "strengths": [
@@ -48,6 +49,5 @@
     "agent"
   ],
   "vendorCode": "openai",
-  "winRate": "0.996000",
-  "contextTokens": 1050000
+  "winRate": "0.996000"
 }

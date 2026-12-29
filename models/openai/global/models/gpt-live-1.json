@@ -16,6 +16,7 @@
   ],
   "lifecycle": "deprecated",
   "modelId": "gpt-live-1",
+  "officialRetirementDate": "2027-06-01",
   "outputModalities": [
     "text",
     "audio"
@@ -23,11 +24,12 @@
   "primaryCapability": "audio",
   "regionCode": "global",
   "releaseStage": "deprecated",
+  "replacementModel": "gpt-live-1.1",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "supportsJsonSchema": false,
@@ -37,7 +39,5 @@
     "chat"
   ],
   "vendorCode": "openai",
-  "vendorName": "OpenAI",
-  "replacementModel": "gpt-live-1.1",
-  "officialRetirementDate": "2027-06-01"
+  "vendorName": "OpenAI"
 }

@@ -21,15 +21,15 @@
       "productCode": "models.tencent.audio",
       "quantityAggregation": "sum",
       "quantityStep": "1",
+      "rateHash": "66283c0b830e57d6dcf539aecbc20a7ef33b8a7fd34014aa5d99f34365c41a3f",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-11-26T00:00:00Z",
+        "observedAt": "2026-12-29T00:00:00Z",
         "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
       },
       "unitPrice": "0.013200",
-      "unitSize": "1",
-      "rateHash": "66283c0b830e57d6dcf539aecbc20a7ef33b8a7fd34014aa5d99f34365c41a3f"
+      "unitSize": "1"
     }
   ],
   "regionCode": "cn",

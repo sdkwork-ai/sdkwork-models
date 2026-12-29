@@ -1,15 +1,22 @@
 {
   "apiFormat": "openai_compatible",
-  "capabilities": ["image"],
+  "capabilities": [
+    "image"
+  ],
   "catalogKey": "alibaba/z-image-turbo",
   "codingVisible": false,
   "description": "Z-Image-Turbo text-to-image model with Chinese and English text rendering. Outputs one PNG per request; size defaults to 1024*1536, supports total pixels from 512*512 to 2048*2048 and recommends 1024*1024 to 1536*1536. prompt_extend=false is the standard tier and prompt_extend=true is the thinking/intelligent prompt-rewrite tier; the two tiers have different per-image prices. It does not accept reference images for image editing.",
   "displayName": "Z-Image Turbo",
   "familyCode": "wanx",
-  "inputModalities": ["text"],
+  "inputModalities": [
+    "text"
+  ],
   "lifecycle": "active",
   "modelId": "z-image-turbo",
-  "outputModalities": ["image", "text"],
+  "outputModalities": [
+    "image",
+    "text"
+  ],
   "primaryCapability": "image",
   "regionCode": "cn",
   "releaseStage": "active",
@@ -17,7 +24,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://help.aliyun.com/zh/model-studio/z-image-turbo"
   },
   "supportsJsonSchema": false,

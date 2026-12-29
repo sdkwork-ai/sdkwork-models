@@ -16,6 +16,7 @@
   "latencyP95Ms": 2500,
   "lifecycle": "deprecated",
   "modelId": "tts-1-hd",
+  "officialRetirementDate": "2027-01-06",
   "outputModalities": [
     "audio"
   ],
@@ -28,7 +29,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
@@ -42,6 +43,5 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.860000",
-  "officialRetirementDate": "2027-01-06"
+  "winRate": "0.860000"
 }

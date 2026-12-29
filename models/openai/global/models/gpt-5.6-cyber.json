@@ -6,6 +6,7 @@
   "catalogKey": "openai/gpt-5.6-cyber",
   "codingVisible": true,
   "colorToken": "#111827",
+  "contextTokens": 400000,
   "description": "Our most advanced cybersecurity model for authorized vulnerability research and security testing. Recommended replacement for the deprecating gpt-5.4-cyber (API removal October 1, 2026).",
   "displayName": "GPT-5.6 Cyber",
   "familyCode": "gpt-5",
@@ -14,6 +15,8 @@
     "image"
   ],
   "lifecycle": "active",
+  "maxInputTokens": 272000,
+  "maxOutputTokens": 128000,
   "modelId": "gpt-5.6-cyber",
   "outputModalities": [
     "text"
@@ -25,7 +28,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-cyber"
   },
   "supportsJsonSchema": true,
@@ -37,8 +40,5 @@
     "chat"
   ],
   "vendorCode": "openai",
-  "vendorName": "OpenAI",
-  "contextTokens": 400000,
-  "maxInputTokens": 272000,
-  "maxOutputTokens": 128000
+  "vendorName": "OpenAI"
 }

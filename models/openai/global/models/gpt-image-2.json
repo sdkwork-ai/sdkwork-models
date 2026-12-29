@@ -17,6 +17,7 @@
   "latencyP95Ms": 16000,
   "lifecycle": "deprecated",
   "modelId": "gpt-image-2",
+  "officialRetirementDate": "2027-02-10",
   "outputModalities": [
     "image"
   ],
@@ -29,7 +30,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-10T00:00:00Z",
+    "observedAt": "2026-12-29T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/deprecations.md"
   },
   "strengths": [
@@ -44,6 +45,5 @@
   "usageScopes": [],
   "vendorCode": "openai",
   "vendorName": "OpenAI",
-  "winRate": "0.960000",
-  "officialRetirementDate": "2027-02-10"
+  "winRate": "0.960000"
 }
