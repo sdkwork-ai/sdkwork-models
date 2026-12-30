@@ -11,7 +11,7 @@ use sdkwork_models_catalog_service::domain::{
     ModelVendorDefinition, Money, PriceSide, PricingFormula, PricingFormulaTerm, PricingPlan,
     PricingRateCondition, PricingRateMetadata, PricingRateTier, PricingRateVariant,
     PricingSchedule, PricingWeeklyWindow, QuotaPolicy, ResolveModelMappingContext,
-    UpstreamAccountGroup, UpstreamAccountGroupMetricSnapshot, UpstreamAccountRoute,
+    UpstreamAccountGroup, UpstreamAccountRoute,
 };
 use sdkwork_models_catalog_service::ports::PricingCatalog;
 
@@ -139,13 +139,6 @@ impl PricingCatalog for JsonPricingCatalog {
 
     fn list_gateway_risk_rules(&self) -> Vec<GatewayRiskRule> {
         Vec::new()
-    }
-
-    fn find_latest_upstream_account_group_metric_snapshot(
-        &self,
-        _group_id: i64,
-    ) -> Option<UpstreamAccountGroupMetricSnapshot> {
-        None
     }
 
     fn find_pricing_plan(&self, _plan_code: &str) -> Option<PricingPlan> {

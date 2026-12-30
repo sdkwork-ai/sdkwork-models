@@ -12,7 +12,7 @@ use crate::domain::{
     PricingDimensionContext, PricingFormula, PricingFormulaTerm, PricingPlan, PricingRateCondition,
     PricingRateMetadata, PricingRateTier, PricingRateVariant, PricingRule, PricingSchedule,
     PricingWeeklyWindow, QuotaPolicy, ResolveModelMappingContext, ResourceDefinition,
-    UpstreamAccountGroup, UpstreamAccountGroupMetricSnapshot, UpstreamAccountRoute,
+    UpstreamAccountGroup, UpstreamAccountRoute,
 };
 use crate::ports::PricingCatalog;
 
@@ -172,13 +172,6 @@ impl PricingCatalog for TestPricingCatalog {
 
     fn list_gateway_risk_rules(&self) -> Vec<GatewayRiskRule> {
         Vec::new()
-    }
-
-    fn find_latest_upstream_account_group_metric_snapshot(
-        &self,
-        _account_group_id: i64,
-    ) -> Option<UpstreamAccountGroupMetricSnapshot> {
-        None
     }
 
     fn find_pricing_plan(&self, plan_code: &str) -> Option<PricingPlan> {

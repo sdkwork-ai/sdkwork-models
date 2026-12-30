@@ -9,8 +9,7 @@ mod routing;
 
 pub use access::{
     GatewayAccessPolicy, GatewayApiKey, GatewayApiKeyAccountGroupBinding, GatewayRiskRule,
-    QuotaPolicy, UpstreamAccountFallbackMode, UpstreamAccountGroup,
-    UpstreamAccountGroupMetricSnapshot, UpstreamAccountRoutingStrategy,
+    QuotaPolicy, UpstreamAccountFallbackMode, UpstreamAccountGroup, UpstreamAccountRoutingStrategy,
 };
 pub use catalog::{
     ensure_canonical_model_catalog_key, is_model_region_segment, model_catalog_scope_matches_key,

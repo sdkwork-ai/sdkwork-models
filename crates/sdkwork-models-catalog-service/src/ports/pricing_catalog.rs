@@ -2,7 +2,7 @@ use crate::domain::{
     AccountRateCard, AiModel, BillingMeter, GatewayAccessPolicy, GatewayApiKey, GatewayRiskRule,
     ModelMappingRule, ModelPrice, ModelUpstreamRoute, ModelVendorDefinition, PriceSide,
     PricingPlan, PricingRule, QuotaPolicy, ResolveModelMappingContext, UpstreamAccountGroup,
-    UpstreamAccountGroupMetricSnapshot, UpstreamAccountRoute,
+    UpstreamAccountRoute,
 };
 
 pub trait PricingCatalog {
@@ -52,10 +52,6 @@ pub trait PricingCatalog {
     fn find_access_policy(&self, policy_id: i64) -> Option<GatewayAccessPolicy>;
     fn find_quota_policy(&self, policy_id: i64) -> Option<QuotaPolicy>;
     fn list_gateway_risk_rules(&self) -> Vec<GatewayRiskRule>;
-    fn find_latest_upstream_account_group_metric_snapshot(
-        &self,
-        account_group_id: i64,
-    ) -> Option<UpstreamAccountGroupMetricSnapshot>;
     fn find_pricing_plan(&self, plan_code: &str) -> Option<PricingPlan>;
 
     fn list_pricing_rules(&self, _plan_code: &str) -> Vec<PricingRule> {

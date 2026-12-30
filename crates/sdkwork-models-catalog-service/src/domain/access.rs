@@ -294,33 +294,6 @@ impl GatewayAccessPolicy {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct UpstreamAccountGroupMetricSnapshot {
-    pub account_group_id: i64,
-    pub capacity_used: Option<DecimalValue>,
-    pub capacity_limit: Option<DecimalValue>,
-    pub usage_amount_total: Option<DecimalValue>,
-    pub snapshot_at: Option<String>,
-}
-
-impl UpstreamAccountGroupMetricSnapshot {
-    pub fn new(
-        account_group_id: i64,
-        capacity_used: Option<DecimalValue>,
-        capacity_limit: Option<DecimalValue>,
-        usage_amount_total: Option<DecimalValue>,
-        snapshot_at: Option<String>,
-    ) -> Self {
-        Self {
-            account_group_id,
-            capacity_used,
-            capacity_limit,
-            usage_amount_total,
-            snapshot_at,
-        }
-    }
-}
-
-#[derive(Debug, Clone, PartialEq, Eq)]
 pub struct QuotaPolicy {
     pub id: i64,
     pub quota_limit: Option<DecimalValue>,
