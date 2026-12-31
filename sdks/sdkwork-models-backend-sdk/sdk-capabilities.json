@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:040602b0f222020e7bf4ffd3f00f433cbc07348c1fc332f931cc2c6ac1b5d10c",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-models-backend-sdk",
+  "sdkName": "sdkwork-models-backend-sdk",
+  "title": "SDKWork Models Backend SDK",
+  "sdkOwner": "sdkwork-models",
+  "apiAuthority": "sdkwork-models-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": "SdkworkBackendClient",
+  "packageName": "@sdkwork/models-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/models-backend-sdk",
+      "transportPackageName": "sdkwork-models-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-models-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-models-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-models-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/models-backend-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-models-backend-sdk",
+      "transportPackageName": "sdkwork-models-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-models-backend-sdk-python",
+      "generatedOutput": "sdkwork-models-backend-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-models-backend-sdk",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-models-backend-sdk",
+      "transportPackageName": "sdkwork-models-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-models-backend-sdk-go",
+      "generatedOutput": "sdkwork-models-backend-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-models-backend-sdk",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-models-backend-sdk",
+      "transportPackageName": "sdkwork-models-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-models-backend-sdk-java",
+      "generatedOutput": "sdkwork-models-backend-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-models-backend-sdk:LATEST",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-models-backend-sdk",
+      "transportPackageName": "sdkwork-models-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-models-backend-sdk-rust",
+      "generatedOutput": "sdkwork-models-backend-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-models-backend-sdk",
+      "status": "declared",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai.modelMappings",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelMappings.list",
+          "callPath": "ai.modelMappings.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/model_mappings",
+          "auth": "dual-token",
+          "summary": "List model mappings"
+        },
+        {
+          "operationId": "modelMappings.create",
+          "callPath": "ai.modelMappings.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/model_mappings",
+          "auth": "dual-token",
+          "summary": "Create model mapping"
+        },
+        {
+          "operationId": "modelMappings.resolve",
+          "callPath": "ai.modelMappings.resolve",
+          "action": "resolve",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/model_mappings/resolve",
+          "auth": "dual-token",
+          "summary": "Resolve model mapping"
+        },
+        {
+          "operationId": "modelMappings.update",
+          "callPath": "ai.modelMappings.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/ai/model_mappings/{mappingId}",
+          "auth": "dual-token",
+          "summary": "Update model mapping"
+        },
+        {
+          "operationId": "modelMappings.delete",
+          "callPath": "ai.modelMappings.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/ai/model_mappings/{mappingId}",
+          "auth": "dual-token",
+          "summary": "Delete model mapping"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelRankings",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelRankings.list",
+          "callPath": "ai.modelRankings.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/model_rankings",
+          "auth": "dual-token",
+          "summary": "List model rankings"
+        },
+        {
+          "operationId": "modelRankings.refresh",
+          "callPath": "ai.modelRankings.refresh",
+          "action": "refresh",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/model_rankings/refresh",
+          "auth": "dual-token",
+          "summary": "Trigger model ranking refresh"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelRankings.jobs",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelRankings.jobs.list",
+          "callPath": "ai.modelRankings.jobs.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/model_rankings/jobs",
+          "auth": "dual-token",
+          "summary": "List model ranking refresh jobs"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelRankings.status",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelRankings.status.retrieve",
+          "callPath": "ai.modelRankings.status.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/model_rankings/status",
+          "auth": "dual-token",
+          "summary": "Retrieve model ranking refresh status"
+        }
+      ]
+    },
+    {
+      "name": "ai.models",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "models.list",
+          "callPath": "ai.models.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/models",
+          "auth": "dual-token",
+          "summary": "List models page"
+        },
+        {
+          "operationId": "models.create",
+          "callPath": "ai.models.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/models",
+          "auth": "dual-token",
+          "summary": "Create model"
+        },
+        {
+          "operationId": "models.sync",
+          "callPath": "ai.models.sync",
+          "action": "sync",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/models/sync",
+          "auth": "dual-token",
+          "summary": "Sync vendors and models"
+        },
+        {
+          "operationId": "models.update",
+          "callPath": "ai.models.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/ai/models/{modelId}",
+          "auth": "dual-token",
+          "summary": "Update model"
+        },
+        {
+          "operationId": "models.delete",
+          "callPath": "ai.models.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/ai/models/{modelId}",
+          "auth": "dual-token",
+          "summary": "Delete model"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVendors",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVendors.list",
+          "callPath": "ai.modelVendors.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/model_vendors",
+          "auth": "dual-token",
+          "summary": "List vendors"
+        },
+        {
+          "operationId": "modelVendors.create",
+          "callPath": "ai.modelVendors.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/model_vendors",
+          "auth": "dual-token",
+          "summary": "Create vendor"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVideoProfiles",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVideoProfiles.list",
+          "callPath": "ai.modelVideoProfiles.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/models/{modelId}/video_profiles",
+          "auth": "dual-token",
+          "summary": "List model video generation profiles"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVoices",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVoices.list",
+          "callPath": "ai.modelVoices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/models/{modelId}/voices",
+          "auth": "dual-token",
+          "summary": "List model TTS voices"
+        }
+      ]
+    },
+    {
+      "name": "ai.resourceGroups",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "resourceGroups.list",
+          "callPath": "ai.resourceGroups.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/resource_groups",
+          "auth": "dual-token",
+          "summary": "List resource groups page"
+        },
+        {
+          "operationId": "resourceGroups.create",
+          "callPath": "ai.resourceGroups.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/resource_groups",
+          "auth": "dual-token",
+          "summary": "Create resource group"
+        },
+        {
+          "operationId": "resourceGroups.update",
+          "callPath": "ai.resourceGroups.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/ai/resource_groups/{groupId}",
+          "auth": "dual-token",
+          "summary": "Update resource group"
+        },
+        {
+          "operationId": "resourceGroups.delete",
+          "callPath": "ai.resourceGroups.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/ai/resource_groups/{groupId}",
+          "auth": "dual-token",
+          "summary": "Delete resource group"
+        }
+      ]
+    },
+    {
+      "name": "ai.resourceGroups.resources",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "resourceGroups.resources.list",
+          "callPath": "ai.resourceGroups.resources.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/resource_groups/{groupIdOrCode}/resources",
+          "auth": "dual-token",
+          "summary": "List resource group resources page"
+        },
+        {
+          "operationId": "resourceGroups.resources.update",
+          "callPath": "ai.resourceGroups.resources.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/backend/v3/api/ai/resource_groups/{groupId}/resources/{resourceCode}",
+          "auth": "dual-token",
+          "summary": "Assign or update a resource-group member"
+        },
+        {
+          "operationId": "resourceGroups.resources.delete",
+          "callPath": "ai.resourceGroups.resources.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/backend/v3/api/ai/resource_groups/{groupId}/resources/{resourceCode}",
+          "auth": "dual-token",
+          "summary": "Detach a resource-group member"
+        }
+      ]
+    },
+    {
+      "name": "ai.resources",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "resources.list",
+          "callPath": "ai.resources.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/resources",
+          "auth": "dual-token",
+          "summary": "List assignable resources page"
+        },
+        {
+          "operationId": "resources.create",
+          "callPath": "ai.resources.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/ai/resources",
+          "auth": "dual-token",
+          "summary": "Create AI resource"
+        },
+        {
+          "operationId": "resources.update",
+          "callPath": "ai.resources.update",
+          "action": "update",
+          "httpMethod": "PUT",
+          "path": "/backend/v3/api/ai/resources/{resourceId}",
+          "auth": "dual-token",
+          "summary": "Update AI resource"
+        }
+      ]
+    },
+    {
+      "name": "ai.videoProfiles",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "videoProfiles.list",
+          "callPath": "ai.videoProfiles.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/video_profiles",
+          "auth": "dual-token",
+          "summary": "List video generation profiles"
+        }
+      ]
+    },
+    {
+      "name": "ai.voices",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "voices.list",
+          "callPath": "ai.voices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/ai/voices",
+          "auth": "dual-token",
+          "summary": "List TTS voices"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-backend-sdk",
+      "role": "appbase-backend-management-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-backend-api",
+      "apiPrefix": "/backend/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-backend-sdk",
+        "rust": "sdkwork-iam-backend-sdk",
+        "java": "com.sdkwork:sdkwork-iam-backend-sdk",
+        "python": "sdkwork-iam-backend-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-backend-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/models-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-models-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-models-backend-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "pnpm run sdk:generate",
+      "node tests/contract/models-openapi-contract.test.mjs",
+      "pnpm --filter @sdkwork/models-backend-sdk run typecheck"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

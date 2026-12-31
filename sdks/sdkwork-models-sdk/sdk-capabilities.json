@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:2d303edf49230959093d7a148b5180b63b4d6ef0fa753ea259307957863051e7",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-models-sdk",
+  "sdkName": "sdkwork-models-sdk",
+  "title": "SDKWork Models Catalog SDK",
+  "sdkOwner": "sdkwork-models",
+  "apiAuthority": "sdkwork-models-api",
+  "apiPrefix": null,
+  "surface": "open-api",
+  "protocol": "http-openapi",
+  "authModes": [],
+  "primaryClient": null,
+  "packageName": "@sdkwork/models-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/models-sdk",
+      "transportPackageName": "sdkwork-models-sdk-generated-typescript",
+      "workspace": "sdkwork-models-sdk-typescript",
+      "generatedOutput": "sdkwork-models-sdk-typescript/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "npm install @sdkwork/models-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-models",
+      "transportPackageName": "sdkwork-models-sdk-generated-typescript",
+      "workspace": "sdkwork-models-sdk-python",
+      "generatedOutput": "sdkwork-models-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-models",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork.models:sdkwork-models",
+      "transportPackageName": "sdkwork-models-sdk-generated-typescript",
+      "workspace": "sdkwork-models-sdk-java",
+      "generatedOutput": "sdkwork-models-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork.models:sdkwork-models:LATEST",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-models",
+      "transportPackageName": "sdkwork-models-sdk-generated-typescript",
+      "workspace": "sdkwork-models-sdk-rust",
+      "generatedOutput": "sdkwork-models-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-models",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "flutter",
+      "packageName": "sdkwork_models",
+      "transportPackageName": "sdkwork-models-sdk-generated-typescript",
+      "workspace": "sdkwork-models-sdk-flutter",
+      "generatedOutput": "sdkwork-models-sdk-flutter/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "flutter pub add sdkwork_models",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/models-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": []
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "pnpm --filter @sdkwork/models run test"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}

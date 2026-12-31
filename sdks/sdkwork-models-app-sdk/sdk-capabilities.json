@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:bb2516479addc6e05fbfe0e5d1b451be04ca43f818fd1b2ad7117244c6ee16b9",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-models-app-sdk",
+  "sdkName": "sdkwork-models-app-sdk",
+  "title": "Models App Sdk",
+  "sdkOwner": "sdkwork-models",
+  "apiAuthority": "sdkwork-models-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "anonymous",
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/models-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/models-app-sdk",
+      "transportPackageName": "sdkwork-models-app-sdk-generated-typescript",
+      "workspace": "sdkwork-models-app-sdk-typescript",
+      "generatedOutput": "sdkwork-models-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-models-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/models-app-sdk",
+      "status": "materialized",
+      "version": null
+    },
+    {
+      "language": "python",
+      "packageName": "sdkwork-models-app-sdk",
+      "transportPackageName": "sdkwork-models-app-sdk-generated-typescript",
+      "workspace": "sdkwork-models-app-sdk-python",
+      "generatedOutput": "sdkwork-models-app-sdk-python/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "pip install sdkwork-models-app-sdk",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "go",
+      "packageName": "github.com/sdkwork/sdkwork-models-app-sdk",
+      "transportPackageName": "sdkwork-models-app-sdk-generated-typescript",
+      "workspace": "sdkwork-models-app-sdk-go",
+      "generatedOutput": "sdkwork-models-app-sdk-go/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "go get github.com/sdkwork/sdkwork-models-app-sdk",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "java",
+      "packageName": "com.sdkwork:sdkwork-models-app-sdk",
+      "transportPackageName": "sdkwork-models-app-sdk-generated-typescript",
+      "workspace": "sdkwork-models-app-sdk-java",
+      "generatedOutput": "sdkwork-models-app-sdk-java/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "mvn dependency:get -Dartifact=com.sdkwork:sdkwork-models-app-sdk:LATEST",
+      "status": "declared",
+      "version": null
+    },
+    {
+      "language": "rust",
+      "packageName": "sdkwork-models-app-sdk",
+      "transportPackageName": "sdkwork-models-app-sdk-generated-typescript",
+      "workspace": "sdkwork-models-app-sdk-rust",
+      "generatedOutput": "sdkwork-models-app-sdk-rust/generated/server-openapi",
+      "generatedReadme": null,
+      "install": "cargo add sdkwork-models-app-sdk",
+      "status": "declared",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "ai.modelAccessChannelPresets",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelAccessChannelPresets.list",
+          "callPath": "ai.modelAccessChannelPresets.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/model_access_channel_presets",
+          "auth": "anonymous",
+          "summary": "List official model access channel presets"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelAccessChannels",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelAccessChannels.list",
+          "callPath": "ai.modelAccessChannels.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/model_access_channels",
+          "auth": "anonymous",
+          "summary": "List model access channels"
+        },
+        {
+          "operationId": "modelAccessChannels.upsert",
+          "callPath": "ai.modelAccessChannels.upsert",
+          "action": "upsert",
+          "httpMethod": "PUT",
+          "path": "/app/v3/api/ai/model_access_channels/{channelCode}",
+          "auth": "dual-token",
+          "summary": "Create or update a model access channel"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelRankings",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelRankings.list",
+          "callPath": "ai.modelRankings.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/model_rankings",
+          "auth": "anonymous",
+          "summary": "List model rankings"
+        }
+      ]
+    },
+    {
+      "name": "ai.models",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "models.list",
+          "callPath": "ai.models.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/models",
+          "auth": "anonymous",
+          "summary": "List models"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVendors",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVendors.list",
+          "callPath": "ai.modelVendors.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/model_vendors",
+          "auth": "anonymous",
+          "summary": "List model vendors"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVideoProfiles",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVideoProfiles.list",
+          "callPath": "ai.modelVideoProfiles.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/models/{modelId}/video_profiles",
+          "auth": "anonymous",
+          "summary": "List model video generation profiles"
+        }
+      ]
+    },
+    {
+      "name": "ai.modelVoices",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "modelVoices.list",
+          "callPath": "ai.modelVoices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/models/{modelId}/voices",
+          "auth": "anonymous",
+          "summary": "List model TTS voices"
+        }
+      ]
+    },
+    {
+      "name": "ai.videoProfiles",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "videoProfiles.list",
+          "callPath": "ai.videoProfiles.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/video_profiles",
+          "auth": "anonymous",
+          "summary": "List video generation profiles"
+        }
+      ]
+    },
+    {
+      "name": "ai.voices",
+      "tag": "ai",
+      "operations": [
+        {
+          "operationId": "voices.list",
+          "callPath": "ai.voices.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/ai/voices",
+          "auth": "anonymous",
+          "summary": "List TTS voices"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "sdkwork-iam-app-sdk",
+      "role": "appbase-app-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-iam-app-api",
+      "apiPrefix": "/app/v3/api",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/iam-app-sdk",
+        "rust": "sdkwork-iam-app-sdk",
+        "java": "com.sdkwork:sdkwork-iam-app-sdk",
+        "python": "sdkwork-iam-app-sdk",
+        "go": "github.com/sdkwork/sdkwork-iam-app-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/models-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-models-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-models-app-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
