@@ -11,6 +11,7 @@ import {
   stableJson,
   videoProfileCatalogKey,
 } from "./catalog-lib.mjs";
+import { MODEL_GATEWAY_ENDPOINTS } from "./generated/modelGatewayEndpoints.generated.mjs";
 
 const GENERATION_MODES_BY_INPUT = {
   text: "text_to_video",
@@ -30,7 +31,7 @@ const VENDOR_SOURCE_URLS = {
   runway: "https://docs.dev.runwayml.com/guides/pricing/",
   vidu: "https://platform.vidu.com/docs/pricing",
   xai: "https://docs.x.ai/docs/models",
-  zhipu: "https://open.bigmodel.cn/dev/api/videomodel/cogvideox",
+  zhipu: MODEL_GATEWAY_ENDPOINTS.ZHIPU_COGVIDEOX_MODEL_URL,
 };
 
 function isVideoGenerationModel(model) {
