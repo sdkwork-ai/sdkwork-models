@@ -1,6 +1,6 @@
 {
   "name": "@sdkwork/models-backend-sdk",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": false,
   "description": "Composed TypeScript consumer SDK for sdkwork-models backend catalog API.",
   "type": "module",
