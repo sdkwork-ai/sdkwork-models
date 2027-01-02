@@ -25,10 +25,46 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://elevenlabs.io/pricing/api"
       },
       "unitPrice": "0.002500",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "finetune"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-29T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Eleven Music $0.15/minute plus $1.50 per finetune.",
+      "meterCode": "api_item",
+      "minimumQuantity": "0",
+      "operationCode": "music.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-music-v2-5-finetune",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.music",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e78c3d2114e1c46bfe3ea2c96ea6096fdbdc35540aab36242c996761813dccfc",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "tierCode": "finetune",
+      "unitPrice": "1.500000",
       "unitSize": "1"
     }
   ],

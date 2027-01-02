@@ -12,7 +12,8 @@
   "familyCode": "gpt-6",
   "inputModalities": [
     "text",
-    "image"
+    "image",
+    "audio"
   ],
   "latencyP50Ms": 1000,
   "latencyP95Ms": 3500,
@@ -31,7 +32,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://developers.openai.com/api/docs/models"
   },
   "strengths": [

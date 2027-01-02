@@ -26,7 +26,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "unitPrice": "3.000000",
@@ -55,7 +55,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "unitPrice": "15.000000",
@@ -84,7 +84,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "unitPrice": "0.300000",
@@ -119,7 +119,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "tierCode": "cache_write_5m",
@@ -155,7 +155,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "tierCode": "cache_write_1h",
@@ -191,7 +191,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "tierCode": "batch",
@@ -227,11 +227,116 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
       },
       "tierCode": "batch",
       "unitPrice": "9.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k3-cache-read-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "7ac7f1ef19cf8343ae1e2a4f0e0e49b35e5f41a3575b4214ab72d777cc663fe7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.180000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch_cache_write_5m"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_cache_write_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k3-cache-write-5m-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "63d3897398e866ce263a96f22ff3a80b17f825d3f1645889d1a50ba5f3ca8acb",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+      },
+      "tierCode": "batch_cache_write_5m",
+      "unitPrice": "1.800000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch_cache_write_1h"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_cache_write_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k3-cache-write-1h-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "70d60e7ac7607397c9173863437540647d3669eed678529635b63469a36df9f5",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+      },
+      "tierCode": "batch_cache_write_1h",
+      "unitPrice": "3.600000",
       "unitSize": "1000000"
     }
   ],

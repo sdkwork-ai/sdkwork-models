@@ -24,12 +24,12 @@
   "primaryCapability": "chat",
   "regionCode": "global",
   "releaseStage": "retired",
-  "replacementModel": "claude-sonnet-5-5",
+  "replacementModel": "claude-sonnet-5-6",
   "routingState": "disabled",
   "schemaVersion": "1.0.0",
   "shelfState": "archived",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
   },
   "supportsJsonSchema": false,

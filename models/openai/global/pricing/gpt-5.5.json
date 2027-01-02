@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "5.000000",
@@ -59,7 +59,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -88,7 +88,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "0.500000",
@@ -122,7 +122,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -151,7 +151,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "unitPrice": "30.000000",
@@ -185,7 +185,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -222,7 +222,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "tierCode": "batch",
@@ -264,7 +264,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -302,7 +302,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "tierCode": "batch",
@@ -344,7 +344,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
@@ -382,7 +382,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "tierCode": "batch",
@@ -424,11 +424,242 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.openai.com/docs/pricing"
       },
       "thresholdTokens": 272000,
       "tierCode": "batch",
+      "unitPrice": "22.500000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "fast_mode"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Fast mode rate (2x Standard) per OpenAI pricing page.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-fast-mode-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "86e31604a3a37cfb7f355b720d451c041c326df4d2a5f3f79045a6c4c28a516f",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "tierCode": "fast_mode",
+      "unitPrice": "12.500000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "fast_mode"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Fast mode rate (2x Standard) per OpenAI pricing page.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-fast-mode-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "65a0b7c5d2058641224505f7dacc63a2e6b62c6f3b4b3270ff46ee497561df4b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "tierCode": "fast_mode",
+      "unitPrice": "75.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "fast_mode"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Fast mode rate (2x Standard) per OpenAI pricing page.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-fast-mode-cache-read",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "6f463d6b55b5a20c2fb2ad13ce4609f51f4782e1d16d9c1416e7b5abbaadcac3",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "tierCode": "fast_mode",
+      "unitPrice": "1.250000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "272000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "flex"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Flex processing rate = 50% of Standard rate.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-flex-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "dabcc90ec2cc387e9c1c92592848e7f49abf7be83ce84c0278aad0ed7c1df7a1",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 272000,
+      "tierCode": "flex",
+      "unitPrice": "5.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "272000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "flex"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Flex processing rate = 50% of Standard rate.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-flex-cache-read",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "6455978fd2c181fe51ad6e757cd0f7ccc2ec84fb0e935f2f24a40359c0fc1d2e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 272000,
+      "tierCode": "flex",
+      "unitPrice": "0.500000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "272000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "flex"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official Flex processing rate = 50% of Standard rate.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.openai.global.official",
+      "priceId": "openai-gpt-5-5-flex-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.openai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "adca3fef63ec4ca528d76b0911482e95c8a6b47022f42c4bf314a0dacdc887c1",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.openai.com/docs/pricing"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 272000,
+      "tierCode": "flex",
       "unitPrice": "22.500000",
       "unitSize": "1000000"
     }

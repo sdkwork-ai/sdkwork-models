@@ -1,0 +1,68 @@
+{
+  "catalogKey": "alibaba/qwen-audio-3.1-understanding",
+  "currency": "CNY",
+  "modelId": "qwen-audio-3.1-understanding",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-06T00:00:00Z",
+      "evidence": "Official price: input 6 CNY / 1M tokens, output 2.7 CNY / 1M tokens.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-audio-3-1-understanding-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5ebb9c859d895a5259bb2e8dfac98f6758e224f68639b39dbf8ebbbf3fb1678a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash"
+      },
+      "unitPrice": "6.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-06T00:00:00Z",
+      "evidence": "Official price: output 2.7 CNY / 1M tokens.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-audio-3-1-understanding-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "01e777bf1d4c4c95156f75bfe711a330b6ebed3f95fd48f36b319f585a61d2f4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash"
+      },
+      "unitPrice": "2.700000",
+      "unitSize": "1000000"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

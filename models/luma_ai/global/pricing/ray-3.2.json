@@ -39,7 +39,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_540p_dur_5s",
@@ -75,7 +75,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_720p_dur_5s",
@@ -111,7 +111,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_1080p_dur_5s",
@@ -147,7 +147,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_540p_dur_10s",
@@ -183,7 +183,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_720p_dur_10s",
@@ -219,7 +219,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_1080p_dur_10s",
@@ -255,7 +255,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_360p_dur_5s",
@@ -291,7 +291,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "res_360p_dur_10s",
@@ -327,7 +327,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_360p_dur_5s",
@@ -363,7 +363,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_360p_dur_10s",
@@ -399,7 +399,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_540p_dur_5s",
@@ -435,7 +435,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_540p_dur_10s",
@@ -471,7 +471,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_720p_dur_5s",
@@ -507,7 +507,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_720p_dur_10s",
@@ -543,7 +543,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_1080p_dur_5s",
@@ -579,7 +579,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "v2v_res_1080p_dur_10s",
@@ -615,7 +615,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_360p",
@@ -651,7 +651,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_540p",
@@ -687,7 +687,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_720p",
@@ -723,11 +723,551 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://lumalabs.ai/api/pricing"
       },
       "tierCode": "reframe_res_1080p",
       "unitPrice": "0.360000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_720p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 HDR output: 200 credits per 5s (40 credits/s) at 720p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-720p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "08ff5c5402e639d4ed8fe6bc56d5950980ed33ef6bd81bab2318ceb4b4613764",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "res_720p_hdr",
+      "unitPrice": "0.120000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 HDR output: 800 credits per 5s (160 credits/s) at 1080p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-1080p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "d002b80da0d3292c6d19a182e8d393eff1e20ca267f3be9c5950382acf0e09da",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "res_1080p_hdr",
+      "unitPrice": "0.480000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_720p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 HDR+EXR output: 300 credits per 5s (60 credits/s) at 720p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-720p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a12dba7b67a40bfcffbf4cf7f9d102ce148d2f06f7e051565d956eb425e45147",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "res_720p_hdr_exr",
+      "unitPrice": "0.180000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 HDR+EXR output: 1200 credits per 5s (240 credits/s) at 1080p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-1080p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "2495c750f8cbd98bab242c3ac32b526faed72964080225b7d8cf6389cd0d00aa",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "res_1080p_hdr_exr",
+      "unitPrice": "0.720000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_360p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR: 360 credits per 5s at 360p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-360p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "56c452952db34a9319e66da1dad52a63ad8e088e42e018d110e57e65ddfa7471",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_360p_hdr",
+      "unitPrice": "0.216000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_540p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR: 480 credits per 5s at 540p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-540p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "369792a3a9d1aa04bafbb34dcf8650a7e857082cdcfc9e49d4a4ad1217029cd8",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_540p_hdr",
+      "unitPrice": "0.288000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_720p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR: 720 credits per 5s at 720p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-720p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "d78bb893f94681bf59e55ca5ca6899f599f63486fa636aa35ee1e9bc87f2d5d6",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_720p_hdr",
+      "unitPrice": "0.432000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_1080p_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR: 1440 credits per 5s at 1080p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-1080p-hdr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "52f36bef3fa2fee54f6710959098aeb4e1608f22be7f20c6ac8dc815b66d1cb0",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_1080p_hdr",
+      "unitPrice": "0.864000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_360p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR+EXR: 540 credits per 5s at 360p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-360p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "88a91e27410ee550d7588f177aaca8ed859e90aa72271bc03aa32fb7750cee11",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_360p_hdr_exr",
+      "unitPrice": "0.324000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_540p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR+EXR: 720 credits per 5s at 540p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-540p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e6d4aacd45ed50a3d179c6fe517238c86dc92c0815a33efd6a9b2597f78a38c7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_540p_hdr_exr",
+      "unitPrice": "0.432000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_720p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR+EXR: 1080 credits per 5s at 720p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-720p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5684233589c2eb5e64be9f82d64c4f19794045f25b6f626272741cca3b245f55",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_720p_hdr_exr",
+      "unitPrice": "0.648000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "edit_res_1080p_hdr_exr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official ray-3.2 video edit HDR+EXR: 2160 credits per 5s at 1080p; 1 credit = $0.003 reference conversion.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-second-edit-1080p-hdr-exr",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a2518109ec4ceb26948e61901409c00659149f0ef0310221ef47bba2c7bc976b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "edit_res_1080p_hdr_exr",
+      "unitPrice": "1.296000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "extend_res_540p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official single-keyframe extend: 50 credits ($0.15) per 5s block at 540p.",
+      "meterCode": "video_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-result-extend-540p",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "47166a12a5c3c985e9b22a397c016126431db97e254a72e4c43118ad1d333260",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "extend_res_540p",
+      "unitPrice": "0.150000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "extend_res_720p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official single-keyframe extend: 100 credits ($0.30) per 5s block at 720p.",
+      "meterCode": "video_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-result-extend-720p",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "edf5ac660c0cc91272733c93419b61864db1e724e7d5e297be24e67a296453e5",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "extend_res_720p",
+      "unitPrice": "0.300000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "extend_res_1080p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-09-17T00:00:00Z",
+      "evidence": "Official single-keyframe extend: 400 credits ($1.20) per 5s block at 1080p.",
+      "meterCode": "video_result",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-ray-3-2-result-extend-1080p",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "47a28f86da42e2e089e97f1b77db730901c0c9226f19a0482ef3dfe6d71be741",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://lumalabs.ai/api/pricing"
+      },
+      "tierCode": "extend_res_1080p",
+      "unitPrice": "1.200000",
       "unitSize": "1"
     }
   ],

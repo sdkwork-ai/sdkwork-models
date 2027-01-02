@@ -15,20 +15,21 @@
   ],
   "latencyP50Ms": 2800,
   "latencyP95Ms": 10000,
-  "lifecycle": "active",
+  "lifecycle": "retired",
   "modelId": "stable-image-core",
+  "officialRetirementDate": "2026-12-10",
   "outputModalities": [
     "image"
   ],
   "primaryCapability": "image",
   "rankScore": "720.000000",
   "regionCode": "global",
-  "releaseStage": "active",
-  "routingState": "enabled",
+  "releaseStage": "retired",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "listed",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://platform.stability.ai/pricing"
   },
   "strengths": [

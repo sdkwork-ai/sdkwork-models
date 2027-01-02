@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/"
       },
       "unitPrice": "0.190000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/"
       },
       "unitPrice": "0.950000",
@@ -81,10 +81,115 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.kimi.ai/"
       },
       "unitPrice": "4.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k2-7-code-input-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.code",
+      "quantityAggregation": "sum",
+      "rateHash": "ca8fc1a3850fd7bf74697b34aecf69bbcae62c06a72406265322f8f47bdf7578",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.570000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k2-7-code-output-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.code",
+      "quantityAggregation": "sum",
+      "rateHash": "cb25796bce9e4d0f110520413b985afd3006b7840c147ee7874e5c899c763754",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/"
+      },
+      "tierCode": "batch",
+      "unitPrice": "2.400000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "batch"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official Batch API rate: 60% of standard price, including cache-hit and cache-write rates.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.moonshot.global.official",
+      "priceId": "moonshot-global-kimi-k2-7-code-cache-read-batch",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.moonshot.code",
+      "quantityAggregation": "sum",
+      "rateHash": "3ec242b733119b930c022045209aed713b75ecdb0db28a13be30bf16fb5e107a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.kimi.ai/"
+      },
+      "tierCode": "batch",
+      "unitPrice": "0.114000",
       "unitSize": "1000000"
     }
   ],

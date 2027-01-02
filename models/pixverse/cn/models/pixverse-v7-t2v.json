@@ -1,0 +1,47 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "pixverse/pixverse-v7-t2v",
+  "codingVisible": false,
+  "colorToken": "#ec4899",
+  "description": "PixVerse V7 text-to-video model on Bailian, supporting 3-60 second videos at 480P/720P/1080P/2K with or without audio. Official price (CNY/second): 480P 0.235, 720P 0.469, 1080P 0.939, 2K 1.76 (audio on and off are the same rate).",
+  "displayName": "PixVerse V7 T2V",
+  "familyCode": "pixverse-video",
+  "inputModalities": [
+    "text"
+  ],
+  "latencyP50Ms": 90000,
+  "latencyP95Ms": 240000,
+  "lifecycle": "active",
+  "modelId": "pixverse-v7-t2v",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "890.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v7-t2v"
+  },
+  "strengths": [
+    "Text to video",
+    "Multi-shot narrative",
+    "Native audio"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.940000",
+  "usageScopes": [],
+  "vendorCode": "pixverse",
+  "vendorName": "PixVerse",
+  "winRate": "0.900000"
+}

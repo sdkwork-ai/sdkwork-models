@@ -1,0 +1,65 @@
+{
+  "catalogKey": "elevenlabs/eleven_lipsync_v1",
+  "modelId": "eleven_lipsync_v1",
+  "profiles": [
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "elevenlabs/eleven_lipsync_v1/lipsync_range_1080p",
+      "displayName": "Lipsync · 1080p (videos up to 60 min)",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": true,
+      "maxDurationSeconds": 3600,
+      "minDurationSeconds": 1,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_1080p"
+      ],
+      "profileCode": "lipsync_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 10,
+      "wireParameters": {
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "elevenlabs/eleven_lipsync_v1/lipsync_range_4k",
+      "displayName": "Lipsync · 4K (videos up to 15 min)",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 900,
+      "minDurationSeconds": 1,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k"
+      ],
+      "profileCode": "lipsync_range_4k",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 20,
+      "wireParameters": {
+        "resolution": "4k"
+      }
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "1.0.0",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/pricing/api"
+  },
+  "vendorCode": "elevenlabs"
+}

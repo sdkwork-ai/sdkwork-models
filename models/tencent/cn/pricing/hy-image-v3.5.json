@@ -1,0 +1,39 @@
+{
+  "catalogKey": "tencent/hy-image-v3.5",
+  "currency": "CNY",
+  "modelId": "hy-image-v3.5",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official GA price: CNY 10 per 1M image output tokens; 1K/2K standard 15,000/20,000 tokens per image; 1K/2K transparent 22,500/30,000 tokens per image.",
+      "meterCode": "image_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.tencent.cn.official",
+      "priceId": "tencent-cn-hy-image-v3-5-image-output-token",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.tencent.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bcc7f656c658bfaf390865ce2cf4a534e72c996dcaf1d9760d38082a42bcc20a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
+      },
+      "unitPrice": "10.000000",
+      "unitSize": "1000000"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "tencent"
+}

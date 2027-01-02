@@ -1,0 +1,39 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "stepfun/stepaudio-3-chat",
+  "codingVisible": false,
+  "colorToken": "#0369a1",
+  "description": "StepAudio 3 voice chat model. Token pricing: audio input 2.70 CNY / 1M tokens, cache hit 0.70 CNY / 1M tokens, audio output 22.00 CNY / 1M tokens.",
+  "displayName": "StepAudio 3 Chat",
+  "familyCode": "step-audio-3",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "lifecycle": "active",
+  "modelId": "stepaudio-3-chat",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "860.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+  },
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "stepfun",
+  "vendorName": "StepFun"
+}

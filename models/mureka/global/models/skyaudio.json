@@ -1,0 +1,49 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio",
+    "music"
+  ],
+  "catalogKey": "mureka/skyaudio",
+  "codingVisible": false,
+  "colorToken": "#9333ea",
+  "description": "Mureka SkyAudio API family (released 2026-12-18): text-to-speech, voice design and text-to-audio generating dialogue, music and sound effects together. Official price $9/hour = $0.0025/second, billed in 1-second units. Endpoints: /v1/audio/tts-generate, /v1/audio/voice-generate, /v1/audio/t2a-generate.",
+  "displayName": "SkyAudio",
+  "familyCode": "skyaudio",
+  "inputModalities": [
+    "text"
+  ],
+  "latencyP50Ms": 35000,
+  "latencyP95Ms": 95000,
+  "lifecycle": "active",
+  "modelId": "skyaudio",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "820.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://platform.mureka.ai/pricing"
+  },
+  "strengths": [
+    "Least AI-flavored music",
+    "Vocal-arrangement-emotion balance",
+    "Breathable arrangement",
+    "Tightened prompt adherence",
+    "Character voice cloning"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "trendScore": "0.980000",
+  "usageScopes": [],
+  "vendorCode": "mureka",
+  "vendorName": "Mureka",
+  "winRate": "0.940000"
+}

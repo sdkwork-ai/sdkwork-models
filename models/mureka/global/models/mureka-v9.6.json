@@ -1,0 +1,49 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "music"
+  ],
+  "catalogKey": "mureka/mureka-v9.6",
+  "codingVisible": false,
+  "colorToken": "#9333ea",
+  "description": "Mureka V9.6 music generation model. Official pricing: Lyrics-to-song $0.15/song, Prompt-to-song $0.50/song, BGM generation $0.15/BGM; supports target song durations of 2-5 minutes. Official changelog uses request model value mureka-9.6.",
+  "displayName": "Mureka V9.6",
+  "familyCode": "mureka",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "latencyP50Ms": 35000,
+  "latencyP95Ms": 95000,
+  "lifecycle": "active",
+  "modelId": "mureka-v9.6",
+  "outputModalities": [
+    "music"
+  ],
+  "primaryCapability": "music",
+  "rankScore": "870.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://platform.mureka.ai/pricing"
+  },
+  "strengths": [
+    "Least AI-flavored music",
+    "Vocal-arrangement-emotion balance",
+    "Breathable arrangement",
+    "Tightened prompt adherence",
+    "Character voice cloning"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "trendScore": "0.980000",
+  "usageScopes": [],
+  "vendorCode": "mureka",
+  "vendorName": "Mureka",
+  "winRate": "0.940000"
+}

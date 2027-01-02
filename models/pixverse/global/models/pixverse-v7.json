@@ -1,0 +1,50 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "pixverse/pixverse-v7",
+  "codingVisible": false,
+  "colorToken": "#ec4899",
+  "description": "PixVerse V7 multimodal video generation model supporting up to 60-second videos at 480p/720p/1080p/2K with optional native audio. Reference-to-video supports up to 30 reference images, up to 5 reference videos (3-30s combined) and up to 5 audio references; output audio, reference images and audio add no charge, while reference video seconds are billed at the same per-second rate as output. Official rates: 8/16/32/60 credits per second at 480p/720p/1080p/2K (225 credits = $1).",
+  "displayName": "PixVerse V7",
+  "familyCode": "pixverse-video",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "latencyP50Ms": 90000,
+  "latencyP95Ms": 240000,
+  "lifecycle": "active",
+  "modelId": "pixverse-v7",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "900.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0"
+  },
+  "strengths": [
+    "Text to video",
+    "Image to video",
+    "Reference to video",
+    "Video extension"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.940000",
+  "usageScopes": [],
+  "vendorCode": "pixverse",
+  "vendorName": "PixVerse",
+  "winRate": "0.900000"
+}

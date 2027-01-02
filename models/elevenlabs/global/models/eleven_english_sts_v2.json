@@ -11,19 +11,20 @@
   "inputModalities": [
     "audio"
   ],
-  "lifecycle": "catalog_only",
+  "lifecycle": "deprecated",
   "modelId": "eleven_english_sts_v2",
   "outputModalities": [
     "audio"
   ],
   "primaryCapability": "audio",
   "regionCode": "global",
-  "releaseStage": "preview",
+  "releaseStage": "deprecated",
+  "replacementModel": "eleven_voice_changer_v2",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://elevenlabs.io/docs/models"
   },
   "supportsJsonSchema": false,

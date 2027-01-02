@@ -31,7 +31,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "tierCode": "res_768p",
@@ -67,7 +67,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "tierCode": "res_768p",
@@ -103,7 +103,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/pricing/overview"
       },
       "tierCode": "res_480p",
@@ -139,7 +139,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "tierCode": "res_480p",

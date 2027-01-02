@@ -1,0 +1,52 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "chat"
+  ],
+  "catalogKey": "alibaba/qwen-audio-4-live",
+  "codingVisible": false,
+  "colorToken": "#2563eb",
+  "contextTokens": 1000000,
+  "description": "Qwen-Audio 4 realtime speech model (2026-12-30). Billed at 0.003 CNY/second active and 0.0015 CNY/second standby.",
+  "displayName": "Qwen-Audio 4 Live",
+  "familyCode": "qwen-omni",
+  "inputModalities": [
+    "text",
+    "image",
+    "audio"
+  ],
+  "latencyP50Ms": 800,
+  "latencyP95Ms": 2600,
+  "lifecycle": "active",
+  "maxInputTokens": 991808,
+  "maxOutputTokens": 131072,
+  "modelId": "qwen-audio-4-live",
+  "outputModalities": [
+    "text",
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "840.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-synthesis/"
+  },
+  "strengths": [
+    "Native omni-modal",
+    "1M context",
+    "Audio understanding",
+    "Video understanding"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": true,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud"
+}

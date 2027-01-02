@@ -6,7 +6,7 @@
   "catalogKey": "elevenlabs/scribe_v1",
   "codingVisible": false,
   "colorToken": "#7c2d12",
-  "description": "First-generation speech recognition model, outclassed by the Scribe v2 models (official Deprecated models table). Replacement: scribe_v2.",
+  "description": "Legacy Scribe v1 speech-to-text id. Requests naming scribe_v1, scribe_v1_base, scribe_v1_turbo or scribe_v1_experimental are transcribed by scribe_v3 with Scribe v3 pricing ($0.20/hour batch).",
   "displayName": "Scribe v1",
   "familyCode": "elevenlabs-stt",
   "inputModalities": [
@@ -23,13 +23,13 @@
   "rankScore": "770.000000",
   "regionCode": "global",
   "releaseStage": "deprecated",
-  "replacementModel": "scribe_v2",
+  "replacementModel": "scribe_v3",
   "routingState": "catalog_only",
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
-    "sourceUrl": "https://elevenlabs.io/docs/models"
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/docs/overview/models"
   },
   "strengths": [
     "Text to speech",

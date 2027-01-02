@@ -469,12 +469,360 @@
         "duration": "2-45",
         "resolution": "1080p"
       }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/t2v_range_4k_sdr",
+      "displayName": "Text to Video · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "t2v_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 190,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/i2v_range_4k_sdr",
+      "displayName": "Image to Video · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "i2v_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 191,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/sefv_range_4k_sdr",
+      "displayName": "First & Last Frame to Video · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "sefv_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 192,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/r2v_range_4k_sdr",
+      "displayName": "Reference to Video · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "r2v_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 193,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "runway/happywan_prime/ext_range_4k_sdr",
+      "displayName": "Video Extension · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_extension",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "ext_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 194,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "runway/happywan_prime/edit_range_4k_sdr",
+      "displayName": "Video Edit · 2–45s · 4K SDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_sdr"
+      ],
+      "profileCode": "edit_range_4k_sdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 195,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K SDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/t2v_range_4k_hdr",
+      "displayName": "Text to Video · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "text_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "t2v_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 196,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/i2v_range_4k_hdr",
+      "displayName": "Image to Video · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "i2v_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 197,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/sefv_range_4k_hdr",
+      "displayName": "First & Last Frame to Video · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "start_end_frame",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "sefv_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 198,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "catalogKey": "runway/happywan_prime/r2v_range_4k_hdr",
+      "displayName": "Reference to Video · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "reference_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "r2v_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 199,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "runway/happywan_prime/ext_range_4k_hdr",
+      "displayName": "Video Extension · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_extension",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "ext_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 200,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
+    },
+    {
+      "aspectRatios": [
+        "adaptive"
+      ],
+      "catalogKey": "runway/happywan_prime/edit_range_4k_hdr",
+      "displayName": "Video Edit · 2–45s · 4K HDR",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "video_edit",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 2,
+      "outputAudio": true,
+      "pricingTierCodes": [
+        "res_4k_hdr"
+      ],
+      "profileCode": "edit_range_4k_hdr",
+      "resolution": "4k",
+      "resolutionTierCode": "res_4k",
+      "sortOrder": 201,
+      "wireParameters": {
+        "duration": "2-45",
+        "resolution": "4K HDR"
+      }
     }
   ],
   "regionCode": "global",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://docs.dev.runwayml.com/guides/models/"
   },
   "vendorCode": "runway"

@@ -1,0 +1,82 @@
+{
+  "catalogKey": "elevenlabs/eleven_lipsync_v1",
+  "currency": "USD",
+  "modelId": "eleven_lipsync_v1",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Lipsync $3.30/minute (<=1080p, videos up to 60 min) = $0.055/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-eleven_lipsync_v1-second-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "c30b07656433cd4a6b5909819dda29f7227e75ab3e5c334cddea786fd8fe8b27",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "tierCode": "res_1080p",
+      "unitPrice": "0.055000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Lipsync 4K $4.95/minute (videos up to 15 min) = $0.0825/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-eleven_lipsync_v1-second-4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "375ee1d7ce51cbc232f3868bfc88086e14ac8ffbf885a5ceae4c92462e719dcd",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "tierCode": "res_4k",
+      "unitPrice": "0.082500",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "elevenlabs"
+}

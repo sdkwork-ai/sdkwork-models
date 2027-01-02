@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "0.300000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "1.200000",
@@ -81,7 +81,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "unitPrice": "0.060000",
@@ -115,7 +115,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
@@ -150,7 +150,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
@@ -185,11 +185,242 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
       "unitPrice": "0.120000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-input-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "ba8d056b6af55a3a742da00e69ddfe12110a43eb39435091a304549be96eafd9",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "0.450000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-output-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "864dbce50b33205249db659898ddd17f1e3b089a0907a6fc39befab9545e4596",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "1.800000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-cache-read-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "2d9c2fbf936d8410579ddad5bb93e85d98b43588413ec1231555ea47bedf36da",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "0.090000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-input-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "4cdfcb190580d6fc9d273821a40fd5830b1f97c593c09d690b7ec3d2d1afea42",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "0.900000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-output-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "2e1997165a0d40ada4c76134ff321fbdabfd31427d468fd91e4c8c746e6e1b59",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "3.600000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.global.official",
+      "priceId": "minimax-global-MiniMax-M3-cache-read-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "071788a71887b6e4978dcc47f291781965a933deac3fa594f4eda49158333846",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "0.180000",
       "unitSize": "1000000"
     }
   ],

@@ -6,26 +6,26 @@
   "catalogKey": "elevenlabs/eleven_text_to_sound_v3",
   "codingVisible": false,
   "colorToken": "#7c2d12",
-  "description": "SFX v3 sound-effect model (eleven_text_to_sound_v3): follows multi-part prompts more closely and handles vocal and musical sounds better than eleven_text_to_sound_v2, which remains the API default. Limited access; accounts without access get an Unknown model error. Not catalog-routed because the official pages give no model-specific price for this id.",
+  "description": "SFX v3 sound-effect model (eleven_text_to_sound_v3): follows multi-part prompts more closely and handles vocal and musical sounds better than eleven_text_to_sound_v2. Priced through the Sound Effects API at $0.120 per minute ($0.002/s).",
   "displayName": "Eleven Text to Sound v3",
   "familyCode": "elevenlabs-sfx",
   "inputModalities": [
     "text"
   ],
-  "lifecycle": "catalog_only",
+  "lifecycle": "active",
   "modelId": "eleven_text_to_sound_v3",
   "outputModalities": [
     "audio"
   ],
   "primaryCapability": "sfx",
   "regionCode": "global",
-  "releaseStage": "preview",
-  "routingState": "catalog_only",
+  "releaseStage": "active",
+  "routingState": "enabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
-    "sourceUrl": "https://elevenlabs.io/docs/models"
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/pricing/api"
   },
   "strengths": [
     "Sound effects",

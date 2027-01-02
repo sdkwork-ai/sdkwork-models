@@ -1,0 +1,49 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video",
+    "audio"
+  ],
+  "catalogKey": "elevenlabs/eleven_lipsync_v1",
+  "codingVisible": false,
+  "colorToken": "#7c2d12",
+  "description": "ElevenLabs Lipsync API default model. Generates lip-synced MP4 video from video and audio; $3.30 per minute up to 1080p (videos up to 60 min) and $4.95 per minute for 4K (videos up to 15 min).",
+  "displayName": "Eleven Lipsync v1",
+  "familyCode": "elevenlabs-lipsync",
+  "inputModalities": [
+    "video",
+    "audio"
+  ],
+  "latencyP50Ms": 1200,
+  "latencyP95Ms": 5000,
+  "lifecycle": "active",
+  "modelId": "eleven_lipsync_v1",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "850.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/pricing/api"
+  },
+  "strengths": [
+    "Speech to text",
+    "Highest accuracy",
+    "Multilingual",
+    "Keyterm prompting"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.900000",
+  "usageScopes": [],
+  "vendorCode": "elevenlabs",
+  "vendorName": "ElevenLabs",
+  "winRate": "0.890000"
+}

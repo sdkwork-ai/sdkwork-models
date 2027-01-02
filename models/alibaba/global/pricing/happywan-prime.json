@@ -31,7 +31,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_480p",
@@ -66,7 +66,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_480p",
@@ -101,7 +101,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_720p",
@@ -136,7 +136,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_720p",
@@ -171,7 +171,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_1080p",
@@ -206,11 +206,151 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
       },
       "tierCode": "res_1080p",
       "unitPrice": "0.280000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official QwenCloud pricing: happywan-prime 4K SDR input $0.310000/second, output $0.510000/second.",
+      "meterCode": "video_input_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-happywan-prime-input-res_4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "206c9f8012803573e5e7ba84cc3e44b4f533fa53e8c66392e6ccd64f282e7f78",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
+      },
+      "tierCode": "res_4k",
+      "unitPrice": "0.310000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official QwenCloud pricing: happywan-prime 4K SDR output $0.510000/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-happywan-prime-output-res_4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "b49c56d93212b4054400473301423b61cbc178d64902885411466eece7b2c34a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
+      },
+      "tierCode": "res_4k",
+      "unitPrice": "0.510000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official QwenCloud pricing: happywan-prime 4K HDR input $0.310000/second, output $0.590000/second.",
+      "meterCode": "video_input_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-happywan-prime-input-res_4k_hdr",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "d4ba622bbbd11b63160bb5325ae4d430bf1ff2e7eedba00b386a1ddff12391b3",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
+      },
+      "tierCode": "res_4k_hdr",
+      "unitPrice": "0.310000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k_hdr"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official QwenCloud pricing: happywan-prime 4K HDR output $0.590000/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-happywan-prime-output-res_4k_hdr",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "3abfb901060b19cb1f1f9cbed0027e99a0e6f9e073150245e9436285cc04c26a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/happywan-prime"
+      },
+      "tierCode": "res_4k_hdr",
+      "unitPrice": "0.590000",
       "unitSize": "1"
     }
   ],

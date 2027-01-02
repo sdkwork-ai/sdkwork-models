@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "unitPrice": "2.100000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "unitPrice": "8.400000",
@@ -81,7 +81,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "unitPrice": "0.420000",
@@ -115,7 +115,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
@@ -150,7 +150,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
@@ -185,11 +185,242 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       },
       "thresholdTokens": 512000,
       "unitPrice": "0.840000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-input-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "31ff2a6900c6b9198a669e3be0e050f79c6cbbe365f2defd01cbd259ed60f40b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "3.150000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-output-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "2e6b9d4cf96b7ab126ee006c0113a030020e020915175108bf4cd80a560ac1b2",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "12.600000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-cache-read-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "ac040c22f6eecacd0d5159992e2aaa16a56dc406c8c8bb0b67c139fb4f487e3a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "tierCode": "priority",
+      "unitPrice": "0.630000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-input-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "68f31bf43fc0bd6954ca29577e7c0c1911e3f61bed876fe4a9d5a236319ce8ba",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "6.300000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-output-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "397e7ef4dce9d8f93d6ba1d21cfc87a46680d6b6de8b8ccb6a40b6a6bb972b5b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "25.200000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gt",
+          "value": "512000"
+        },
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "priority"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-06-14T00:00:00Z",
+      "evidence": "Official priority service tier = 1.5x standard rate (service_tier=priority).",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.minimax.cn.official",
+      "priceId": "minimax-cn-MiniMax-M3-cache-read-over-512k-priority",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.minimax.code",
+      "quantityAggregation": "sum",
+      "rateHash": "bf1164a4c8e11b6f8a2ed9a1873cafabaed654a1e9045c4c90e9a395237eb42a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
+      },
+      "thresholdOperator": "gt",
+      "thresholdTokens": 512000,
+      "tierCode": "priority",
+      "unitPrice": "1.260000",
       "unitSize": "1000000"
     }
   ],

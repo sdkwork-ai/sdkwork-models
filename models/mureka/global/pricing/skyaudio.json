@@ -1,0 +1,39 @@
+{
+  "catalogKey": "mureka/skyaudio",
+  "currency": "USD",
+  "modelId": "skyaudio",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-18T00:00:00Z",
+      "evidence": "Official Mureka SkyAudio pricing: $9/hour = $0.0025/second, billed in 1-second units.",
+      "meterCode": "audio_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.mureka.global.official",
+      "priceId": "mureka-global-skyaudio-second",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.mureka.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "985ad6fd85e932eac8af06bbbede17e5be15dd66949c7b0650497ba9846765a3",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.mureka.ai/pricing"
+      },
+      "unitPrice": "0.002500",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "mureka"
+}

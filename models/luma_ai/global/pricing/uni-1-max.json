@@ -41,10 +41,370 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
       },
       "unitPrice": "0.102000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "image_edit"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image edit: 35 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-edit",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1bcb9eb8f7637fd3f571d845d555ee19cb34920d58cf9bd5348b7a2a9a9a4871",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "image_edit",
+      "unitPrice": "0.105000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_1"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 1 reference image(s): 35 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-1",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f4cff0d90104704e5c0747e038ab6da3a235a7d3b6ec22c3de1ce286df49be72",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_1",
+      "unitPrice": "0.105000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_2"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 2 reference image(s): 36 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-2",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "abfd755655888bb832ca15ea9286cbea18ef56ca4a2fe9de62397799a487852c",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_2",
+      "unitPrice": "0.108000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_3"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 3 reference image(s): 37 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-3",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "8a4258240c5c094277078502b1c99679bc2da18a6debff065f3df0e060324ab8",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_3",
+      "unitPrice": "0.111000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_4"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 4 reference image(s): 38 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-4",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "4134c2a87800286677349d624fe85e5d1059daefb7c11a3d092d205ccd839b95",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_4",
+      "unitPrice": "0.114000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_5"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 5 reference image(s): 39 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-5",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "aca020eb68867e30e060b71ad723da27ddc8e78c56b115cb7f81d14c9eac04a7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_5",
+      "unitPrice": "0.117000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_6"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 6 reference image(s): 40 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-6",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "66eeb0e8ce4c68a98e179fe186f0e5ed07d1acb1d5b5558b9c238c9e9f2ad387",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_6",
+      "unitPrice": "0.120000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_7"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 7 reference image(s): 41 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-7",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "eadc1fb7844901e5639ec1bf4c776c91fe061ea62a5c57a0e64f1f979a3772f4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_7",
+      "unitPrice": "0.123000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_8"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 8 reference image(s): 42 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-8",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "4db6a9253e4d78245d108b524f89aab7eb80143ada7a686d85679f71de9c6ebf",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_8",
+      "unitPrice": "0.126000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "ref_9"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-10T00:00:00Z",
+      "evidence": "Official uni-1-max image reference with 9 reference image(s): 43 credits/image (1 credit = $0.003 reference conversion).",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.luma_ai.global.reference",
+      "priceId": "luma-ai-global-uni-1-max-image-ref-9",
+      "priceSide": "reference",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.luma_ai.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f8bbb867e209ddc3919d643838543ea4e231c2f508c8124da8a310d7ed5a634a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.agents.lumalabs.ai/guides/pricing"
+      },
+      "tierCode": "ref_9",
+      "unitPrice": "0.129000",
       "unitSize": "1"
     }
   ],

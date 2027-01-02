@@ -25,7 +25,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/qwen-audio-3.1-asr-flash-filetrans"
       },
       "unitPrice": "0.150000",
@@ -53,7 +53,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://www.qwencloud.com/models/qwen-audio-3.1-asr-flash-filetrans"
       },
       "unitPrice": "0.470000",

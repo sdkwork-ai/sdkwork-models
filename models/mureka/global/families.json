@@ -7,6 +7,14 @@
       "familyType": "music",
       "primaryModality": "music",
       "sortOrder": 10
+    },
+    {
+      "defaultModel": "skyaudio",
+      "displayName": "SkyAudio",
+      "familyCode": "skyaudio",
+      "familyType": "audio",
+      "primaryModality": "audio",
+      "sortOrder": 20
     }
   ],
   "regionCode": "global",

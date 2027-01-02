@@ -1,0 +1,121 @@
+{
+  "catalogKey": "kuaishou/kling-4.5-preview",
+  "currency": "USD",
+  "modelId": "kling-4.5-preview",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "no_input_res_480p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed. 官方 480p 无输入视频 0.4 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.global.official",
+      "priceId": "kuaishou-global-kling-4-5-preview-second-no-input-res-480p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "acddf67ce7cb96616a412c7ba88d54c0753943e49ef7d59a1da8217ce40ee2ad",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "no_input_res_480p",
+      "unitPrice": "0.400000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "no_input_res_1080p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed. 官方 1080p 无输入视频 1.5 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.global.official",
+      "priceId": "kuaishou-global-kling-4-5-preview-second-no-input-res-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "5e479672e089472c3f43cd1b4f10f80dfcecab1d1f4a24b4b499884b836ead50",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "no_input_res_1080p",
+      "unitPrice": "1.500000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "draft_to_final_res_1080p"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed. 官方样片生正片 1080p 1.5 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "Official rate values are Units/second. The existing USD currency field is retained for catalog compatibility, but the numeric amount is NOT a verified USD price; the Units-to-USD conversion is unconfirmed.",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.global.official",
+      "priceId": "kuaishou-global-kling-4-5-preview-second-draft-to-final-res-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b34945987f889d4b6ae8cd3575de683761b1e61fe4ace63a809dabd7786a4761",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "draft_to_final_res_1080p",
+      "unitPrice": "1.500000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "kuaishou"
+}

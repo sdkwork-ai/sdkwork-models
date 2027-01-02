@@ -1,0 +1,319 @@
+{
+  "catalogVersion": "2027.01.02.1",
+  "freshnessReport": {
+    "asOf": "2027-01-02",
+    "generatedAt": "2027-01-02T00:00:00Z",
+    "ok": true,
+    "staleSources": [],
+    "warnings": []
+  },
+  "generatedAt": "2027-01-02T00:00:00Z",
+  "indexSha256": "63f4dcf6efeae17734e66233737b9cb3700ad141de31a24cb274f584aab23b16",
+  "schemaVersion": "1.1.0",
+  "sourceAudit": {
+    "errorCount": 0,
+    "officialVerifiedSourceRegionCount": 6,
+    "officialVerifiedSourceRegions": [
+      "deepseek/cn",
+      "deepseek/global",
+      "minimax/cn",
+      "minimax/global",
+      "moonshot/cn",
+      "moonshot/global"
+    ],
+    "ok": true,
+    "regionCount": 37,
+    "requiredVerifiedRegionCount": 6,
+    "requiredVerifiedRegions": [
+      "deepseek/cn",
+      "deepseek/global",
+      "minimax/cn",
+      "minimax/global",
+      "moonshot/cn",
+      "moonshot/global"
+    ],
+    "vendorCount": 27,
+    "warningCount": 0
+  },
+  "sourceEvidenceSha256": {
+    "officialModelSnapshots": "32723547b662782f429e17db4531623b8c5380721896072e16a1f843bb4011a5",
+    "officialSnapshotHashes": {
+      "deepseek/cn": "8b27f4bd66f35cf2a161587ddd9b5d4ff087d7ca7d776c3b4766e634760459a6",
+      "deepseek/global": "ea45e6bdcd9c326bbe282e7fb33304c2f9c195e9d1a03b937d7f4a4eb61ad137",
+      "minimax/cn": "c6ac87968178fb82879e32762acd25b881cd8e041ddea9125a1f82031fae9390",
+      "minimax/global": "162bb56422e7abe89d0c9b4dde1d80c19a694eaa8aa2d7efff3539714250060d",
+      "moonshot/cn": "3d3b341db9807b7f3cba9c0f53cc0dc8bf9b12a73312262b7f40889e5ddd8f42",
+      "moonshot/global": "3a191fba50e2cff4573c08d97a6e6a648e5a97787fb90a17505067f2c47ae089",
+      "xiaomi/cn": "0008062021432956bcf8cd024b14ed6dcd202efe2f37b73438e8c70e5d6d9978",
+      "xiaomi/global": "1ad82296f92e3be75be0700bdd85f052591538685fdc8b67ff97b2c96ce0fad6",
+      "zhipu/cn": "b290905b0ba22da2ed06e97d2b6951f495463428c725b16e1d194210fcca3ebd"
+    },
+    "officialVerificationPolicy": "22abe0a39cabc3f388addc9611ce8866ad47fb6d2937ab26a05ce98c285ef3f6",
+    "vendorSources": "773604a35cb07159134a36c0dfc3ed2cdfa2fcf1713f0a0fa6846a45dfe23a2d"
+  },
+  "validation": {
+    "issueCount": 36,
+    "ok": true
+  },
+  "vendorChanges": [
+    {
+      "modelCount": 65,
+      "pricingFileCount": 65,
+      "regionCode": "cn",
+      "sha256": "6dea47fc1bdc3e94071f97439ece2a87682d33997b1eaee3400d63376eb2544b",
+      "vendorCode": "alibaba"
+    },
+    {
+      "modelCount": 31,
+      "pricingFileCount": 31,
+      "regionCode": "global",
+      "sha256": "6d6f3aa1c4ad867acb2a171e7468fef0754a03ad32ee0d62c0879159fbdb7a5e",
+      "vendorCode": "alibaba"
+    },
+    {
+      "modelCount": 20,
+      "pricingFileCount": 20,
+      "regionCode": "global",
+      "sha256": "6f88156dd9c8a338d5a9522ea3fa36b67d6d800d053a7c3a161b719b457b59e4",
+      "vendorCode": "anthropic"
+    },
+    {
+      "modelCount": 14,
+      "pricingFileCount": 14,
+      "regionCode": "cn",
+      "sha256": "b4f002b521d05ab61e74a657f32916acabe2036cbf12c6aed6c0b1402a6024f4",
+      "vendorCode": "baidu"
+    },
+    {
+      "modelCount": 18,
+      "pricingFileCount": 16,
+      "regionCode": "global",
+      "sha256": "fe1896c1da16c2bf4ec22092224c98903067773105a326a5c393412aff50220a",
+      "vendorCode": "black_forest_labs"
+    },
+    {
+      "modelCount": 38,
+      "pricingFileCount": 36,
+      "regionCode": "cn",
+      "sha256": "444b8936a5b87b471c8df22d68cbe99e3e0f61749ea843d48aa988aeaa8c3d53",
+      "vendorCode": "bytedance"
+    },
+    {
+      "modelCount": 20,
+      "pricingFileCount": 20,
+      "regionCode": "global",
+      "sha256": "7d8615780cd0d2755749a44f3c45f9ae4622ca5f3319bfa5ac2798c4931a639f",
+      "vendorCode": "bytedance"
+    },
+    {
+      "modelCount": 8,
+      "pricingFileCount": 8,
+      "regionCode": "cn",
+      "sha256": "e4b48cae69aa4cb65a2dd773d39c1437dbead9dfde36b9f2303f997b3c3fdc6d",
+      "vendorCode": "deepseek"
+    },
+    {
+      "modelCount": 8,
+      "pricingFileCount": 8,
+      "regionCode": "global",
+      "sha256": "a07582bdf7ecc0fc4a61c15572e9c7750ebe431a05218f7c282da0d597a301d9",
+      "vendorCode": "deepseek"
+    },
+    {
+      "modelCount": 30,
+      "pricingFileCount": 27,
+      "regionCode": "global",
+      "sha256": "2a7167f91c5e4214243d977afee7034fa0e61d2dd712ae159c4c358d3d06fb48",
+      "vendorCode": "elevenlabs"
+    },
+    {
+      "modelCount": 61,
+      "pricingFileCount": 61,
+      "regionCode": "global",
+      "sha256": "84b366727557cbb3fd335a429f15757199178a688adb428a894c0696112748e4",
+      "vendorCode": "google"
+    },
+    {
+      "modelCount": 17,
+      "pricingFileCount": 17,
+      "regionCode": "cn",
+      "sha256": "66b08ed8576f9db016cd5f1a9cad8b5c8e7fa993bc407e390a25a5946cf98479",
+      "vendorCode": "kuaishou"
+    },
+    {
+      "modelCount": 17,
+      "pricingFileCount": 17,
+      "regionCode": "global",
+      "sha256": "dbf9cca61fff537bbd9524ec52e1e510ff80aa2a1a9c55ec7708fa133ea69450",
+      "vendorCode": "kuaishou"
+    },
+    {
+      "modelCount": 7,
+      "pricingFileCount": 7,
+      "regionCode": "global",
+      "sha256": "1caa389c3b9ac45207f4fbb92d42f2fe78d9739519e7a95e0a65c72c8c8d3b80",
+      "vendorCode": "luma_ai"
+    },
+    {
+      "modelCount": 5,
+      "pricingFileCount": 4,
+      "regionCode": "cn",
+      "sha256": "48e57209605ea3e70f1c40d197cdf6011275cf7b92bbf6a4d0886f04d34c97fe",
+      "vendorCode": "meituan"
+    },
+    {
+      "modelCount": 39,
+      "pricingFileCount": 35,
+      "regionCode": "cn",
+      "sha256": "ff811a51eee1424133beea4b3e858df0857922f2670c9155fd84b00b59f685a7",
+      "vendorCode": "minimax"
+    },
+    {
+      "modelCount": 38,
+      "pricingFileCount": 35,
+      "regionCode": "global",
+      "sha256": "69c783d1b7996a8b9ad537f1987538f739ef7fcde1859c3f0dedabf0b1768201",
+      "vendorCode": "minimax"
+    },
+    {
+      "modelCount": 9,
+      "pricingFileCount": 9,
+      "regionCode": "cn",
+      "sha256": "ac3a97b95a206215f1715a75c33ca8b5a0e31daf732e8a25159294d68aaa7f9d",
+      "vendorCode": "moonshot"
+    },
+    {
+      "modelCount": 9,
+      "pricingFileCount": 9,
+      "regionCode": "global",
+      "sha256": "d221e964f290dddf57783a8a3b15dd34db512443c4fccdf8d245b7adfd232f9d",
+      "vendorCode": "moonshot"
+    },
+    {
+      "modelCount": 10,
+      "pricingFileCount": 10,
+      "regionCode": "global",
+      "sha256": "cdf9088ca63869aa7bb710ae452653f74f8e524ebe25af439c179abbdbe6f2da",
+      "vendorCode": "mureka"
+    },
+    {
+      "modelCount": 73,
+      "pricingFileCount": 73,
+      "regionCode": "global",
+      "sha256": "9b1a187b24222e24ac5d2095ee8fff84e0b4eb5f4dc7ffef3f28546afd20b1c1",
+      "vendorCode": "openai"
+    },
+    {
+      "modelCount": 5,
+      "pricingFileCount": 4,
+      "regionCode": "cn",
+      "sha256": "5f6c63cf37a5e14ad29d60f462704ea3eb07a8abff28726b3c31a7653f949dcf",
+      "vendorCode": "pixverse"
+    },
+    {
+      "modelCount": 7,
+      "pricingFileCount": 7,
+      "regionCode": "global",
+      "sha256": "e11471475f8e613e23a40a2657f07bfac5b0dcb06cf920f25aaefe58824832b9",
+      "vendorCode": "pixverse"
+    },
+    {
+      "modelCount": 94,
+      "pricingFileCount": 93,
+      "regionCode": "global",
+      "sha256": "0e0f6f12708c6e8ae34f9c8f8ac0e96034ba9788266e3b1612e85330c7fb384f",
+      "vendorCode": "runway"
+    },
+    {
+      "modelCount": 1,
+      "pricingFileCount": 1,
+      "regionCode": "cn",
+      "sha256": "121691a7d7bf8bcecc6c3704a9d33cd06de26a2379feebe0212f01419e617e84",
+      "vendorCode": "sand_ai"
+    },
+    {
+      "modelCount": 1,
+      "pricingFileCount": 1,
+      "regionCode": "global",
+      "sha256": "ba02f7c4d8ba36efc96ac06850dec0a9255829e6df2ab15296364d966414f2d5",
+      "vendorCode": "sand_ai"
+    },
+    {
+      "modelCount": 10,
+      "pricingFileCount": 10,
+      "regionCode": "global",
+      "sha256": "49e24dc186c61b1286ccc4ceb02764f1606b27238b23e4161693f35f1c8a0489",
+      "vendorCode": "stability_ai"
+    },
+    {
+      "modelCount": 27,
+      "pricingFileCount": 27,
+      "regionCode": "cn",
+      "sha256": "24b848ba5bd1afc3582ea1b7da29d56b3e62630f37930c9e058a0c423d0529ea",
+      "vendorCode": "stepfun"
+    },
+    {
+      "modelCount": 7,
+      "pricingFileCount": 2,
+      "regionCode": "global",
+      "sha256": "0926335bb5c43f65ee0739e0821dad0e61a9e432993b64c8f8f9fb3dd8b5b5f0",
+      "vendorCode": "suno"
+    },
+    {
+      "modelCount": 24,
+      "pricingFileCount": 24,
+      "regionCode": "cn",
+      "sha256": "5273f9952ea54e03dc2f7f0bff9f1f215398287b34f088589e2b812729591b09",
+      "vendorCode": "tencent"
+    },
+    {
+      "modelCount": 5,
+      "pricingFileCount": 5,
+      "regionCode": "global",
+      "sha256": "3566411a118aeb1db17244dcadf3d226d3e84ff7725dde86d862774579d6883f",
+      "vendorCode": "typesafe"
+    },
+    {
+      "modelCount": 13,
+      "pricingFileCount": 11,
+      "regionCode": "cn",
+      "sha256": "7431d525240baf739ec7df18c6c494db3e5e8b40a0df7d383778c6854c0eebf9",
+      "vendorCode": "vidu"
+    },
+    {
+      "modelCount": 13,
+      "pricingFileCount": 11,
+      "regionCode": "global",
+      "sha256": "04c133ac4572fcb076ed6909401b012c8b8dc686756b7261f000eec5f96128a3",
+      "vendorCode": "vidu"
+    },
+    {
+      "modelCount": 18,
+      "pricingFileCount": 18,
+      "regionCode": "global",
+      "sha256": "1a784cbd124b7993753a7d361ea16b12b12427b3617a966f2f8e3d4434944cbf",
+      "vendorCode": "xai"
+    },
+    {
+      "modelCount": 12,
+      "pricingFileCount": 9,
+      "regionCode": "cn",
+      "sha256": "b4d337fa2254e3d20885a3aaef1671edb26e2ee0de869d2364fde6b93bdc58ea",
+      "vendorCode": "xiaomi"
+    },
+    {
+      "modelCount": 12,
+      "pricingFileCount": 9,
+      "regionCode": "global",
+      "sha256": "1ffabd0e06a29ed58a51364596ab26d2bde590b1d50d31d3677bc5605cd79793",
+      "vendorCode": "xiaomi"
+    },
+    {
+      "modelCount": 34,
+      "pricingFileCount": 34,
+      "regionCode": "cn",
+      "sha256": "787afe223302211a858c0360d2178e0e3b6956850e1d4320efd91c8038fea910",
+      "vendorCode": "zhipu"
+    }
+  ]
+}

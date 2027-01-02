@@ -1,0 +1,202 @@
+{
+  "catalogKey": "xai/grok-5-beta",
+  "currency": "USD",
+  "modelId": "grok-5-beta",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "a8640ff13662abd2e2e3d12b207b3f838e0496a2b88a8faac6686d999f0e6d03",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "unitPrice": "1.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-cache-read",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "a1d0e57a447a973acf468cc6ee0926f360c5e423cc75320138c8535c990f92a4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "unitPrice": "0.100000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "6f338a48c7c71c38dbc5e5b82fc19731751f9ea2f918ac87a60b72e0a0c7f7b0",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "unitPrice": "3.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gte",
+          "value": "256000"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-input-over-256k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "40a7bf3a3048a801490ae2b7130f471d5f998bd419a1319337751bf973344e7f",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "thresholdOperator": "gte",
+      "thresholdTokens": 256000,
+      "unitPrice": "2.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gte",
+          "value": "256000"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-cache-read-over-256k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "4bc337bd8b4ac20cda749f72b7aab3b71253734cef541d3121122010e8dd40c1",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "thresholdOperator": "gte",
+      "thresholdTokens": 256000,
+      "unitPrice": "0.200000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "context_tokens",
+          "operator": "gte",
+          "value": "256000"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2027-01-02T00:00:00Z",
+      "evidence": "Official xAI pricing: Grok 5 Beta 50% off list during beta (list $2/$0.20/$6 below 256k, $4/$0.40/$12 at >=256k); 576k context, long-context threshold 256k.",
+      "meterCode": "llm_output_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.xai.global.official",
+      "priceId": "xai-grok-5-beta-output-over-256k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.xai.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "8009c0d23d58ddf4b8161044bf02086165f5d073a91d3f728f034b5b09c3a662",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.x.ai/docs/models"
+      },
+      "thresholdOperator": "gte",
+      "thresholdTokens": 256000,
+      "unitPrice": "6.000000",
+      "unitSize": "1000000"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "xai"
+}

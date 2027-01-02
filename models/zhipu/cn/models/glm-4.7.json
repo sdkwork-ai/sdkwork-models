@@ -7,7 +7,7 @@
   "codingVisible": true,
   "colorToken": "#7c2d12",
   "contextTokens": 200000,
-  "description": "GLM-4.7 agentic coding model with 200K context and 128K maximum output. Only the input [32K,200K) price tier is materialized; both input [0,32K) tiers require an output-length condition (output below vs at least 0.2K) and remain pending.",
+  "description": "GLM-4.7 agentic coding model with 200K context and 128K maximum output. Pricing tiers: input [0,32K) output <0.2K 2/8/0.4 CNY, output >=0.2K 3/14/0.6 CNY; input [32K,200K) 4/16/0.8 CNY per 1M tokens.",
   "displayName": "GLM-4.7",
   "familyCode": "glm",
   "inputModalities": [
@@ -27,7 +27,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "listed",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E5%AF%B9%E8%AF%9D%E8%A1%A5%E5%85%A8"
   },
   "strengths": [

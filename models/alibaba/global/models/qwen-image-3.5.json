@@ -1,0 +1,47 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "image"
+  ],
+  "catalogKey": "alibaba/qwen-image-3.5",
+  "codingVisible": false,
+  "colorToken": "#2563eb",
+  "description": "Qwen-Image 3.5 text-to-image and image-editing model released 2026-12-30. Billing: input reference image 0.05 CNY / image (CN) or $0.008 / image (global); output 1K 0.08 CNY ($0.012), 2K 0.16 CNY ($0.024) per image.",
+  "displayName": "Qwen-Image 3.5",
+  "familyCode": "qwen-image",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 4500,
+  "latencyP95Ms": 16000,
+  "lifecycle": "active",
+  "modelId": "qwen-image-3.5",
+  "outputModalities": [
+    "image"
+  ],
+  "primaryCapability": "image",
+  "rankScore": "810.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://www.qwencloud.com/models/qwen-image-3.5"
+  },
+  "strengths": [
+    "Text rendering",
+    "Image editing",
+    "Batch production"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.930000",
+  "usageScopes": [],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "winRate": "0.890000"
+}

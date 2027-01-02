@@ -1,0 +1,39 @@
+{
+  "catalogKey": "runway/ace_music_v1",
+  "currency": "USD",
+  "modelId": "ace_music_v1",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-16T00:00:00Z",
+      "evidence": "Official Runway pricing: ace_music_v1 12 credits per song ($0.12/song).",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "operationCode": "music.generate",
+      "priceBookCode": "models.runway.global.official",
+      "priceId": "runway-global-ace_music_v1-song",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.runway.music",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "655689a5f08a6db9fc0ab9324bec5362f0be307a148b9c2b2adb9cc94894449a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      "unitPrice": "0.120000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "runway"
+}

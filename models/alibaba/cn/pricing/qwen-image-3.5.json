@@ -1,0 +1,111 @@
+{
+  "catalogKey": "alibaba/qwen-image-3.5",
+  "currency": "CNY",
+  "modelId": "qwen-image-3.5",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-17T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: reference input image 0.050000 CNY per image.",
+      "meterCode": "api_item",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-image-3-5-input-image",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b2013f8efab928221872e6fb4557ffa3913d5b504ab81bc7a5ab3ba57a206624",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0"
+      },
+      "unitPrice": "0.050000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-17T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: 1K output 0.080000 CNY per image.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-image-3-5-result-1k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "b5b29f7faa114df7db436f3520c222a9c3f94f6c69bfc71925ef40a258244659",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0"
+      },
+      "tierCode": "res_1k",
+      "unitPrice": "0.080000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-17T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: 2K output 0.160000 CNY per image.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-image-3-5-result-2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "49a5951ba849398d43bf8e48d4c701d8cd9570b200465280440d8ae09fa46257",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0"
+      },
+      "tierCode": "res_2k",
+      "unitPrice": "0.160000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

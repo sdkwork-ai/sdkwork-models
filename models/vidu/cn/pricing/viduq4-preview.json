@@ -32,7 +32,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_540p",
@@ -52,6 +52,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_720p credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "图生、参考生 720p：每秒 19 积分，按官方 1 积分 = ¥0.03125 折算；3–16 秒。",
@@ -64,15 +65,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "a31cf1a88cf4c96e3d68d3b28db146c4e5112d9fb39c70985dc7aa7883500e5f",
+      "rateHash": "136f5ee88b5d0c82a8503a61dfc0840b568b47291544fc9e96728c488ea3c912",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_720p",
-      "unitPrice": "0.593750",
+      "unitPrice": "0.500000",
       "unitSize": "1"
     },
     {
@@ -88,6 +89,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_1080p credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "图生、参考生 1080p：每秒 24 积分，按官方 1 积分 = ¥0.03125 折算；3–16 秒。",
@@ -100,15 +102,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "d121c806dd0ec31fd519c75055f5bac3ab9658828561a76f94c83a961c977fce",
+      "rateHash": "45262ddd5d0e05d5bd94e6628c6db0587c146baf83fe594ebebb9f584159925d",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_1080p",
-      "unitPrice": "0.750000",
+      "unitPrice": "0.500000",
       "unitSize": "1"
     },
     {
@@ -124,6 +126,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_2k credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "图生、参考生 2k：每秒 38 积分，按官方 1 积分 = ¥0.03125 折算；3–16 秒。",
@@ -136,15 +139,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "48158fe606ac2125953f166655ae18b14400ffc926d1ee476b6c120eb0042825",
+      "rateHash": "94440c2b702976c1a42c383ade112d0f9f215675591c96483676feb0e3d20bc2",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_2k",
-      "unitPrice": "1.187500",
+      "unitPrice": "1.000000",
       "unitSize": "1"
     },
     {
@@ -160,6 +163,7 @@
       ],
       "currency": "CNY",
       "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_4k credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "图生、参考生 4k：每秒 78 积分，按官方 1 积分 = ¥0.03125 折算；3–16 秒。",
@@ -172,15 +176,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "770ace2f01def80a203e106838af0c6489042e99c90720b34d2ce23b0d23ea36",
+      "rateHash": "b3568972bfeeb7be7837fe190bdcb9a72302ca102c311f7f580989efd20bcd4e",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_4k",
-      "unitPrice": "2.437500",
+      "unitPrice": "2.000000",
       "unitSize": "1"
     }
   ],

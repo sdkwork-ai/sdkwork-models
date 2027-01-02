@@ -31,7 +31,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_480p",
@@ -66,7 +66,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_480p",
@@ -101,7 +101,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_720p",
@@ -136,7 +136,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_720p",
@@ -171,7 +171,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_1080p",
@@ -206,11 +206,151 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
       },
       "tierCode": "res_1080p",
       "unitPrice": "1.800000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official CNY pricing: happywan-prime 4K input 1.980000 CNY/second, output 3.300000 CNY/second.",
+      "meterCode": "video_input_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happywan-prime-input-res_4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "a70f0bef958d5da5733d32c3f4562b463ec96939c02699a54a2b581cea000ee4",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
+      },
+      "tierCode": "res_4k",
+      "unitPrice": "1.980000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official CNY pricing: happywan-prime 4K output 3.300000 CNY/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happywan-prime-output-res_4k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "c3e43906e9f8810d46300699579f83b51097010b57e0c0cf0c1c986b7037a168",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
+      },
+      "tierCode": "res_4k",
+      "unitPrice": "3.300000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k_hdr"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official CNY pricing: happywan-prime 4K HDR input 1.980000 CNY/second, output 3.800000 CNY/second.",
+      "meterCode": "video_input_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happywan-prime-input-res_4k_hdr",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "7877bf9100da1d4a9f563d3d4e990356c02b722d15a7bfa14af16efde28a5534",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
+      },
+      "tierCode": "res_4k_hdr",
+      "unitPrice": "1.980000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_4k_hdr"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-08T00:00:00Z",
+      "evidence": "Official CNY pricing: happywan-prime 4K HDR output 3.800000 CNY/second.",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-happywan-prime-output-res_4k_hdr",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.video",
+      "quantityAggregation": "sum",
+      "rateHash": "b1bfb218ebb9e7ae56689671c2ff7e36c76207017ed85e597361a8f79a36655d",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/happywan-prime"
+      },
+      "tierCode": "res_4k_hdr",
+      "unitPrice": "3.800000",
       "unitSize": "1"
     }
   ],

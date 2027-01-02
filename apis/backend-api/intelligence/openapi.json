@@ -922,7 +922,7 @@
     },
     "/backend/v3/api/ai/model_rankings/refresh": {
       "post": {
-        "description": "Trigger model ranking refresh. Reads ai_usage, ai_model. Writes ai_model_rank_snapshot, ops_job_execution. File targets none.",
+        "description": "Trigger model ranking refresh. Reads ai_metering_usage, ai_model. Writes ai_model_rank_snapshot, ops_job_execution. File targets none.",
         "operationId": "modelRankings.refresh",
         "parameters": [
           {
@@ -1032,7 +1032,7 @@
         "x-contract-kind": "action",
         "x-file-targets": [],
         "x-read-sources": [
-          "ai_usage",
+          "ai_metering_usage",
           "ai_model"
         ],
         "x-route-scope": "admin",

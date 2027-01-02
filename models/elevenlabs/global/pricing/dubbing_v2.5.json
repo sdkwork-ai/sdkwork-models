@@ -1,0 +1,39 @@
+{
+  "catalogKey": "elevenlabs/dubbing_v2.5",
+  "currency": "USD",
+  "modelId": "dubbing_v2.5",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-21T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Dubbing v2.5 / v2 $2.20 per minute.",
+      "meterCode": "audio_output_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-dubbing_v2_5-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "0.001",
+      "rateHash": "f5c4cce777613189403f78fe103b30eb0ddfb14dc60d9bdae4b623d4f04f6c08",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "unitPrice": "2.200000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "elevenlabs"
+}

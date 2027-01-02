@@ -1,0 +1,75 @@
+{
+  "catalogKey": "alibaba/qwen-audio-4-live",
+  "currency": "CNY",
+  "modelId": "qwen-audio-4-live",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-22T00:00:00Z",
+      "evidence": "Official price: active 0.003 CNY/second, standby 0.0015 CNY/second.",
+      "meterCode": "audio_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-audio-4-live-output",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "f59f84ef5c7b59986fcf3fc8ae3b234ab36d8e56e61d593967519518f06a8a72",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/billing"
+      },
+      "unitPrice": "0.003000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "standby"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-12-22T00:00:00Z",
+      "evidence": "Official standby price 0.0015 CNY/second.",
+      "meterCode": "audio_output_second",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.alibaba.cn.official",
+      "priceId": "alibaba-cn-qwen-audio-4-live-output-standby",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "eeb9a18a7113e6c913733900b56651225daa941d0bb8ccdf055976585ebbde7b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/billing"
+      },
+      "tierCode": "standby",
+      "unitPrice": "0.001500",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

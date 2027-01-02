@@ -1,0 +1,306 @@
+{
+  "catalogKey": "pixverse/pixverse-v7-t2v",
+  "currency": "CNY",
+  "modelId": "pixverse-v7-t2v",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_480p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：480P 无声 0.235000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，480P 无声（audio=false），单价 0.235000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-silent--480p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "82d61f92228f1f742f071c6cab43a4d90663dc015413a66a7d471bd16fb96a53",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "res_480p",
+      "unitPrice": "0.235000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "audio_res_480p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：480P 有声 0.235000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，480P 有声（audio=true），单价 0.235000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-audio--480p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1e023e8ec98c345d069e69a29d890136e8e8616eb2ec9ddf382a5de81be6b27b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "audio_res_480p",
+      "unitPrice": "0.235000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_720p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：720P 无声 0.469000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，720P 无声（audio=false），单价 0.469000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-silent--720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "bca7933b4dbe77e8e4c39e20bea1bce99fa13bb262942c94c7907ff70cf12213",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "res_720p",
+      "unitPrice": "0.469000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "audio_res_720p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：720P 有声 0.469000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，720P 有声（audio=true），单价 0.469000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-audio--720p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "7634eb26ed70bca6583e6be7a70ec3d743a76e70a3aea6b009ff8cba208c68ae",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "audio_res_720p",
+      "unitPrice": "0.469000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1080p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：1080P 无声 0.939000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，1080P 无声（audio=false），单价 0.939000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-silent--1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "4b90472183e3c152851441bee311d1755503a4cdb6160255fe6887f3761f4dfb",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "res_1080p",
+      "unitPrice": "0.939000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "audio_res_1080p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：1080P 有声 0.939000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，1080P 有声（audio=true），单价 0.939000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-audio--1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e8d4f42a83807c30740ae07a476fc08fd32eab60c60ec2b3b17d9243022536f3",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "audio_res_1080p",
+      "unitPrice": "0.939000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：2K 无声 1.760000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，2K 无声（audio=false），单价 1.760000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-silent--2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "97e5f7d33391697f7ca9b00b14b2c37eb4ce8346aff18ac54cac4837bcabf90a",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "res_2k",
+      "unitPrice": "1.760000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "audio_res_2k"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-10-26T00:00:00Z",
+      "evidence": "百炼 pixverse-v7-t2v 官方价格：2K 有声 1.760000 元/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "百炼 pixverse-v7-t2v，2K 有声（audio=true），单价 1.760000 元/秒。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.pixverse.cn.official",
+      "priceId": "pixverse-cn-pixverse-v7-t2v-second-audio--2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.pixverse.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "ead1796177719f0d3b7d67a91420b629255ac15d72ef726ca6b15e9d69517278",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://help.aliyun.com/zh/model-studio/pixverse-v6-t2v"
+      },
+      "tierCode": "audio_res_2k",
+      "unitPrice": "1.760000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "pixverse"
+}

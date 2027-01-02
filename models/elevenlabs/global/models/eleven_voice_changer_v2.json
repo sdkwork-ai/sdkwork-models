@@ -1,0 +1,47 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "elevenlabs/eleven_voice_changer_v2",
+  "codingVisible": false,
+  "colorToken": "#7c2d12",
+  "description": "ElevenLabs Voice Changer v2 speech-to-speech model (48 kHz, singing and speech). Replaces deprecated Voice Changer v1 models eleven_multilingual_sts_v2 and eleven_english_sts_v2. Price: $0.120 per minute ($0.002/s).",
+  "displayName": "Eleven Voice Changer v2",
+  "familyCode": "elevenlabs-voice-changer",
+  "inputModalities": [
+    "audio"
+  ],
+  "latencyP50Ms": 1200,
+  "latencyP95Ms": 5000,
+  "lifecycle": "active",
+  "modelId": "eleven_voice_changer_v2",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "850.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/pricing/api"
+  },
+  "strengths": [
+    "Speech to text",
+    "Highest accuracy",
+    "Multilingual",
+    "Keyterm prompting"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.900000",
+  "usageScopes": [],
+  "vendorCode": "elevenlabs",
+  "vendorName": "ElevenLabs",
+  "winRate": "0.890000"
+}

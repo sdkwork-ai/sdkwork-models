@@ -1,0 +1,55 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "audio",
+    "chat"
+  ],
+  "catalogKey": "alibaba/qwen-audio-3.1-understanding",
+  "codingVisible": true,
+  "colorToken": "#2563eb",
+  "contextTokens": 1000000,
+  "description": "Qwen-Audio 3.1 audio understanding model (released 2026-12-08). Token pricing: input 6 CNY / 1M tokens, output 2.7 CNY / 1M tokens.",
+  "displayName": "Qwen-Audio 3.1 Understanding",
+  "familyCode": "qwen-omni",
+  "inputModalities": [
+    "text",
+    "audio"
+  ],
+  "latencyP50Ms": 800,
+  "latencyP95Ms": 2600,
+  "lifecycle": "active",
+  "maxInputTokens": 991808,
+  "maxOutputTokens": 131072,
+  "modelId": "qwen-audio-3.1-understanding",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "800.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://help.aliyun.com/zh/model-studio/model-list-speech-recognition/"
+  },
+  "strengths": [
+    "Native omni-modal",
+    "1M context",
+    "Audio understanding",
+    "Video understanding"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "trendScore": "0.985000",
+  "usageScopes": [
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "alibaba",
+  "vendorName": "Alibaba Cloud",
+  "winRate": "0.940000"
+}

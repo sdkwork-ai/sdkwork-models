@@ -1,0 +1,47 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "runway/muse_video_2",
+  "codingVisible": false,
+  "colorToken": "#0f172a",
+  "description": "Meta Muse Video 2 video generation model through the Runway Dev API. 4-30 second clips (default 10s), 720p, generated audio, up to 20 image references; from Dec 21, 2026 also up to 5 reference videos and 5 audio references. 8 credits per output second ($0.08/s); image, video and audio references add no charge.",
+  "displayName": "Muse Video 2",
+  "familyCode": "runway-video",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 60000,
+  "latencyP95Ms": 180000,
+  "lifecycle": "active",
+  "modelId": "muse_video_2",
+  "outputModalities": [
+    "video"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "950.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "strengths": [
+    "Text to video",
+    "Image to video",
+    "High fidelity motion"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.940000",
+  "usageScopes": [],
+  "vendorCode": "runway",
+  "vendorName": "Runway",
+  "winRate": "0.900000"
+}

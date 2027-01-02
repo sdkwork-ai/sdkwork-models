@@ -32,7 +32,7 @@
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_540p",
@@ -52,6 +52,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_720p credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "720p: official USD table $0.095/sec equals the 19 credits/sec in the credit table at 1 credit = $0.005.",
@@ -64,15 +65,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "61fc9fb951a0d593efa318ebed7ee221dcdb64e2b7017ba1e208fda55f19ea49",
+      "rateHash": "7519d75535ce2386b1d525fb6fdec9a20c30698bf38dca8d8ee9b5f2ee4ae023",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_720p",
-      "unitPrice": "0.095000",
+      "unitPrice": "0.080000",
       "unitSize": "1"
     },
     {
@@ -88,6 +89,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_1080p credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "1080p: official USD table $0.12/sec equals the 24 credits/sec in the credit table at 1 credit = $0.005.",
@@ -100,15 +102,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "b8c22a00e9221a39f333b78e40cd270506eed9df9bcebcf88930406db4c75603",
+      "rateHash": "7294652438b11517be883e2a64b7732efb07fd082faa13f97dd5c7ae1eac5222",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_1080p",
-      "unitPrice": "0.120000",
+      "unitPrice": "0.080000",
       "unitSize": "1"
     },
     {
@@ -124,6 +126,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_2k credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "2K: official USD table $0.19/sec equals the 38 credits/sec in the credit table at 1 credit = $0.005.",
@@ -136,15 +139,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "551e1b70240a144f44cd95a527934a50166d462b2daafd68c5bf4fdb41606c07",
+      "rateHash": "a17f6932211eed9f60a6cece2ced4eb6c8ec9811c354a9862e67f8f552099a83",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_2k",
-      "unitPrice": "0.190000",
+      "unitPrice": "0.160000",
       "unitSize": "1"
     },
     {
@@ -160,6 +163,7 @@
       ],
       "currency": "USD",
       "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "Official ViduQ4 preview rate updated: res_4k credits/s at official conversion (global 1 credit = $0.005, CN 1 credit = CNY 0.03125).",
       "meterCode": "video_output_second",
       "minimumQuantity": "0",
       "notes": "4K: official USD table $0.39/sec equals the 78 credits/sec in the credit table at 1 credit = $0.005.",
@@ -172,15 +176,15 @@
       "productCode": "models.vidu.video",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "ba405301dd3aa06ca1f7f8760cc1d945acad9ced515b9b9245391d6557d08619",
+      "rateHash": "a32a3a051ed3109cc73d7f3ebb1099cf3777fafc769c8eeec114411a9c9a2ef2",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://platform.vidu.com/docs/overview/pricing"
       },
       "tierCode": "res_4k",
-      "unitPrice": "0.390000",
+      "unitPrice": "0.320000",
       "unitSize": "1"
     }
   ],

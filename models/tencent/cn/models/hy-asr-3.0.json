@@ -1,0 +1,46 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "tencent/hy-asr-3.0",
+  "codingVisible": false,
+  "colorToken": "#0052d9",
+  "description": "Tencent Hunyuan Hy-ASR-3.0 speech recognition model. Billed at 0.00022 CNY/second (0.0132 CNY/minute).",
+  "displayName": "Hy-ASR-3.0",
+  "familyCode": "tenlai-asr",
+  "inputModalities": [
+    "audio"
+  ],
+  "latencyP50Ms": 300,
+  "latencyP95Ms": 900,
+  "lifecycle": "active",
+  "modelId": "hy-asr-3.0",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "850.000000",
+  "regionCode": "cn",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://cloud.tencent.com/document/product/1823/130051"
+  },
+  "strengths": [
+    "Speech recognition",
+    "Multilingual",
+    "Low latency"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.880000",
+  "usageScopes": [],
+  "vendorCode": "tencent",
+  "vendorName": "Tencent Cloud",
+  "winRate": "0.850000"
+}

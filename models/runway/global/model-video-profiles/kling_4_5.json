@@ -9,12 +9,12 @@
         "1:1"
       ],
       "catalogKey": "runway/kling_4_5/t2v_range_480p",
-      "displayName": "text to video · 3–15s · 480p",
+      "displayName": "text to video · 3–45s · 480p",
       "durationPolicy": "range",
       "durationStepSeconds": 1,
       "generationMode": "text_to_video",
       "isDefault": true,
-      "maxDurationSeconds": 15,
+      "maxDurationSeconds": 45,
       "minDurationSeconds": 3,
       "outputAudio": true,
       "profileCode": "t2v_range_480p",
@@ -22,7 +22,7 @@
       "resolutionTierCode": "res_480p",
       "sortOrder": 10,
       "wireParameters": {
-        "duration": "3-15",
+        "duration": "3-45",
         "resolution": "480p"
       }
     },
@@ -33,12 +33,12 @@
         "1:1"
       ],
       "catalogKey": "runway/kling_4_5/t2v_range_1080p",
-      "displayName": "text to video · 3–15s · 1080p",
+      "displayName": "text to video · 3–45s · 1080p",
       "durationPolicy": "range",
       "durationStepSeconds": 1,
       "generationMode": "text_to_video",
       "isDefault": false,
-      "maxDurationSeconds": 15,
+      "maxDurationSeconds": 45,
       "minDurationSeconds": 3,
       "outputAudio": true,
       "profileCode": "t2v_range_1080p",
@@ -46,7 +46,55 @@
       "resolutionTierCode": "res_1080p",
       "sortOrder": 20,
       "wireParameters": {
-        "duration": "3-15",
+        "duration": "3-45",
+        "resolution": "1080p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "runway/kling_4_5/i2v_range_480p",
+      "displayName": "image to video · 3–45s · 480p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 3,
+      "outputAudio": true,
+      "profileCode": "i2v_range_480p",
+      "resolution": "480p",
+      "resolutionTierCode": "res_480p",
+      "sortOrder": 30,
+      "wireParameters": {
+        "duration": "3-45",
+        "resolution": "480p"
+      }
+    },
+    {
+      "aspectRatios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "catalogKey": "runway/kling_4_5/i2v_range_1080p",
+      "displayName": "image to video · 3–45s · 1080p",
+      "durationPolicy": "range",
+      "durationStepSeconds": 1,
+      "generationMode": "image_to_video",
+      "isDefault": false,
+      "maxDurationSeconds": 45,
+      "minDurationSeconds": 3,
+      "outputAudio": true,
+      "profileCode": "i2v_range_1080p",
+      "resolution": "1080p",
+      "resolutionTierCode": "res_1080p",
+      "sortOrder": 31,
+      "wireParameters": {
+        "duration": "3-45",
         "resolution": "1080p"
       }
     }
@@ -54,7 +102,7 @@
   "regionCode": "global",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://docs.dev.runwayml.com/guides/models/"
   },
   "vendorCode": "runway"

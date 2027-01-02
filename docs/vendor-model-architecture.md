@@ -1,6 +1,6 @@
 # SDKWork Models - Vendor & Model Architecture
 
-Generated: 2026-12-29
+Generated: 2027-01-02
 
 > 本文件由 `tools/generate-vendor-model-architecture-doc.mjs` 从模型目录生成，请勿手改。
 > 口径：模型表仅收录 `shelfState = listed` 的模型；`Context` = `contextTokens / 1000` 向下取整；
@@ -67,10 +67,16 @@ Generated: 2026-12-29
 | qwen-audio-3.1-asr-flash-streaming | N/A | audio | N/A |
 | qwen-audio-3.1-tts-flash | N/A | audio | N/A |
 | qwen-audio-3.1-tts-plus | N/A | audio | N/A |
+| qwen-audio-3.1-understanding | 1000K | audio, chat | CNY 6.00 / 2.70 |
+| qwen-audio-4-asr | N/A | audio | N/A |
+| qwen-audio-4-asr-streaming | N/A | audio | N/A |
+| qwen-audio-4-live | 1000K | audio, chat | N/A |
+| qwen-audio-4-tts | N/A | audio | N/A |
 | qwen-image-2.1-pro | N/A | image | N/A |
 | qwen-image-2.1-turbo | N/A | image | N/A |
 | qwen-image-3.0 | N/A | image | N/A |
 | qwen-image-3.0-pro | N/A | image | N/A |
+| qwen-image-3.5 | N/A | image | N/A |
 | qwen3-asr-flash | N/A | audio | N/A |
 | qwen3-tts-flash | N/A | audio | N/A |
 | qwen3.7-plus | 1000K | N/A | CNY 2.00 / 8.00 |
@@ -118,6 +124,7 @@ Generated: 2026-12-29
 | qwen-image-2.1-turbo | N/A | image | N/A |
 | qwen-image-3.0 | N/A | image | N/A |
 | qwen-image-3.0-pro | N/A | image | N/A |
+| qwen-image-3.5 | N/A | image | N/A |
 | qwen3.7-plus | 1000K | N/A | USD 0.40 / 1.60 |
 | qwen3.8-2.4t-a95b | 1000K | chat | USD 2.00 / 6.00 |
 | qwen3.8-flash | 1000K | chat | USD 0.15 / 0.47 |
@@ -206,7 +213,7 @@ Generated: 2026-12-29
 | doubao-seed-audio-1-5-261128 | N/A | audio, sfx, music | N/A |
 | doubao-seed-character-251128 | 131K | chat | CNY 0.80 / 2.00 |
 | doubao-seed-character-260628 | 131K | chat, reasoning | CNY 0.80 / 2.00 |
-| doubao-seed-evolving | 1048K | chat, reasoning | CNY 6.00 / 30.00 |
+| doubao-seed-evolving | 1048K | chat, reasoning | CNY 3.00 / 15.00 |
 | doubao-seed-translation-250915 | 4K | chat | CNY 1.20 / 3.60 |
 | doubao-seedance-2-0-260128 | N/A | video | N/A |
 | doubao-seedance-2-0-fast-260128 | N/A | video | N/A |
@@ -265,16 +272,20 @@ Generated: 2026-12-29
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| dubbing_v2.5 | N/A | audio | N/A |
 | eleven_flash_v2 | N/A | audio | N/A |
 | eleven_flash_v2_5 | N/A | audio | N/A |
+| eleven_lipsync_v1 | N/A | video, audio | N/A |
 | eleven_multilingual_v2 | N/A | audio | N/A |
 | eleven_realtime_v1_max | N/A | audio | USD 1.80 / 9.00 |
 | eleven_realtime_v1_mini | N/A | audio | USD 0.20 / 6.00 |
 | eleven_text_to_sound_v2 | N/A | sfx | N/A |
+| eleven_text_to_sound_v3 | N/A | sfx | N/A |
 | eleven_v3 | N/A | audio | N/A |
 | eleven_v3_conversational | N/A | audio | N/A |
 | eleven_v4 | N/A | audio | N/A |
 | eleven_v4_turbo | N/A | audio | N/A |
+| eleven_voice_changer_v2 | N/A | audio | N/A |
 | music_v2 | N/A | music | N/A |
 | music_v2_5 | N/A | music | N/A |
 | scribe_v2 | N/A | audio | N/A |
@@ -289,14 +300,10 @@ Generated: 2026-12-29
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
-| gemini-2.5-flash-preview-tts | 8K | audio | N/A |
-| gemini-2.5-pro-preview-tts | 8K | audio | N/A |
 | gemini-3-pro-image | 32K | image | USD 2.00 / 12.00 |
 | gemini-3.1-flash-image | 32K | image | USD 0.50 / 3.00 |
 | gemini-3.1-flash-lite | 1048K | chat | USD 0.25 / 1.50 |
 | gemini-3.1-flash-lite-image | N/A | image | USD 0.25 / 1.50 |
-| gemini-3.1-flash-live-preview | 131K | chat, audio | USD 0.75 / 4.50 |
-| gemini-3.1-flash-tts-preview | 32K | audio | N/A |
 | gemini-3.5-flash-lite | 1048K | chat | USD 0.30 / 2.50 |
 | gemini-3.5-live-translate-preview | N/A | audio | N/A |
 | gemini-3.5-transcribe | N/A | audio | N/A |
@@ -340,6 +347,7 @@ Generated: 2026-12-29
 | kling-3.0-turbo | N/A | video | N/A |
 | kling-4.0 | N/A | video | N/A |
 | kling-4.0-flash | N/A | video | N/A |
+| kling-4.5-preview | N/A | video | N/A |
 | kling-ai-avatar-v2 | N/A | video | N/A |
 | kling-image-3.0 | N/A | image | N/A |
 | kling-image-3.0-omni | N/A | image | N/A |
@@ -360,6 +368,7 @@ Generated: 2026-12-29
 | kling-3.0-turbo | N/A | video | N/A |
 | kling-4.0 | N/A | video | N/A |
 | kling-4.0-flash | N/A | video | N/A |
+| kling-4.5-preview | N/A | video | N/A |
 | kling-ai-avatar-v2 | N/A | video | N/A |
 | kling-image-3.0 | N/A | image | N/A |
 | kling-image-3.0-omni | N/A | image | N/A |
@@ -480,6 +489,8 @@ Generated: 2026-12-29
 | mureka-v8 | N/A | music | N/A |
 | mureka-v9 | N/A | music | N/A |
 | mureka-v9.5 | N/A | music | N/A |
+| mureka-v9.6 | N/A | music | N/A |
+| skyaudio | N/A | audio, music | N/A |
 
 ### OpenAI (openai)
 
@@ -544,6 +555,7 @@ Generated: 2026-12-29
 | pixverse-c1-t2v | N/A | video | N/A |
 | pixverse-v6-max-t2v | N/A | video | N/A |
 | pixverse-v6-t2v | N/A | video | N/A |
+| pixverse-v7-t2v | N/A | video | N/A |
 
 **Region: GLOBAL** (USD)
 
@@ -555,6 +567,7 @@ Generated: 2026-12-29
 | pixverse-v5.6 | N/A | video, audio | N/A |
 | pixverse-v6 | N/A | video | N/A |
 | pixverse-v6-max | N/A | video, audio | N/A |
+| pixverse-v7 | N/A | video | N/A |
 
 ### Runway (runway)
 
@@ -562,6 +575,7 @@ Generated: 2026-12-29
 
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
+| ace_music_v1 | N/A | music | N/A |
 | act_two | N/A | video | N/A |
 | ad_localization | N/A | image | N/A |
 | aleph2 | N/A | video | N/A |
@@ -622,6 +636,8 @@ Generated: 2026-12-29
 | mirelo_sfx_2_1 | N/A | sfx | N/A |
 | multi_shot_video | N/A | video | N/A |
 | muse_image | N/A | image | N/A |
+| muse_image_2 | N/A | image | N/A |
+| muse_video_2 | N/A | video | N/A |
 | nano_banana_2.1 | N/A | image | N/A |
 | nano_banana_3 | N/A | image | N/A |
 | nano_banana_3_layers | N/A | image | N/A |
@@ -672,12 +688,6 @@ Generated: 2026-12-29
 |----------|---------|------------|------------------------|
 | stable-audio-2.5 | N/A | music | N/A |
 | stable-audio-3.0 | N/A | music | N/A |
-| stable-diffusion-3-5-flash | N/A | image | N/A |
-| stable-diffusion-3-5-large | N/A | image | N/A |
-| stable-diffusion-3-5-large-turbo | N/A | image | N/A |
-| stable-diffusion-3-5-medium | N/A | image | N/A |
-| stable-image-core | N/A | image | N/A |
-| stable-image-ultra | N/A | image | N/A |
 
 ### StepFun (stepfun)
 
@@ -703,7 +713,9 @@ Generated: 2026-12-29
 | stepaudio-2.5-chat | N/A | audio | N/A |
 | stepaudio-2.5-realtime | N/A | audio, streaming | N/A |
 | stepaudio-2.5-tts | N/A | audio | N/A |
+| stepaudio-3-asr | N/A | audio | N/A |
 | stepaudio-3-asr-max | N/A | audio | N/A |
+| stepaudio-3-chat | N/A | audio | N/A |
 | stepaudio-3-gen | N/A | audio | N/A |
 | stepaudio-3-music | N/A | music | N/A |
 | stepaudio-3-realtime | N/A | audio, streaming | N/A |
@@ -723,6 +735,9 @@ Generated: 2026-12-29
 | Model ID | Context | Modalities | Pricing (Input/Output) |
 |----------|---------|------------|------------------------|
 | hunyuan-role-latest | N/A | chat | CNY 2.40 / 9.60 |
+| hy-asr-3.0 | N/A | audio | N/A |
+| hy-asr-3.0-preview | N/A | audio | N/A |
+| hy-image-v3.5 | N/A | image | N/A |
 | hy-image-v3.5-preview | N/A | image | N/A |
 | hy-mt2-lite | 8K | chat | CNY 0.30 / 1.20 |
 | hy-mt2-plus | 8K | chat | CNY 0.50 / 2.00 |
@@ -732,9 +747,11 @@ Generated: 2026-12-29
 | hy-mt3-pro | 8K | chat | CNY 0.50 / 2.00 |
 | hy-role | 32K | chat | CNY 2.40 / 9.60 |
 | hy-role-latest | 32K | chat | CNY 2.40 / 9.60 |
+| hy-simulmt | N/A | audio | N/A |
 | hy4 | 1000K | chat | CNY 6.00 / 18.00 |
 | hy4-flash | 1000K | chat | CNY 0.50 / 2.00 |
 | tenlai-asr-v1.0 | N/A | audio | N/A |
+| tenlai-simulmt | N/A | audio | N/A |
 | tenlai-tts-v1.0 | N/A | audio | N/A |
 
 ### TypeSafe AI (typesafe)
@@ -791,6 +808,7 @@ Generated: 2026-12-29
 | grok-4.20-0309-reasoning | 1000K | chat, reasoning | USD 1.25 / 2.50 |
 | grok-4.20-multi-agent-0309 | 1000K | chat, reasoning | USD 1.25 / 2.50 |
 | grok-4.7 | 500K | chat, reasoning | USD 2.00 / 6.00 |
+| grok-5-beta | 576K | chat, reasoning | USD 1.00 / 3.00 |
 | grok-imagine-image | N/A | image | N/A |
 | grok-imagine-image-2.0 | N/A | image | N/A |
 | grok-imagine-video | N/A | video | N/A |
@@ -860,8 +878,8 @@ Generated: 2026-12-29
 
 | Region | Vendors | Models | Pricing Files |
 |--------|---------|--------|---------------|
-| CN | 15 | 296 | 283 |
-| GLOBAL | 22 | 494 | 475 |
+| CN | 15 | 311 | 298 |
+| GLOBAL | 22 | 509 | 490 |
 
 ### Client API Support
 

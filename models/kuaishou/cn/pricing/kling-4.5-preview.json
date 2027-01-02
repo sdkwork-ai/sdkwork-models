@@ -1,0 +1,121 @@
+{
+  "catalogKey": "kuaishou/kling-4.5-preview",
+  "currency": "CNY",
+  "modelId": "kling-4.5-preview",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "no_input_res_480p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。 官方 480p 无输入视频 0.4 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.cn.official",
+      "priceId": "kuaishou-cn-kling-4-5-preview-second-no-input-res-480p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "2804a3c19aecb2fbca53c9c4829eb320179c3f66bf50f2c558650c78ce3c9754",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "no_input_res_480p",
+      "unitPrice": "0.400000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "no_input_res_1080p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。 官方 1080p 无输入视频 1.5 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.cn.official",
+      "priceId": "kuaishou-cn-kling-4-5-preview-second-no-input-res-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "e512f513d947514b52a92dad3210a51b4a38f89798763e0bf8c86013b0d6c8c7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "no_input_res_1080p",
+      "unitPrice": "1.500000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "draft_to_final_res_1080p"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-01T00:00:00Z",
+      "evidence": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。 官方样片生正片 1080p 1.5 积分/秒。",
+      "meterCode": "video_output_second",
+      "minimumQuantity": "0",
+      "notes": "官方价格数值为积分/秒；本行沿用目录现有 CNY 字段结构，但不是已核实的人民币法币单价，积分兑人民币换算待确认。",
+      "operationCode": "video.generate",
+      "priceBookCode": "models.kuaishou.cn.official",
+      "priceId": "kuaishou-cn-kling-4-5-preview-second-draft-to-final-res-1080p",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.kuaishou.video",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "32b889196d2143537fae313c47159f77c59e1fad8a350ae3f980d02b4f466ccb",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+      },
+      "tierCode": "draft_to_final_res_1080p",
+      "unitPrice": "1.500000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "kuaishou"
+}

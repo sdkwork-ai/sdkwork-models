@@ -1,0 +1,40 @@
+{
+  "catalogKey": "mureka/mureka-v9.6",
+  "currency": "USD",
+  "modelId": "mureka-v9.6",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-07-19T00:00:00Z",
+      "evidence": "Official Mureka pricing: Lyrics-to-song V9.5/V9.6 $0.15/song (Prompt-to-song $0.50/song; BGM $0.15/BGM).",
+      "meterCode": "api_result",
+      "minimumQuantity": "0",
+      "notes": "官方 Lyrics-to-song 档位 0.15 USD/song（Prompt-to-song 0.50 USD/song；BGM 0.15 USD/BGM）；支持 2-5 分钟目标时长。",
+      "operationCode": "music.generate",
+      "priceBookCode": "models.mureka.global.official",
+      "priceId": "mureka-global-mureka-v9-6-result",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.mureka.music",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "1a5d4016df8ca6adbf0b10ce3e6e67e7d55957d70dfe7325e98b88e8b2671c48",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.mureka.ai/pricing"
+      },
+      "unitPrice": "0.150000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "mureka"
+}

@@ -39,6 +39,30 @@
       "familyType": "audio",
       "primaryModality": "audio",
       "sortOrder": 50
+    },
+    {
+      "defaultModel": "eleven_lipsync_v1",
+      "displayName": "ElevenLabs Lipsync",
+      "familyCode": "elevenlabs-lipsync",
+      "familyType": "video",
+      "primaryModality": "video",
+      "sortOrder": 60
+    },
+    {
+      "defaultModel": "eleven_voice_changer_v2",
+      "displayName": "ElevenLabs Voice Changer",
+      "familyCode": "elevenlabs-voice-changer",
+      "familyType": "audio",
+      "primaryModality": "audio",
+      "sortOrder": 70
+    },
+    {
+      "defaultModel": "dubbing_v2.5",
+      "displayName": "ElevenLabs Dubbing",
+      "familyCode": "elevenlabs-dubbing",
+      "familyType": "audio",
+      "primaryModality": "audio",
+      "sortOrder": 80
     }
   ],
   "regionCode": "global",

@@ -1,0 +1,47 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "video"
+  ],
+  "catalogKey": "kuaishou/kling-4.5-preview",
+  "codingVisible": false,
+  "colorToken": "#6d28d9",
+  "description": "Kling 4.5 Preview native 45s video generation model with complex motion, upgraded audiovisual quality and draft (sample) mode. Duration 3-45s (default 30s), resolution 480p (draft, convertible to 1080p within 14 days) / 1080p, aspect ratios adaptive/21:9/16:9/4:3/1:1/3:4/9:16, first+last frame or up to 9 reference images, SDR/10-bit HDR. Official rates (Units/credits per second): no input video 0.4 at 480p, 1.5 at 1080p; draft-to-final enhancement 1.5 at 1080p. USD conversion of Units is unconfirmed; numeric values follow the existing catalog convention.",
+  "displayName": "Kling 4.5 Preview",
+  "familyCode": "kling",
+  "inputModalities": [
+    "text",
+    "image",
+    "video"
+  ],
+  "lifecycle": "preview",
+  "modelId": "kling-4.5-preview",
+  "outputModalities": [
+    "video",
+    "audio"
+  ],
+  "primaryCapability": "video",
+  "rankScore": "940.000000",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://klingai.com/document-api/pricing/base/video"
+  },
+  "strengths": [
+    "Native 30s generation",
+    "Dynamic motions",
+    "Omni reference",
+    "Multi-keyframe control",
+    "Video precise editing"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "usageScopes": [],
+  "vendorCode": "kuaishou",
+  "vendorName": "Kuaishou"
+}

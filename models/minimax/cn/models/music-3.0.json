@@ -15,7 +15,7 @@
   ],
   "latencyP50Ms": 22000,
   "latencyP95Ms": 80000,
-  "lifecycle": "deprecated",
+  "lifecycle": "retired",
   "modelId": "music-3.0",
   "outputModalities": [
     "music"
@@ -23,12 +23,12 @@
   "primaryCapability": "music",
   "rankScore": "820.000000",
   "regionCode": "cn",
-  "releaseStage": "deprecated",
-  "routingState": "catalog_only",
+  "releaseStage": "retired",
+  "routingState": "disabled",
   "schemaVersion": "1.0.0",
-  "shelfState": "hidden",
+  "shelfState": "archived",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://platform.minimaxi.com/docs/guides/pricing-paygo"
   },
   "strengths": [

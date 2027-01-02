@@ -1,0 +1,39 @@
+{
+  "catalogKey": "tencent/hy-simulmt",
+  "currency": "CNY",
+  "modelId": "hy-simulmt",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-07-02T00:00:00Z",
+      "evidence": "Official price 0.0066 CNY/second = 0.396 CNY/minute.",
+      "meterCode": "stt_audio_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.transcribe",
+      "priceBookCode": "models.tencent.cn.official",
+      "priceId": "tencent-cn-hy-simulmt-stt-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.tencent.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "a24f81b1c020c569d32be122a2610a69b2b8bb5ac1655c1a54d82d95861e3e18",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://cloud.tencent.com/document/product/1823/130055"
+      },
+      "unitPrice": "0.396000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "tencent"
+}

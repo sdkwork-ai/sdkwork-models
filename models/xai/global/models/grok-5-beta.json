@@ -1,0 +1,56 @@
+{
+  "apiFormat": "openai_compatible",
+  "capabilities": [
+    "chat",
+    "reasoning"
+  ],
+  "catalogKey": "xai/grok-5-beta",
+  "codingVisible": true,
+  "colorToken": "#111827",
+  "contextTokens": 576000,
+  "description": "Grok 5 Beta frontier model for coding, agentic tasks and knowledge work. 576k context, limited to selected enterprise teams during beta; 50% beta discount off list pricing ($1/$0.10/$3 per 1M tokens below 256k, $2/$0.20/$6 at >=256k).",
+  "displayName": "Grok 5 Beta",
+  "familyCode": "grok",
+  "inputModalities": [
+    "text",
+    "image"
+  ],
+  "latencyP50Ms": 760,
+  "latencyP95Ms": 2600,
+  "lifecycle": "preview",
+  "maxInputTokens": 576000,
+  "maxOutputTokens": 131072,
+  "modelId": "grok-5-beta",
+  "outputModalities": [
+    "text"
+  ],
+  "primaryCapability": "chat",
+  "rankScore": "1050.000000",
+  "regionCode": "global",
+  "releaseStage": "preview",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://docs.x.ai/docs/models"
+  },
+  "strengths": [
+    "Reasoning",
+    "Coding",
+    "Agents",
+    "Long context"
+  ],
+  "supportsJsonSchema": true,
+  "supportsStreaming": true,
+  "supportsTools": true,
+  "trendScore": "0.980000",
+  "usageScopes": [
+    "coding",
+    "chat",
+    "agent"
+  ],
+  "vendorCode": "xai",
+  "vendorName": "xAI",
+  "winRate": "0.960000"
+}

@@ -1,0 +1,111 @@
+{
+  "catalogKey": "alibaba/qwen-image-3.5",
+  "currency": "USD",
+  "modelId": "qwen-image-3.5",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-08-04T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: reference input image 0.008000 USD per image.",
+      "meterCode": "api_item",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-qwen-image-3-5-input-image",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "97fb15debc7ee34c7565532edc0abfbbe809aff557a7fab08dbf51522329609f",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/qwen-image-3.0"
+      },
+      "unitPrice": "0.008000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_1k"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-08-04T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: 1K output 0.012000 USD per image.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-qwen-image-3-5-result-1k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "496761b35930392fed90d6d3ea790a02892c7ec3c26c3cdecb5223dbba150d29",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/qwen-image-3.0"
+      },
+      "tierCode": "res_1k",
+      "unitPrice": "0.012000",
+      "unitSize": "1"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [
+        {
+          "dimensionCode": "tier_code",
+          "operator": "eq",
+          "value": "res_2k"
+        }
+      ],
+      "currency": "USD",
+      "effectiveFrom": "2026-08-04T00:00:00Z",
+      "evidence": "Official Qwen-Image 3.5 pricing: 2K output 0.024000 USD per image.",
+      "meterCode": "image_result",
+      "minimumQuantity": "0",
+      "operationCode": "image.generate",
+      "priceBookCode": "models.alibaba.global.official",
+      "priceId": "qwen-global-qwen-image-3-5-result-2k",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.alibaba.image",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "979b1df2e20455a18c38e75de2e3aa5882b39293cbb9a29d149096133f38449b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://www.qwencloud.com/models/qwen-image-3.0"
+      },
+      "tierCode": "res_2k",
+      "unitPrice": "0.024000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "alibaba"
+}

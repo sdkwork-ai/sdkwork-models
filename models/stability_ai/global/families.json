@@ -1,7 +1,6 @@
 {
   "families": [
     {
-      "defaultModel": "stable-image-ultra",
       "displayName": "Stable Image",
       "familyCode": "stable-image",
       "familyType": "image",

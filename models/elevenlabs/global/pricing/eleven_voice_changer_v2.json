@@ -1,0 +1,39 @@
+{
+  "catalogKey": "elevenlabs/eleven_voice_changer_v2",
+  "currency": "USD",
+  "modelId": "eleven_voice_changer_v2",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-14T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Voice Changer $0.120 per minute ($0.002/s).",
+      "meterCode": "audio_input_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-eleven_voice_changer_v2-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "0.001",
+      "rateHash": "6b60e96a57b26995e71b335bbd4691cf718f467a0c5e363b180ce206dccf8ba7",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "unitPrice": "0.120000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "elevenlabs"
+}

@@ -8,7 +8,7 @@
     "warnings": []
   },
   "generatedAt": "2026-12-29T00:00:00Z",
-  "indexSha256": "feb500e5adb73a84b6f083cabede16761f21c4e77e07c3bbdd21276aa9b55a04",
+  "indexSha256": "0af2c83007c24b3aaa1f232c5fb234a08da641f1b17972635bb314036dffb1a2",
   "schemaVersion": "1.1.0",
   "sourceAudit": {
     "errorCount": 0,
@@ -49,32 +49,32 @@
       "zhipu/cn": "14dc55bf93f1e79bdc8b1beca292ae0aac25ca3eeeb65a925ef7c233eb96500b"
     },
     "officialVerificationPolicy": "c4620e885feb10e6cf838e315e8d0e383dd32fa3f47f4d264235b1a9e33016eb",
-    "vendorSources": "5b774db7f639025696ed0f87a4d4268b921c4ad4ce7c0dd9098fdcb147a80de3"
+    "vendorSources": "d4c7f7762cef62a7d6ae61141761bbbd12a11eadb0627872b7e5f4b491183b23"
   },
   "validation": {
-    "issueCount": 28,
+    "issueCount": 36,
     "ok": true
   },
   "vendorChanges": [
     {
-      "modelCount": 59,
-      "pricingFileCount": 59,
+      "modelCount": 65,
+      "pricingFileCount": 65,
       "regionCode": "cn",
-      "sha256": "bf9310b1c3d1c4d4b6ab6efac8d7452c80c40987773cb0b3900bbd0e469a673a",
+      "sha256": "8039a6e1be016f80325119f6eb16f9c197a7b3a7a7b13ccbaf1dac4ebf1df198",
       "vendorCode": "alibaba"
     },
     {
-      "modelCount": 30,
-      "pricingFileCount": 30,
+      "modelCount": 31,
+      "pricingFileCount": 31,
       "regionCode": "global",
-      "sha256": "b71927e4743fd8d339aa28f5c46dffd89330cdbe18245fafdfe095ef8b7c23fe",
+      "sha256": "05d99d985092368b3fd5d957ab9772bc99074ff99f18b46799f6fde3bcd5b811",
       "vendorCode": "alibaba"
     },
     {
       "modelCount": 20,
       "pricingFileCount": 20,
       "regionCode": "global",
-      "sha256": "33f948c067556025b390ef0ddf1c4e030579ed273558aaeb5ccd39e5bf195520",
+      "sha256": "4c341af087bf4a527d26a3e65b79867e4a7d2972e477fcf89eea470297bd7566",
       "vendorCode": "anthropic"
     },
     {
@@ -88,14 +88,14 @@
       "modelCount": 18,
       "pricingFileCount": 16,
       "regionCode": "global",
-      "sha256": "834f5b6c9b487a9194fccd25b91901ed24cb9c057f25087e7128f080de28d1f8",
+      "sha256": "125eae0d6b9e5ce64203ba8af7156c18e594597a32d5f0950bba6956f427d580",
       "vendorCode": "black_forest_labs"
     },
     {
       "modelCount": 38,
       "pricingFileCount": 36,
       "regionCode": "cn",
-      "sha256": "fbe0ffe691326a8bfdbd429189264fe8a7b26ef716f230582761a21ac944a854",
+      "sha256": "03379766bebadae2a0bebc35c78b144c444800c08bcff22744b13dcb8301e5d4",
       "vendorCode": "bytedance"
     },
     {
@@ -120,38 +120,38 @@
       "vendorCode": "deepseek"
     },
     {
-      "modelCount": 26,
-      "pricingFileCount": 21,
+      "modelCount": 30,
+      "pricingFileCount": 27,
       "regionCode": "global",
-      "sha256": "01c1af3251c620d78509e24208909202f1777c8cda45ba247818f25ab9a22813",
+      "sha256": "36c9e1d5b0db546af3c95fbdd6f9dbc8828d7bde252b4b10c36099c7afff7218",
       "vendorCode": "elevenlabs"
     },
     {
       "modelCount": 61,
       "pricingFileCount": 61,
       "regionCode": "global",
-      "sha256": "86f8be0b470e7c4c6a56cfecfb96d11751529d16b1a92d5a747ea956e011fc2b",
+      "sha256": "727f4ec9704832d2c2fb9add98825dfb1311ce3105e7aca4cbfaa9f40bb7d232",
       "vendorCode": "google"
     },
     {
-      "modelCount": 16,
-      "pricingFileCount": 16,
+      "modelCount": 17,
+      "pricingFileCount": 17,
       "regionCode": "cn",
-      "sha256": "4fbaf362c993f6c1e796cd16fe76f5cadffc7a6e00a6cc8f9089c955c1ebcaf3",
+      "sha256": "7605b848aa01d505c87913d409bc14b64f708d172eb762092c8f5ed57994d10a",
       "vendorCode": "kuaishou"
     },
     {
-      "modelCount": 16,
-      "pricingFileCount": 16,
+      "modelCount": 17,
+      "pricingFileCount": 17,
       "regionCode": "global",
-      "sha256": "4032231bbddcbb5eaf06ccbc7996403065673b0ff5aa76ed3611452496708fb3",
+      "sha256": "b9274dcabef44e6f2045d1390bd5239be99092cf0bd7309058793ba99dccc052",
       "vendorCode": "kuaishou"
     },
     {
       "modelCount": 7,
       "pricingFileCount": 7,
       "regionCode": "global",
-      "sha256": "f7928ee5e95e5444064629977fe6e9b969bc28a0bdc368cf612fc9f529388fab",
+      "sha256": "929f40f769be18a00ad0f70530aa8820fb06799b36d645282c6760787e92ddf7",
       "vendorCode": "luma_ai"
     },
     {
@@ -165,63 +165,63 @@
       "modelCount": 39,
       "pricingFileCount": 35,
       "regionCode": "cn",
-      "sha256": "c723b1f72b61898587a2b4132ce8686cbae7a13335583b96295f7ed96884512f",
+      "sha256": "45af2420dd4088601f18f02ea4b0d1ff11123bcdf01fa9b580ca43c0c0a5cc74",
       "vendorCode": "minimax"
     },
     {
       "modelCount": 38,
       "pricingFileCount": 35,
       "regionCode": "global",
-      "sha256": "7e71c886ad5b56fda623b7245b0ad0d3c8f50076ce1d16afa1376a499284e183",
+      "sha256": "0554e5fce5cf714f43b202bdcb59868ec8017edb0f97a1254e7281ecf2ac9119",
       "vendorCode": "minimax"
     },
     {
       "modelCount": 9,
       "pricingFileCount": 9,
       "regionCode": "cn",
-      "sha256": "7ca98785b7c468405b034f9d08504d53d078c46c367a267492a4fe062d259496",
+      "sha256": "1004a6b01bbe518038281b6320564ac9536b5df4af2e2a39fc0fc70f2eb2a075",
       "vendorCode": "moonshot"
     },
     {
       "modelCount": 9,
       "pricingFileCount": 9,
       "regionCode": "global",
-      "sha256": "e12703caced256dec88f389c3426dfeb691937dfdaad2fa808bf530a0dcaadea",
+      "sha256": "e613ab28d49c9386d1a3254eb5636d0775e2caa67e4dd5356ac711d21be7d5f8",
       "vendorCode": "moonshot"
     },
     {
-      "modelCount": 8,
-      "pricingFileCount": 8,
+      "modelCount": 10,
+      "pricingFileCount": 10,
       "regionCode": "global",
-      "sha256": "1829fda6bbf7f65b9956d2c7a208c2fe0fca4ffaa9622635008c6b983e017abc",
+      "sha256": "2919e9614a877187b6627aed36393585586a52c3cda78e45cbdd7fa55b511120",
       "vendorCode": "mureka"
     },
     {
       "modelCount": 73,
       "pricingFileCount": 73,
       "regionCode": "global",
-      "sha256": "5b2608375c1a94c6e056266a131df992720d1bc69d4e09d3177e63179941e838",
+      "sha256": "ae90631ba43d354008dafd7da6081829efd101542cada805b4a9b09a07a66501",
       "vendorCode": "openai"
     },
     {
-      "modelCount": 4,
-      "pricingFileCount": 3,
+      "modelCount": 5,
+      "pricingFileCount": 4,
       "regionCode": "cn",
-      "sha256": "c62375475cb4746f9ad8aabec685b9d2181645ce5f40b0b37eccd30e8cb92233",
+      "sha256": "eb9a9ba53635c1cbcf420816700d0be6aaf7c6917f145a36b02595c6c14f1595",
       "vendorCode": "pixverse"
     },
     {
-      "modelCount": 6,
-      "pricingFileCount": 6,
+      "modelCount": 7,
+      "pricingFileCount": 7,
       "regionCode": "global",
-      "sha256": "49e04dd19efc722b9834ffb21559dcd58f6310c5779ed51816daa74fad1c910f",
+      "sha256": "cbe6c213acf9c454d26e01458526047cdb93661f33188bb1e0ebdc11dce70489",
       "vendorCode": "pixverse"
     },
     {
-      "modelCount": 91,
-      "pricingFileCount": 90,
+      "modelCount": 94,
+      "pricingFileCount": 93,
       "regionCode": "global",
-      "sha256": "efdbe0c9169d64a6ec992d7da2ffd95fbbaada6a237c2bce5ea4017355daef79",
+      "sha256": "5b00217b234baceb11ec70376592d5553f3d2ec982f340eebba002c73d58fac3",
       "vendorCode": "runway"
     },
     {
@@ -242,28 +242,28 @@
       "modelCount": 10,
       "pricingFileCount": 10,
       "regionCode": "global",
-      "sha256": "4a40681ba99f33651f8fb037875f30c3adc6b86a3c9c083d3d08ebb7a778657b",
+      "sha256": "6353a9a9832c441e6ee4c0e9b578d206baf002bebd43104b9d7bfbc7a349c1a7",
       "vendorCode": "stability_ai"
     },
     {
-      "modelCount": 25,
-      "pricingFileCount": 25,
+      "modelCount": 27,
+      "pricingFileCount": 27,
       "regionCode": "cn",
-      "sha256": "9d390aa175a3310701d683f38f765afb777dc2fe6f35707fd8e74025a32c510f",
+      "sha256": "9743084eef51b4a46fe96d6c02e0b3dc2be20056a6402fba88fd18f25ab47e53",
       "vendorCode": "stepfun"
     },
     {
-      "modelCount": 5,
+      "modelCount": 7,
       "pricingFileCount": 2,
       "regionCode": "global",
-      "sha256": "6b4d4116c2f08e0c8dda683b28d6480c2bc808dbedf8416fb4ad3a36b834838b",
+      "sha256": "1597a8c86e11d70365c037f2beb15e05c50aa5bc71ee16279ac68130ae2c49ef",
       "vendorCode": "suno"
     },
     {
-      "modelCount": 19,
-      "pricingFileCount": 19,
+      "modelCount": 24,
+      "pricingFileCount": 24,
       "regionCode": "cn",
-      "sha256": "024f32e64afe51f0ee4fdb6b6fe7f69b3a3df7ade51e97216ab6d9503c5b336b",
+      "sha256": "722a4edc6e6053dc135de0d8f74be7f89a0f9004f039ba3975d6420d0f593ec6",
       "vendorCode": "tencent"
     },
     {
@@ -277,21 +277,21 @@
       "modelCount": 13,
       "pricingFileCount": 11,
       "regionCode": "cn",
-      "sha256": "c8a8fa862550bd7516dd9a371347415ac56aeb69d0e04e7c908edf372d46cbab",
+      "sha256": "061dbc1327a4a0fae1d6f115442d17fb318bbdb9cce3f0e0dcbd48c1682684ca",
       "vendorCode": "vidu"
     },
     {
       "modelCount": 13,
       "pricingFileCount": 11,
       "regionCode": "global",
-      "sha256": "550faa32f3e37f9ea6175e35f571712d95d5d12b056bd96f99fa7f44ad74cc79",
+      "sha256": "365784871dd89619438886c82e45e7f7f6ca93f580a70ee2c9eb922f227647ed",
       "vendorCode": "vidu"
     },
     {
-      "modelCount": 17,
-      "pricingFileCount": 17,
+      "modelCount": 18,
+      "pricingFileCount": 18,
       "regionCode": "global",
-      "sha256": "180cf8a5fa038b6008ff50429c2cc4815fed7acf3195578dadd41a6888fd856c",
+      "sha256": "a1f768d024f7385805532d2b503810148d03ff70ba7e3706b331bb4a56f98974",
       "vendorCode": "xai"
     },
     {
@@ -312,7 +312,7 @@
       "modelCount": 34,
       "pricingFileCount": 34,
       "regionCode": "cn",
-      "sha256": "6caf7d0c73c1dc861e93958c325da8147b6e9a7eab5d0bd4423f3e0a0bde083f",
+      "sha256": "87f7d51c45f6dd2ab75e8e422e98efc403244d0370207f7f8f8f0890a4b61df2",
       "vendorCode": "zhipu"
     }
   ]

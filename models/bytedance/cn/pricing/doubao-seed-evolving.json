@@ -21,14 +21,14 @@
       "productCode": "models.bytedance.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "856e6d838b431252fc74bcdfd8d3459d979e61c58b33d55340f2af097b5640b5",
+      "rateHash": "bbfa38c82b9e32c50485d0099f60e37d33ec26ddc503432522df8f08cedd2960",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
       },
-      "unitPrice": "6.000000",
+      "unitPrice": "3.000000",
       "unitSize": "1000000"
     },
     {
@@ -49,14 +49,14 @@
       "productCode": "models.bytedance.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "b6a01ef585a67e3c2cbd54ac4195603d210b295988687ead71416f7fac97a700",
+      "rateHash": "105fbc585b20a6d67c821ed1bdd0bb361d768a0de86563fda0579c8b8da97d24",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
       },
-      "unitPrice": "1.200000",
+      "unitPrice": "0.150000",
       "unitSize": "1000000"
     },
     {
@@ -77,14 +77,77 @@
       "productCode": "models.bytedance.chat",
       "quantityAggregation": "sum",
       "quantityStep": "1",
-      "rateHash": "1572a88a19fd31d99f0e4e6f5204a12f34630de6e198d392aa474e96d2f00d4c",
+      "rateHash": "d92e96ef1880e5fa0914bf95f84cbdbde0f4b5ed5544e9db21ccae2358a40da4",
       "rateVariant": "standard",
       "schedule": null,
       "source": {
-        "observedAt": "2026-12-29T00:00:00Z",
+        "observedAt": "2027-01-02T00:00:00Z",
         "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
       },
-      "unitPrice": "30.000000",
+      "unitPrice": "15.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-09-16T00:00:00Z",
+      "evidence": "Official Volcengine Ark model card: audio input 45 CNY / 1M tokens; audio cache hit 2.25 CNY / 1M tokens.",
+      "meterCode": "audio_input_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.bytedance.cn.official",
+      "priceId": "bytedance-cn-doubao-seed-evolving-audio-input",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.bytedance.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "553b6036cd4488a5be3eff490675c714f8157e6324835e1f1898da0b369a409b",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+      },
+      "unitPrice": "45.000000",
+      "unitSize": "1000000"
+    },
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "usage_reported",
+      "conditions": [
+        {
+          "dimensionCode": "media_type",
+          "operator": "eq",
+          "value": "audio"
+        }
+      ],
+      "currency": "CNY",
+      "effectiveFrom": "2026-09-16T00:00:00Z",
+      "evidence": "Official Volcengine Ark model card: audio cache hit 2.25 CNY / 1M tokens.",
+      "mediaType": "audio",
+      "meterCode": "llm_cache_read_token",
+      "minimumQuantity": "0",
+      "operationCode": "inference.generate",
+      "priceBookCode": "models.bytedance.cn.official",
+      "priceId": "bytedance-cn-doubao-seed-evolving-audio-cache-read",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.bytedance.chat",
+      "quantityAggregation": "sum",
+      "rateHash": "3ba9eaa619d13fdf5df243c11a562fe3d42f4fc18c5bb91ca2f84672ce512bae",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+      },
+      "unitPrice": "2.250000",
       "unitSize": "1000000"
     }
   ],

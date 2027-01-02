@@ -1,0 +1,48 @@
+{
+  "apiFormat": "vendor_native",
+  "capabilities": [
+    "audio"
+  ],
+  "catalogKey": "elevenlabs/dubbing_v2.5",
+  "codingVisible": false,
+  "colorToken": "#7c2d12",
+  "description": "ElevenLabs Dubbing v2.5 (default dubbing model when model_id is omitted), dubs sung vocals as well as speech. Price: $2.20 per minute.",
+  "displayName": "Eleven Dubbing v2.5",
+  "familyCode": "elevenlabs-dubbing",
+  "inputModalities": [
+    "video",
+    "audio"
+  ],
+  "latencyP50Ms": 1200,
+  "latencyP95Ms": 5000,
+  "lifecycle": "active",
+  "modelId": "dubbing_v2.5",
+  "outputModalities": [
+    "audio"
+  ],
+  "primaryCapability": "audio",
+  "rankScore": "840.000000",
+  "regionCode": "global",
+  "releaseStage": "active",
+  "routingState": "enabled",
+  "schemaVersion": "1.0.0",
+  "shelfState": "listed",
+  "source": {
+    "observedAt": "2027-01-02T00:00:00Z",
+    "sourceUrl": "https://elevenlabs.io/pricing/api"
+  },
+  "strengths": [
+    "Speech to text",
+    "Highest accuracy",
+    "Multilingual",
+    "Keyterm prompting"
+  ],
+  "supportsJsonSchema": false,
+  "supportsStreaming": false,
+  "supportsTools": false,
+  "trendScore": "0.900000",
+  "usageScopes": [],
+  "vendorCode": "elevenlabs",
+  "vendorName": "ElevenLabs",
+  "winRate": "0.890000"
+}

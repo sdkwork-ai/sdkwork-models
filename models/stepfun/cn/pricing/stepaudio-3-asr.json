@@ -1,0 +1,39 @@
+{
+  "catalogKey": "stepfun/stepaudio-3-asr",
+  "currency": "CNY",
+  "modelId": "stepaudio-3-asr",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "CNY",
+      "effectiveFrom": "2026-11-23T04:00:00Z",
+      "evidence": "Official price: 0.35 CNY per audio hour.",
+      "meterCode": "stt_audio_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.transcribe",
+      "priceBookCode": "models.stepfun.cn.official",
+      "priceId": "stepfun-cn-stepaudio-3-asr-stt-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.stepfun.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "1",
+      "rateHash": "6c3c0df4963390f24a85b1baef2c9466d8445b0616ecaaec153c044d18319c6e",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+      },
+      "unitPrice": "0.350000",
+      "unitSize": "60"
+    }
+  ],
+  "regionCode": "cn",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "stepfun"
+}

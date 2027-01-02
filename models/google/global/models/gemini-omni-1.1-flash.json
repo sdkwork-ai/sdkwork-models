@@ -6,6 +6,7 @@
   "catalogKey": "google/gemini-omni-1.1-flash",
   "codingVisible": false,
   "colorToken": "#1d4ed8",
+  "contextTokens": 1048576,
   "description": "Google Gemini Omni 1.1 Flash video generation model generally available since 2026-08-27. 官方 deprecations 页：2026-12-03 关停，届时请求自动路由至 gemini-omni-1.2-flash 并按 1.2 价格计费。 Official routing date 2026-12-03: API requests automatically route to gemini-omni-1.2-flash and are billed at 1.2 rates; retained as deprecated rather than retired.",
   "displayName": "Gemini Omni 1.1 Flash",
   "familyCode": "gemini",
@@ -17,7 +18,7 @@
   "latencyP50Ms": 60000,
   "latencyP95Ms": 240000,
   "lifecycle": "deprecated",
-  "maxInputTokens": 131072,
+  "maxInputTokens": 1048576,
   "maxOutputTokens": 65536,
   "modelId": "gemini-omni-1.1-flash",
   "outputModalities": [
@@ -31,7 +32,7 @@
   "schemaVersion": "1.0.0",
   "shelfState": "hidden",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   "strengths": [

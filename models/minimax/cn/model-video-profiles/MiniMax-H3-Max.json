@@ -114,7 +114,7 @@
   "regionCode": "cn",
   "schemaVersion": "1.0.0",
   "source": {
-    "observedAt": "2026-12-29T00:00:00Z",
+    "observedAt": "2027-01-02T00:00:00Z",
     "sourceUrl": "https://platform.minimaxi.com/docs/api-reference/video-generation-v2-create"
   },
   "vendorCode": "minimax"

@@ -1,0 +1,39 @@
+{
+  "catalogKey": "elevenlabs/eleven_multilingual_sts_v2",
+  "currency": "USD",
+  "modelId": "eleven_multilingual_sts_v2",
+  "prices": [
+    {
+      "billability": "chargeable",
+      "calculationMode": "per_unit",
+      "chargeTiming": "successful_result",
+      "conditions": [],
+      "currency": "USD",
+      "effectiveFrom": "2026-12-14T00:00:00Z",
+      "evidence": "Official ElevenLabs pricing: Voice Changer v1 requests are served by Voice Changer v2 at $0.120 per minute.",
+      "meterCode": "audio_input_minute",
+      "minimumQuantity": "0",
+      "operationCode": "audio.generate",
+      "priceBookCode": "models.elevenlabs.global.official",
+      "priceId": "elevenlabs-eleven-multilingual-sts-v2-minute",
+      "priceSide": "official",
+      "pricingScope": "model",
+      "priority": 100,
+      "productCode": "models.elevenlabs.audio",
+      "quantityAggregation": "sum",
+      "quantityStep": "0.001",
+      "rateHash": "e99d6e4c03ebd457eb9d6e93d0c71e77a0822f013d952e74806698ba34cfafd6",
+      "rateVariant": "standard",
+      "schedule": null,
+      "source": {
+        "observedAt": "2027-01-02T00:00:00Z",
+        "sourceUrl": "https://elevenlabs.io/pricing/api"
+      },
+      "unitPrice": "0.120000",
+      "unitSize": "1"
+    }
+  ],
+  "regionCode": "global",
+  "schemaVersion": "2.0.0",
+  "vendorCode": "elevenlabs"
+}
