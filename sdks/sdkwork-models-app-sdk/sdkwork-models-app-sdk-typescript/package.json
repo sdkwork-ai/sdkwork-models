@@ -1,6 +1,6 @@
 {
   "name": "@sdkwork/models-app-sdk",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "private": false,
   "description": "Composed TypeScript consumer SDK for sdkwork-models app catalog API.",
   "type": "module",

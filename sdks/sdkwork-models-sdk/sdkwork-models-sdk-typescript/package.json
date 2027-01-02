@@ -1,6 +1,6 @@
 {
   "name": "@sdkwork/models-sdk",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Sdkwork vendor-scoped AI model catalog loader and query SDK.",
   "type": "module",
   "main": "dist/index.js",
